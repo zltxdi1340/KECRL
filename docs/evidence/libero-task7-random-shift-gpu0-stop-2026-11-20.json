@@ -1,0 +1,359 @@
+{
+  "status": "v7_gpu0_handoff_technical_stop_before_candidate_takeover",
+  "formal_result": false,
+  "at_UTC": "2026-11-20T00:44:36.443453+00:00",
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-gpu0-evaluation_v7.json",
+    "sha256": "e0e2aa67cec196ac9bc608e99b03bfbb5f36f0ccc5ce7e89fc4efe4f2ffbf8c3"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-gpu0-handoff-binding_v7.json",
+    "sha256": "4692003b9c1c634087c97c2188e23c404d3025b5529cb8365f84f96a346f8fff"
+  },
+  "execution_dependencies": 1093,
+  "original_training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/completion.json",
+    "sha256": "01f387e4dcc75b533a87b3393ef71ab3ead975cc9d3297e2e40d7591fe3a64b3"
+  },
+  "failure": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-gpu0-evaluation-20261120-v7/handoff/failure.json",
+    "sha256": "6db3463dfcbe210a5eafa7af3fce5f35c76ec22ff88609ff25ec08b5608ecf9d"
+  },
+  "primary_pixel_analysis": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-gpu0-evaluation-20261120-v7/handoff/prefix-difference-analysis.json",
+    "sha256": "fd0719db6aa985fcca8472228a5a43a2e908feb13598c13c12d29bfe85102973"
+  },
+  "independent_stopped_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-gpu0-evaluation-20261120-v7/handoff/independent-stopped-audit.json",
+    "sha256": "ac52b61291433101c0e1ee352055fb13ba3c950197e06c638918c9101afd14f3"
+  },
+  "stopped_audit_script": {
+    "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-gpu0-evaluation-20261120-v7/audit-stopped-outputs.py",
+    "sha256": "21d46fb91b787bf7524df3c7a55388a6819f1e1fdf1baab5e96c41abf432f17c"
+  },
+  "pipeline_failure": {
+    "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-gpu0-evaluation-20261120-v7/pipeline-failure.json",
+    "sha256": "5af42ae147440c0b854eaf981b6f9e5a13784f86f702b07a358fa123ae0769a8"
+  },
+  "completed": [
+    {
+      "problem_id": "flip00-unchanged-identity_online_3a",
+      "seed": 20261106,
+      "controller": "identity_online_3a",
+      "anchor_step": 75,
+      "steps": 113,
+      "success": true
+    },
+    {
+      "problem_id": "flip00-unchanged-window_shift4_online_3a",
+      "seed": 20261106,
+      "controller": "window_shift4_online_3a",
+      "anchor_step": 75,
+      "steps": 110,
+      "success": true
+    },
+    {
+      "problem_id": "flip00-confirm5-identity_online_3a",
+      "seed": 20261106,
+      "controller": "identity_online_3a",
+      "anchor_step": 75,
+      "steps": 131,
+      "success": true
+    },
+    {
+      "problem_id": "flip00-confirm5-window_shift4_online_3a",
+      "seed": 20261106,
+      "controller": "window_shift4_online_3a",
+      "anchor_step": 75,
+      "steps": 128,
+      "success": true
+    },
+    {
+      "problem_id": "flip01-unchanged-identity_online_3a",
+      "seed": 20261106,
+      "controller": "identity_online_3a",
+      "anchor_step": 150,
+      "steps": 300,
+      "success": false
+    }
+  ],
+  "active": {
+    "problem_id": "flip01-unchanged-window_shift4_online_3a",
+    "step": 151,
+    "kind": "control"
+  },
+  "actual_native_steps": 1072,
+  "ledger": {
+    "caps": {
+      "model_create": 6,
+      "checkpoint_sha": 6,
+      "checkpoint_load": 6,
+      "model_weight_checks": 12,
+      "adapters": 44,
+      "resets": 556,
+      "episodes": 44,
+      "prefix_actions": 4700,
+      "warm_forward": 396,
+      "policy_forward": 8500,
+      "policy_actions": 8500,
+      "frozen_encoder": 17792,
+      "temporal_rows": 8896,
+      "spatial_readout": 17792,
+      "spatial_image_rows": 17792,
+      "spatial_heatmaps": 4554752,
+      "spatial_probability_values": 72876032,
+      "spatial_coordinate_values": 9109504,
+      "spatial_entropy_values": 4554752,
+      "entropy_evaluation_summaries": 8896,
+      "zero_xyz_coordinate_writes": 26688,
+      "zero_steps": 2780,
+      "native_steps": 15980,
+      "initial_row_loads": 1,
+      "numeric_rows": 19,
+      "observations": 13756,
+      "rgb_frames": 27512,
+      "raw_rgb_bytes": 1352269824,
+      "source_episode_parses": 22,
+      "source_episode_bytes": 16777216,
+      "source_scalar_projections": 58948,
+      "backwards": 0,
+      "optimizer_updates": 0,
+      "hdf5_reads": 0,
+      "public_weight_reads": 0,
+      "eef_payload_reads": 0,
+      "private_object_state_reads": 0,
+      "extra_render_calls": 0,
+      "action_output_values": 62272,
+      "spatial_readout_control": 8896,
+      "spatial_readout_candidate": 8896,
+      "training_augmentation_calls": 0,
+      "augmentation_rng_calls": 0
+    },
+    "counts": {
+      "model_create": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "checkpoint_sha": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "checkpoint_load": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "model_weight_checks": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "adapters": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "resets": {
+        "attempted": 28,
+        "completed": 28
+      },
+      "episodes": {
+        "attempted": 6,
+        "completed": 5
+      },
+      "prefix_actions": {
+        "attempted": 600,
+        "completed": 600
+      },
+      "warm_forward": {
+        "attempted": 54,
+        "completed": 54
+      },
+      "policy_forward": {
+        "attempted": 332,
+        "completed": 332
+      },
+      "policy_actions": {
+        "attempted": 332,
+        "completed": 332
+      },
+      "frozen_encoder": {
+        "attempted": 772,
+        "completed": 772
+      },
+      "temporal_rows": {
+        "attempted": 386,
+        "completed": 386
+      },
+      "spatial_readout": {
+        "attempted": 772,
+        "completed": 772
+      },
+      "spatial_image_rows": {
+        "attempted": 772,
+        "completed": 772
+      },
+      "spatial_heatmaps": {
+        "attempted": 197632,
+        "completed": 197632
+      },
+      "spatial_probability_values": {
+        "attempted": 3162112,
+        "completed": 3162112
+      },
+      "spatial_coordinate_values": {
+        "attempted": 395264,
+        "completed": 395264
+      },
+      "spatial_entropy_values": {
+        "attempted": 197632,
+        "completed": 197632
+      },
+      "entropy_evaluation_summaries": {
+        "attempted": 386,
+        "completed": 386
+      },
+      "zero_xyz_coordinate_writes": {
+        "attempted": 1158,
+        "completed": 1158
+      },
+      "zero_steps": {
+        "attempted": 140,
+        "completed": 140
+      },
+      "native_steps": {
+        "attempted": 1072,
+        "completed": 1072
+      },
+      "initial_row_loads": {
+        "attempted": 1,
+        "completed": 1
+      },
+      "numeric_rows": {
+        "attempted": 19,
+        "completed": 19
+      },
+      "observations": {
+        "attempted": 960,
+        "completed": 960
+      },
+      "rgb_frames": {
+        "attempted": 1920,
+        "completed": 1920
+      },
+      "raw_rgb_bytes": {
+        "attempted": 94371840,
+        "completed": 94371840
+      },
+      "source_episode_parses": {
+        "attempted": 22,
+        "completed": 22
+      },
+      "source_episode_bytes": {
+        "attempted": 4642666,
+        "completed": 4642666
+      },
+      "source_scalar_projections": {
+        "attempted": 58948,
+        "completed": 58948
+      },
+      "backwards": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "optimizer_updates": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "hdf5_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "public_weight_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "eef_payload_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "private_object_state_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "extra_render_calls": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "action_output_values": {
+        "attempted": 2702,
+        "completed": 2702
+      },
+      "spatial_readout_control": {
+        "attempted": 542,
+        "completed": 542
+      },
+      "spatial_readout_candidate": {
+        "attempted": 230,
+        "completed": 230
+      },
+      "training_augmentation_calls": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "augmentation_rng_calls": {
+        "attempted": 0,
+        "completed": 0
+      }
+    },
+    "elapsed_seconds": 44.81852759607136
+  },
+  "training_updates": 0,
+  "postmortem_native_steps": 0,
+  "postmortem_model_forwards": 0,
+  "postmortem_original_input_reads": 0,
+  "pixel_difference": {
+    "dtype": "uint8",
+    "shape": [
+      151,
+      128,
+      128,
+      3
+    ],
+    "exact_array": false,
+    "bitwise_equal": false,
+    "differing_frames": 1,
+    "differing_pixels": 1,
+    "differing_channels": 1,
+    "maximum_absolute_channel_difference": 1,
+    "signed_delta_values": [
+      1
+    ],
+    "frames": [
+      {
+        "step": 123,
+        "differing_pixels": 1,
+        "differing_channels": 1,
+        "coordinates_dy_dx_channel_delta": [
+          [
+            76,
+            102,
+            1,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "public_pair_prefix_exact": true,
+  "agentview_pair_prefix_exact": true,
+  "warm_and_handoff_RGB_141_to_150_exact": true,
+  "full_qpos_qvel_object_state_not_archived": true,
+  "full44_completed": false,
+  "full44_audit_completed": false,
+  "continuation_decision": null,
+  "full_episodes": 0,
+  "tests_passed": 11,
+  "full_pytest_run": false,
+  "automatic_retry": false,
+  "tolerance_changed": false,
+  "proposal": "/data/zl202621/KECRL/docs/libero-task7-random-shift-prefix-revision-proposal-v7-2026-11-20.md",
+  "proposal_authorized": false
+}

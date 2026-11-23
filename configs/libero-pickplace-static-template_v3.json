@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "status": "fixed_static_policy_backend_by_user_decision",
+  "formal_result": false,
+  "scientific_transfer_acceptance": false,
+  "decision": "Stop task7-specific hyperparameter/architecture search; designate shared3A v3 as fixed backend for the existing compatible PickPlace skill family.",
+  "family_id": "libero_pick_place_bowl_to_plate",
+  "family_manifest": {
+    "path": "/data/zl202621/KECRL/configs/libero_spatial_skill_family_candidate_v1.json",
+    "sha256": "52053991a34b977aa3c9e3d29e2f585e29dcac1c7fd4f817acfeb6445fac3580"
+  },
+  "theory": {
+    "path": "/data/zl202621/KECRL/PROJECT_BIBLE.md",
+    "sha256": "b0b0360da935f6d65147f188151bb4b527dd77b10e2a320a0f92f99fbc8ea880"
+  },
+  "implementation": {
+    "path": "/data/zl202621/KECRL/src/algorithms/libero_spatial_readout_policy_v3.py",
+    "sha256": "5a74d15edd900f1ebad7ea64173ec7c2f487115b847a2f76c2b7af5d25a76887"
+  },
+  "factory": "src.algorithms.libero_spatial_readout_policy_v3.make_visual_readout_policy_v3",
+  "arm": "spatial_coordinates_zero_xyz",
+  "original_scientific_definition": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-spatial-readout_v3.json",
+    "sha256": "95b0b7e1cf18349b3fd851c8fd298d9d2788431d24e501924376ab2acdabc009"
+  },
+  "scope": "LIBERO spatial same-bowl-to-same-plate SPI bindings with compatible observation/action contracts; no claim about all embodied skill families.",
+  "static_semantics_preserved": true,
+  "architecture": {
+    "frozen_backbone": "public_pretrained_ResNet18_all_convolutions_and_BN",
+    "backbone_output": [
+      512,
+      4,
+      4
+    ],
+    "cameras": [
+      "agentview_rgb",
+      "eye_in_hand_rgb"
+    ],
+    "image_shape": [
+      128,
+      128,
+      3
+    ],
+    "shared_backbone_and_readout": true,
+    "readout": {
+      "conv1x1": [
+        512,
+        256
+      ],
+      "bias": false,
+      "spatial_softmax_grid": [
+        4,
+        4
+      ],
+      "temperature": 1.0,
+      "trainable_temperature": false,
+      "coordinate_mlp": [
+        512,
+        1408,
+        128
+      ],
+      "hidden_activation": "ReLU",
+      "final_activation": "identity"
+    },
+    "fusion_input_dimension": 268,
+    "joint_dimensions": 7,
+    "gripper_dimensions": 2,
+    "xyz_mode": "internal_zero_3_no_EEF_input",
+    "fusion_dimension": 256,
+    "frame_mlp_dimension": 256,
+    "action_dimension": 7,
+    "action_bounds": [
+      -1,
+      1
+    ],
+    "recurrent_history": false,
+    "trainable_policy_parameters": 1499144,
+    "total_policy_parameters": 12675656
+  },
+  "learning_defaults": {
+    "adaptation_optimizer": "Adam",
+    "updates_per_final_policy": 500,
+    "learning_rate": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "gradient_clip_norm": 1,
+    "batch_size": 8,
+    "sequence_length": 10,
+    "stride": 10,
+    "loss": "unchanged_uniform_masked_7D_MSE",
+    "alignment": "obs[t-1]->action[t], t>=1",
+    "sampling": "uniform_causal_windows",
+    "augmentation": false,
+    "action_prediction_horizon": 1,
+    "actions_executed_per_forward": 1,
+    "endpoint": "last500",
+    "checkpoint_selection": false
+  },
+  "initializer": {
+    "rule": "existing_v3_seeded_factory_public_frozen_backbone_then_shared3A_readout_seed_plus_9200001",
+    "per_experiment_seed_and_device_manifest_required": true,
+    "task7_trained_checkpoint_reused_as_untrained_template": false,
+    "A": "frozen_seeded_SPT_initialization_rule_no_cross_SPI_feedback",
+    "B": "same_architecture_candidate_omega_updated_by_contextual_FOMAML",
+    "C": "same_architecture_context_capacity_and_source_data_pooled_BC_no_meta_objective",
+    "evolving_coordinates": "trainable_policy_initialization_and_context_action_head_initializer_only; exclude frozen backbone/BN/temperature/grid",
+    "generator_parameter_budget_separate_from_policy_parameters": true
+  },
+  "closed_loop": {
+    "stabilization_steps": 5,
+    "planned_episode_horizon": 300,
+    "success": "unchanged_native_task_goal",
+    "new_scene_or_role_requires_execution_binding": true
+  },
+  "public_weight_pin_declared_not_rehashed": {
+    "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "size_bytes": 46830571,
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+  },
+  "historical_evidence": {
+    "v3": {
+      "path": "/data/zl202621/KECRL/docs/libero-task7-spatial-readout-results-v3-2026-11-17.md",
+      "sha256": "6b8db5976e9470a41d625156cf4ed582fe82f11fe2d22164d89417fb8bb26f11"
+    },
+    "six_round_review": {
+      "path": "/data/zl202621/KECRL/docs/libero-task7-six-round-review-2026-11-19.md",
+      "sha256": "def1cb800b1cfc4d71b6d25ca1f0641fa344e8b3b7491bd066a09e5b0aaea3fc"
+    },
+    "v7": {
+      "path": "/data/zl202621/KECRL/docs/libero-task7-random-shift-results-v7r2-2026-11-20.md",
+      "sha256": "7ef8e24787e3bc29567f53c0b54c926f18b7cdc305e81145bfcc5bb234f09ae4"
+    }
+  },
+  "claim_boundaries": {
+    "task7_11_of22": "historical_postgrasp_development_readout_not_end_to_end",
+    "v3_original_continuation_gate": "failed_and_unchanged",
+    "superiority_over_all_backends_proven": false,
+    "active_SPT_updated": false,
+    "module_qualified": false,
+    "module_registered": false
+  },
+  "execution_authorized": false,
+  "new_payload_access_authorized": false,
+  "new_source_meta_query_training_authorized": false,
+  "validation_heldout_qualification_reserved_final_access_authorized": false,
+  "new_training_updates": 0,
+  "new_model_forwards": 0,
+  "new_native_steps": 0
+}

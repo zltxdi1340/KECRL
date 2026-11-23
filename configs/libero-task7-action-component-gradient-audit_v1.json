@@ -1,0 +1,1057 @@
+{
+  "kind": "libero_task7_zero_update_action_component_source_audit",
+  "version": 1,
+  "status": "scientific_only_execution_not_bound",
+  "formal_result": false,
+  "task": 7,
+  "seeds": [
+    20261106,
+    20261107,
+    20261108
+  ],
+  "checkpoint_selector": "v3_spatial_coordinates_zero_xyz_last500_only",
+  "checkpoints": [
+    {
+      "seed": 20261106,
+      "controller": "spatial_coordinates_zero_xyz",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-spatial-readout-20261117-v3/task7-seed20261106-spatial_coordinates_zero_xyz-u500.pt",
+        "sha256": "fb437424b1f06a4f7466f68a841a5f955952ff6b8eb4d4f9598383a4b3c8fd2a",
+        "weight_hash": "a297dd8f1f6ed0839327c70e964a39a69164693b7a4f33f50fa67c33fa6cba72"
+      },
+      "updates": 500
+    },
+    {
+      "seed": 20261107,
+      "controller": "spatial_coordinates_zero_xyz",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-spatial-readout-20261117-v3/task7-seed20261107-spatial_coordinates_zero_xyz-u500.pt",
+        "sha256": "b20be6a39cd0e203f6467af2c00570c34f9f84f4d1dfa181cbabf97c5b0b83af",
+        "weight_hash": "8466dd16997f3e05ba260abdb613c91bf8efcf2c341a56542b3879a9b55cfe0e"
+      },
+      "updates": 500
+    },
+    {
+      "seed": 20261108,
+      "controller": "spatial_coordinates_zero_xyz",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-spatial-readout-20261117-v3/task7-seed20261108-spatial_coordinates_zero_xyz-u500.pt",
+        "sha256": "dc913b9cd0d9b881f94ed5f9f1012ed6f3940c9d3a0a7edd93e31ecd98449fa4",
+        "weight_hash": "6bb4ad744303d1ba3393f9e5abf6b2d2b0f40643515625d06f985715f78070ee"
+      },
+      "updates": 500
+    }
+  ],
+  "research_init0_enabled": false,
+  "trainable_parameters": 1499144,
+  "policy": {
+    "cnn_channels": [
+      32,
+      64,
+      128
+    ],
+    "spatial_pool_size": 4,
+    "visual_embedding_dim": 128,
+    "fusion_dim": 256,
+    "recurrent_hidden_dim": 256,
+    "action_dimension": 7,
+    "memory_mode": "cnn_only"
+  },
+  "model_factory": "unchanged_v3_spatial_coordinates_zero_xyz",
+  "model_mode": "eval_with_original_trainable_mask",
+  "shared_blocks": {
+    "readout": {
+      "visual_encoder.projection.channel_projection.weight": [
+        256,
+        512,
+        1,
+        1
+      ],
+      "visual_encoder.projection.coordinate_mlp.0.weight": [
+        1408,
+        512
+      ],
+      "visual_encoder.projection.coordinate_mlp.0.bias": [
+        1408
+      ],
+      "visual_encoder.projection.coordinate_mlp.2.weight": [
+        128,
+        1408
+      ],
+      "visual_encoder.projection.coordinate_mlp.2.bias": [
+        128
+      ]
+    },
+    "fusion": {
+      "fusion.0.weight": [
+        256,
+        268
+      ],
+      "fusion.0.bias": [
+        256
+      ]
+    }
+  },
+  "shared_coordinates": {
+    "readout": 1033728,
+    "fusion": 68864
+  },
+  "shared_gradient_dtype": "float32_autograd_then_float64_accumulation_and_geometry",
+  "source": {
+    "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5",
+    "sha256": "1fcb3990cf9fd6185f56531cc9f6dec0a77a59bfa0c7f39dff95b7e43cf6aeaa",
+    "size_bytes": 711715594
+  },
+  "public_weights": {
+    "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "size_bytes": 46830571,
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+  },
+  "data_root": "/data/zl202621/KECRL/third_party/LIBERO/datasets",
+  "versions": {
+    "torch": "2.4.1+cu124",
+    "torchvision": "0.19.1+cu124",
+    "numpy": "1.22.4",
+    "h5py": "3.11.0",
+    "robosuite": "1.4.0",
+    "mujoco": "3.2.3"
+  },
+  "source_role": "meta_support",
+  "demonstrations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "source_meta_query_allowed": false,
+  "scientific_freeze_authorizes_execution": false,
+  "stage_execution_binding_required": true,
+  "training_runtime_environment": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "MUJOCO_EGL_DEVICE_ID": "1",
+    "MUJOCO_GL": "egl",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "scopes": {
+    "global": {
+      "rows": 4188,
+      "mask": "valid_mask"
+    },
+    "late_half": {
+      "rows": 2103,
+      "mask": "valid_mask AND 2*(start+local_t)>=original_demo_action_length",
+      "physical_phase_label": false
+    }
+  },
+  "group_slices": {
+    "translation": [
+      0,
+      3
+    ],
+    "rotation": [
+      3,
+      6
+    ],
+    "gripper": [
+      6,
+      7
+    ]
+  },
+  "loss": {
+    "per_group_contribution": "sum_scope_squared_error_group/(7*N_scope_total)",
+    "original_loss": "sum_of_three_group_contributions",
+    "per_dimension_fit_report": "sum_scope_squared_error_group/(group_dimension*N_scope_total)",
+    "batch_aggregation": "sum_gradient_contributions_using_fixed_full_scope_denominator_no_mean_of_batch_means",
+    "group_dimension_normalization_for_gradients": false,
+    "raw_gradients_before_clipping": true,
+    "gradient_share_is_optimizer_update_share": false
+  },
+  "graph": {
+    "canonical_window_order": true,
+    "batch_windows": 8,
+    "sequence_length": 10,
+    "batches": [
+      {
+        "index": 0,
+        "window_start": 0,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 3,
+        "gradient_queries": 6
+      },
+      {
+        "index": 1,
+        "window_start": 8,
+        "windows": 8,
+        "global_rows": 74,
+        "late_rows": 74,
+        "gradient_queries": 6
+      },
+      {
+        "index": 2,
+        "window_start": 16,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 18,
+        "gradient_queries": 6
+      },
+      {
+        "index": 3,
+        "window_start": 24,
+        "windows": 8,
+        "global_rows": 74,
+        "late_rows": 44,
+        "gradient_queries": 6
+      },
+      {
+        "index": 4,
+        "window_start": 32,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 49,
+        "gradient_queries": 6
+      },
+      {
+        "index": 5,
+        "window_start": 40,
+        "windows": 8,
+        "global_rows": 73,
+        "late_rows": 13,
+        "gradient_queries": 6
+      },
+      {
+        "index": 6,
+        "window_start": 48,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 45,
+        "gradient_queries": 6
+      },
+      {
+        "index": 7,
+        "window_start": 56,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 50,
+        "gradient_queries": 6
+      },
+      {
+        "index": 8,
+        "window_start": 64,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 43,
+        "gradient_queries": 6
+      },
+      {
+        "index": 9,
+        "window_start": 72,
+        "windows": 8,
+        "global_rows": 75,
+        "late_rows": 25,
+        "gradient_queries": 6
+      },
+      {
+        "index": 10,
+        "window_start": 80,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 62,
+        "gradient_queries": 6
+      },
+      {
+        "index": 11,
+        "window_start": 88,
+        "windows": 8,
+        "global_rows": 77,
+        "late_rows": 11,
+        "gradient_queries": 6
+      },
+      {
+        "index": 12,
+        "window_start": 96,
+        "windows": 8,
+        "global_rows": 72,
+        "late_rows": 62,
+        "gradient_queries": 6
+      },
+      {
+        "index": 13,
+        "window_start": 104,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 26,
+        "gradient_queries": 6
+      },
+      {
+        "index": 14,
+        "window_start": 112,
+        "windows": 8,
+        "global_rows": 79,
+        "late_rows": 39,
+        "gradient_queries": 6
+      },
+      {
+        "index": 15,
+        "window_start": 120,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 51,
+        "gradient_queries": 6
+      },
+      {
+        "index": 16,
+        "window_start": 128,
+        "windows": 8,
+        "global_rows": 78,
+        "late_rows": 18,
+        "gradient_queries": 6
+      },
+      {
+        "index": 17,
+        "window_start": 136,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 68,
+        "gradient_queries": 6
+      },
+      {
+        "index": 18,
+        "window_start": 144,
+        "windows": 8,
+        "global_rows": 74,
+        "late_rows": 5,
+        "gradient_queries": 6
+      },
+      {
+        "index": 19,
+        "window_start": 152,
+        "windows": 8,
+        "global_rows": 79,
+        "late_rows": 69,
+        "gradient_queries": 6
+      },
+      {
+        "index": 20,
+        "window_start": 160,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 9,
+        "gradient_queries": 6
+      },
+      {
+        "index": 21,
+        "window_start": 168,
+        "windows": 8,
+        "global_rows": 73,
+        "late_rows": 73,
+        "gradient_queries": 6
+      },
+      {
+        "index": 22,
+        "window_start": 176,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 19,
+        "gradient_queries": 6
+      },
+      {
+        "index": 23,
+        "window_start": 184,
+        "windows": 8,
+        "global_rows": 73,
+        "late_rows": 43,
+        "gradient_queries": 6
+      },
+      {
+        "index": 24,
+        "window_start": 192,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 42,
+        "gradient_queries": 6
+      },
+      {
+        "index": 25,
+        "window_start": 200,
+        "windows": 8,
+        "global_rows": 77,
+        "late_rows": 27,
+        "gradient_queries": 6
+      },
+      {
+        "index": 26,
+        "window_start": 208,
+        "windows": 8,
+        "global_rows": 79,
+        "late_rows": 60,
+        "gradient_queries": 6
+      },
+      {
+        "index": 27,
+        "window_start": 216,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 22,
+        "gradient_queries": 6
+      },
+      {
+        "index": 28,
+        "window_start": 224,
+        "windows": 8,
+        "global_rows": 76,
+        "late_rows": 46,
+        "gradient_queries": 6
+      },
+      {
+        "index": 29,
+        "window_start": 232,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 40,
+        "gradient_queries": 6
+      },
+      {
+        "index": 30,
+        "window_start": 240,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 30,
+        "gradient_queries": 6
+      },
+      {
+        "index": 31,
+        "window_start": 248,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 55,
+        "gradient_queries": 6
+      },
+      {
+        "index": 32,
+        "window_start": 256,
+        "windows": 8,
+        "global_rows": 71,
+        "late_rows": 21,
+        "gradient_queries": 6
+      },
+      {
+        "index": 33,
+        "window_start": 264,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 62,
+        "gradient_queries": 6
+      },
+      {
+        "index": 34,
+        "window_start": 272,
+        "windows": 8,
+        "global_rows": 76,
+        "late_rows": 13,
+        "gradient_queries": 6
+      },
+      {
+        "index": 35,
+        "window_start": 280,
+        "windows": 8,
+        "global_rows": 77,
+        "late_rows": 57,
+        "gradient_queries": 6
+      },
+      {
+        "index": 36,
+        "window_start": 288,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 2,
+        "gradient_queries": 6
+      },
+      {
+        "index": 37,
+        "window_start": 296,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 80,
+        "gradient_queries": 6
+      },
+      {
+        "index": 38,
+        "window_start": 304,
+        "windows": 8,
+        "global_rows": 76,
+        "late_rows": 16,
+        "gradient_queries": 6
+      },
+      {
+        "index": 39,
+        "window_start": 312,
+        "windows": 8,
+        "global_rows": 73,
+        "late_rows": 62,
+        "gradient_queries": 6
+      },
+      {
+        "index": 40,
+        "window_start": 320,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 27,
+        "gradient_queries": 6
+      },
+      {
+        "index": 41,
+        "window_start": 328,
+        "windows": 8,
+        "global_rows": 77,
+        "late_rows": 37,
+        "gradient_queries": 6
+      },
+      {
+        "index": 42,
+        "window_start": 336,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 58,
+        "gradient_queries": 6
+      },
+      {
+        "index": 43,
+        "window_start": 344,
+        "windows": 8,
+        "global_rows": 75,
+        "late_rows": 5,
+        "gradient_queries": 6
+      },
+      {
+        "index": 44,
+        "window_start": 352,
+        "windows": 8,
+        "global_rows": 73,
+        "late_rows": 72,
+        "gradient_queries": 6
+      },
+      {
+        "index": 45,
+        "window_start": 360,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 16,
+        "gradient_queries": 6
+      },
+      {
+        "index": 46,
+        "window_start": 368,
+        "windows": 8,
+        "global_rows": 78,
+        "late_rows": 48,
+        "gradient_queries": 6
+      },
+      {
+        "index": 47,
+        "window_start": 376,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 27,
+        "gradient_queries": 6
+      },
+      {
+        "index": 48,
+        "window_start": 384,
+        "windows": 8,
+        "global_rows": 77,
+        "late_rows": 57,
+        "gradient_queries": 6
+      },
+      {
+        "index": 49,
+        "window_start": 392,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 35,
+        "gradient_queries": 6
+      },
+      {
+        "index": 50,
+        "window_start": 400,
+        "windows": 8,
+        "global_rows": 71,
+        "late_rows": 31,
+        "gradient_queries": 6
+      },
+      {
+        "index": 51,
+        "window_start": 408,
+        "windows": 8,
+        "global_rows": 80,
+        "late_rows": 51,
+        "gradient_queries": 6
+      },
+      {
+        "index": 52,
+        "window_start": 416,
+        "windows": 8,
+        "global_rows": 79,
+        "late_rows": 19,
+        "gradient_queries": 6
+      },
+      {
+        "index": 53,
+        "window_start": 424,
+        "windows": 8,
+        "global_rows": 72,
+        "late_rows": 66,
+        "gradient_queries": 6
+      }
+    ],
+    "one_feature_forward_per_batch_per_seed": true,
+    "functional_autograd_grad": true,
+    "retain_until_last_nonempty_query": true,
+    "parameter_grad_buffers_remain_none": true,
+    "shared_buffers_and_weights_unchanged": true,
+    "extra_forward_or_probe_selection": false
+  },
+  "geometry": {
+    "groups": [
+      "translation",
+      "rotation",
+      "gripper"
+    ],
+    "blocks": [
+      "readout",
+      "fusion"
+    ],
+    "combined_block_derived": true,
+    "reported": [
+      "raw_l2_norm",
+      "within_block_norm_share",
+      "gradient_rms_per_coordinate",
+      "pairwise_cosine",
+      "aggregate_and_batch_distribution",
+      "between_batch_cancellation_ratio"
+    ],
+    "norm_share": "norm_g/sum_component_norms",
+    "zero_norm_epsilon": 1e-12,
+    "undefined_cosine": null,
+    "zero_total_norm_share": null
+  },
+  "translation_metrics": {
+    "target_norm_floor": 0.01,
+    "prediction_norm_floor": 1e-08,
+    "all_rows_rms_ratio": true,
+    "primary": "eligible_RMS_prediction_norm/eligible_RMS_target_norm",
+    "eligible": "target_xyz_norm>=0.01",
+    "secondary": [
+      "eligible_per_row_ratio_p10_p50_p90",
+      "fraction_ratio_le0.5",
+      "3D_direction_cosine_median",
+      "fraction_negative_direction",
+      "predicted_near_zero_fraction",
+      "relative_RMSE",
+      "near_zero_target_coverage",
+      "per_axis_target_mean_std_RMS_MSE"
+    ],
+    "predicted_zero_direction": "undefined_not_zero_cosine",
+    "target_near_zero_ratio": "excluded_and_coverage_reported",
+    "command_goal_scales": {
+      "translation_m_per_unit": 0.05,
+      "rotation_rad_per_unit": 0.5
+    },
+    "actual_object_displacement_inferred": false
+  },
+  "decision": {
+    "primary_scope": "late_half",
+    "minimum_eligible_rows": 100,
+    "minimum_eligible_fraction": 0.1,
+    "minimum_direction_rows": 100,
+    "minimum_direction_fraction": 0.5,
+    "relative_RMSE_at_least": 0.5,
+    "RMS_shrinkage_at_most": 0.5,
+    "direction_median_below": 0.5,
+    "norm_share_below": 0.1,
+    "cosine_at_most": -0.2,
+    "batch_fraction_at_least": 0.5,
+    "minimum_gradient_batches": 8,
+    "minimum_gradient_batch_coverage": 0.5,
+    "shared_blocks_both_required": true,
+    "underfit_and_gradient_signal_both_required": true,
+    "minimum_joint_signal_seeds": 2,
+    "three_outputs": [
+      "support_designing_one_weighted_candidate",
+      "no_prespecified_anomaly_on_fixed_source_probes",
+      "mixed_or_insufficient_evidence"
+    ],
+    "thresholds_are_descriptive_not_significance_tests": true,
+    "no_causal_certificate": true,
+    "no_global_exclusion": true,
+    "automatic_v7_weight_selection": false,
+    "v7_training_authorized": false,
+    "loss_change_authorized": false
+  },
+  "numeric_verification": {
+    "loss_atol": 1e-07,
+    "loss_rtol": 1e-06,
+    "geometry_atol": 1e-10,
+    "geometry_rtol": 1e-08,
+    "decision_tolerance": 0.0,
+    "boundary_disagreement": "stop_no_threshold_relaxation"
+  },
+  "input_packet": {
+    "required": true,
+    "path": "/data/zl202621/KECRL/results/libero-task7-action-component-audit-20261119-v1/input/source-packet.npz",
+    "packet_pin_not_yet_bound": true,
+    "availability_at_freeze": "not_persisted_in_checked_v3_training_outputs",
+    "feature_hash_expected": "39213f3fe9a9a0b47b06857feb289646ac302215934f7311bbe25e54f6c4fe9f",
+    "feature_hash_algorithm": "legacy_cache_hash_list_of_agent_hand_rows",
+    "uncompressed_bytes": 283406688,
+    "cache_preparation_receipt_required": true,
+    "members": {
+      "agent_features": {
+        "shape": [
+          432,
+          10,
+          512,
+          4,
+          4
+        ],
+        "dtype": "float32"
+      },
+      "hand_features": {
+        "shape": [
+          432,
+          10,
+          512,
+          4,
+          4
+        ],
+        "dtype": "float32"
+      },
+      "joint_states": {
+        "shape": [
+          432,
+          10,
+          7
+        ],
+        "dtype": "float32"
+      },
+      "gripper_states": {
+        "shape": [
+          432,
+          10,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "actions": {
+        "shape": [
+          432,
+          10,
+          7
+        ],
+        "dtype": "float32"
+      },
+      "valid_mask": {
+        "shape": [
+          432,
+          10
+        ],
+        "dtype": "bool"
+      },
+      "demo_index": {
+        "shape": [
+          432
+        ],
+        "dtype": "int64"
+      },
+      "start_index": {
+        "shape": [
+          432
+        ],
+        "dtype": "int64"
+      },
+      "demo_action_length": {
+        "shape": [
+          432
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  "input_preparation": {
+    "currently_authorized": false,
+    "required_if_verified_packet_missing": true,
+    "missing_packet_action": "deny_probe_execution",
+    "source_rebuild_proposal_only": true,
+    "new_unique_data_domain": false,
+    "source_fields": [
+      "obs/agentview_rgb",
+      "obs/eye_in_hand_rgb",
+      "obs/joint_states",
+      "obs/gripper_states",
+      "actions"
+    ],
+    "proposed_caps": {
+      "source_sha": 1,
+      "public_weight_sha": 1,
+      "public_weight_load": 1,
+      "model_create": 1,
+      "hdf5_opens": 2,
+      "hdf5_slices": 2160,
+      "dataset_items": 432,
+      "valid_rgb_images": 8376,
+      "padded_encoder_image_rows": 8640,
+      "frozen_encoder_forwards": 108,
+      "packet_writes": 1,
+      "policy_forwards": 0,
+      "gradient_queries": 0,
+      "optimizer_updates": 0,
+      "native_steps": 0,
+      "initial_state_reads": 0,
+      "query_reads": 0
+    },
+    "proposal_is_not_execution_authority": true
+  },
+  "primary_caps": {
+    "checkpoint_hashes": 3,
+    "checkpoint_loads": 3,
+    "model_creates": 3,
+    "input_packet_hashes": 1,
+    "input_packet_loads": 1,
+    "state_tensor_hash_checks": 6,
+    "policy_feature_forwards": 162,
+    "forward_rows": 12960,
+    "policy_image_forwards": 0,
+    "spatial_readouts": 324,
+    "spatial_image_rows": 25920,
+    "spatial_heatmaps": 6635520,
+    "spatial_probability_values": 106168320,
+    "spatial_coordinate_values": 13271040,
+    "spatial_entropy_values": 6635520,
+    "spatial_entropy_summaries": 0,
+    "action_output_values": 90720,
+    "valid_prediction_rows": 12564,
+    "global_scope_rows": 12564,
+    "late_scope_rows": 6309,
+    "functional_gradient_queries": 972,
+    "gradient_returned_coordinates": 1071719424,
+    "saved_aggregate_gradient_coordinates": 19846656,
+    "diagnostic_archives": 3,
+    "diagnostic_uncompressed_bytes_max": 201326592,
+    "diagnostic_file_bytes_max": 268435456,
+    "JSON_output_bytes_max": 8388608,
+    "resident_bytes_max": 4294967296,
+    "wall_seconds_max": 1800,
+    "optimizer_creates": 0,
+    "optimizer_steps": 0,
+    "parameter_updates": 0,
+    "parameter_grad_buffer_writes": 0,
+    "gradient_clips": 0,
+    "hdf5_opens": 0,
+    "hdf5_slices": 0,
+    "rgb_decodes": 0,
+    "frozen_encoder_forwards": 0,
+    "public_weight_reads": 0,
+    "initial_state_reads": 0,
+    "native_steps": 0,
+    "environment_creates": 0,
+    "query_reads": 0,
+    "private_geometry_reads": 0
+  },
+  "independent_audit_caps": {
+    "diagnostic_hashes": 3,
+    "diagnostic_archive_loads": 3,
+    "checkpoint_reads": 0,
+    "input_packet_reads": 0,
+    "policy_forwards": 0,
+    "gradient_queries": 0,
+    "hdf5_reads": 0,
+    "native_steps": 0,
+    "optimizer_updates": 0,
+    "formula_engine": "independent_NumPy_from_saved_predictions_targets_aggregate_vectors_and_batch_Gram",
+    "batch_Gram_formula_checks_only_not_claiming_reexecution": true
+  },
+  "saved_diagnostics": {
+    "per_seed_archives": 1,
+    "aggregate_gradient_shapes": {
+      "readout": [
+        2,
+        3,
+        1033728
+      ],
+      "fusion": [
+        2,
+        3,
+        68864
+      ]
+    },
+    "gradient_dtype": "float64",
+    "scope_order": [
+      "global",
+      "late_half"
+    ],
+    "component_order": [
+      "translation",
+      "rotation",
+      "gripper"
+    ],
+    "predictions_and_targets": "valid4188_by7_per_seed_with_demo_time_row_IDs",
+    "batch_Gram_shape": [
+      2,
+      2,
+      54,
+      3,
+      3
+    ],
+    "batch_Gram_axes": [
+      "scope",
+      "shared_block",
+      "canonical_batch",
+      "component",
+      "component"
+    ],
+    "exact_parameter_name_order": {
+      "readout": {
+        "visual_encoder.projection.channel_projection.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "visual_encoder.projection.coordinate_mlp.0.weight": [
+          1408,
+          512
+        ],
+        "visual_encoder.projection.coordinate_mlp.0.bias": [
+          1408
+        ],
+        "visual_encoder.projection.coordinate_mlp.2.weight": [
+          128,
+          1408
+        ],
+        "visual_encoder.projection.coordinate_mlp.2.bias": [
+          128
+        ]
+      },
+      "fusion": {
+        "fusion.0.weight": [
+          256,
+          268
+        ],
+        "fusion.0.bias": [
+          256
+        ]
+      }
+    },
+    "per_batch_norms_cosines_from_Gram": true,
+    "combined_block_from_sum_of_disjoint_block_Gram": true,
+    "original_tensor_hash_before_after": true,
+    "independent_recomputation": "NumPy_algebra_only_not_independent_forward_or_gradient"
+  },
+  "forbidden": [
+    "query",
+    "validation",
+    "held_out",
+    "qualification",
+    "reserved",
+    "final",
+    "initial_states",
+    "private_object_geometry",
+    "training_updates",
+    "environment_rollouts"
+  ],
+  "output": "/data/zl202621/KECRL/results/libero-task7-action-component-audit-20261119-v1",
+  "parents": {
+    "latest_science": {
+      "path": "/data/zl202621/KECRL/configs/libero-task7-window-focus_v6.json",
+      "sha256": "634bd74abf966a53b2dd08627686b754f729daf4936f8e482adc1f9d1f613cda"
+    },
+    "latest_binding": {
+      "path": "/data/zl202621/KECRL/configs/libero-task7-window-focus-handoff-binding_v6.json",
+      "sha256": "31fcbd5188d8368632df5823e170abf811d23a1db8137cbea15d7e736f974643"
+    },
+    "latest_evidence": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-window-focus-results-2026-11-19.json",
+      "sha256": "cfcc8c526dd964b5c072708119648eee988a198b21bb8cd550d71aaf4b1819a9"
+    },
+    "base_science": {
+      "path": "/data/zl202621/KECRL/configs/libero-task7-spatial-readout_v3.json",
+      "sha256": "95b0b7e1cf18349b3fd851c8fd298d9d2788431d24e501924376ab2acdabc009"
+    },
+    "base_binding": {
+      "path": "/data/zl202621/KECRL/configs/libero-task7-spatial-readout-handoff-binding_v3.json",
+      "sha256": "2e3ee54f68391094e21f6250eca7f42c3f4c3f2ef62886583a3d4bb559fc0208"
+    },
+    "base_training": {
+      "path": "/data/zl202621/KECRL/results/libero-task7-spatial-readout-20261117-v3/train/training.json",
+      "sha256": "78ed229581327c0eb90b53829427015d64ac6d9d1db644918e30b42e6023f74c"
+    },
+    "base_training_audit": {
+      "path": "/data/zl202621/KECRL/results/libero-task7-spatial-readout-20261117-v3/train/independent-audit.json",
+      "sha256": "2712b6b975a00b2dea423785efe1a20ce41b266512761a463c6464fcc1e589ed"
+    },
+    "window_metadata": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-window-focus-metadata-2026-11-19.json",
+      "sha256": "20db62e31156ce138c6d03e7d2cda35f3b176e43912ba7be027bcf04e1c67bbe"
+    },
+    "input_inventory": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-action-component-input-inventory-2026-11-19.json",
+      "sha256": "ebc20593c5ff61602525d24d5257f0f93d4b874408ae3a795c5c70fa621d7ec9"
+    },
+    "six_round_review": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-six-round-review-2026-11-19.json",
+      "sha256": "687fbf37abbf363e4a9d13ff5f62f166e2cd919c05a09a9bfbfa223ba78d54e0"
+    },
+    "v1_evidence": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-postgrasp-temporal-control-results-2026-11-15.json",
+      "sha256": "ca66e68aa2adcd0cf0ee595c1b77680fb3e0487afd591e0ed6ac210f0e504ece"
+    },
+    "v2_evidence": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-eef-xyz-control-results-2026-11-17.json",
+      "sha256": "3a6791d05c0e2d7013a1a1fca57bdfe7c1af490541826400f29b66ad5192167e"
+    },
+    "v3_evidence": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-spatial-readout-results-2026-11-17.json",
+      "sha256": "e4e79b3042373df7d31b1b37300ee2a204f432ffb2959f51c0661ebfcaccfe13"
+    },
+    "v4_evidence": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-view-specific-readout-results-2026-11-18.json",
+      "sha256": "e89eee71940a73dc35d41dd0eeee646db77ebce141b182262d357a2f772d2996"
+    },
+    "v5_evidence": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-action-chunk-results-2026-11-18.json",
+      "sha256": "b60dd5337ab4151dfa0f3a1380e03452a3b90f8e02b4c3fb8aef7f56708157a2"
+    }
+  }
+}

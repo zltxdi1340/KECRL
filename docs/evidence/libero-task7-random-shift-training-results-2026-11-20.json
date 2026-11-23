@@ -1,0 +1,596 @@
+{
+  "status": "training_complete_independently_audited_evaluation_waiting_resource",
+  "formal_result": false,
+  "at_UTC": "2026-11-20T00:16:47.907131+00:00",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift_v7.json",
+    "sha256": "7bf3f27f8e1b57e7df9e3cf8013752bc6136f6b27b2b1a43f2f98bfa58cd9b23"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-freeze-binding_v7.json",
+    "sha256": "3479dc35de5640b2aca962930e57718c24c858b044b315e2253977b7c389ad06"
+  },
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-training-binding_v7.json",
+    "sha256": "bd52d838ad672b01b9621164721d8c74a500bb809b9d0d449cffb0a2893fe7fd"
+  },
+  "handoff_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-handoff-binding_v7.json",
+    "sha256": "230aedd82236293cb30a67efe274d923c584463b0afae03c350890b42263e93d"
+  },
+  "training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/completion.json",
+    "sha256": "01f387e4dcc75b533a87b3393ef71ab3ead975cc9d3297e2e40d7591fe3a64b3"
+  },
+  "training": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/training.json",
+    "sha256": "0fc19c1a706bc730b6b96e936bdb00a43856438d99540dd617c15346c976d247"
+  },
+  "training_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/independent-audit.json",
+    "sha256": "76bab630689b522e24af9ee223483f86f1c4032210e1d0f2c8986dd6cd86908b"
+  },
+  "models": [
+    {
+      "seed": 20261106,
+      "controller": "identity_online_3a",
+      "trainable_parameters": 1499144,
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-random-shift-20261119-v7/task7-seed20261106-identity_online_3a-u500.pt",
+        "sha256": "7ad44375379d3377f74790b4c88d86a780219cb953c8db80af7570edb92ed7a5",
+        "weight_hash": "a4b858d83dad3a32fe2b3af2d83d71198a230fab65c10e1dcb69b7a72f2b8aa6"
+      },
+      "initial_state_sha256": "bbb579fbb1fb3095b9a30d07869b93fac421e5ecc5cfeabbaa5c628c6323f351",
+      "sampling_sha256": "cc7cad5079f7a4f875761c5196203f21a27ffdf1d3ffc23191ca2db85b77dc15",
+      "offsets_sha256": null,
+      "offset_axis_histograms": null,
+      "first50_own_input_loss": 0.09807450219988822,
+      "last50_own_input_loss": 0.021679892633110286,
+      "actual_optimizer_steps": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "seed": 20261106,
+      "controller": "window_shift4_online_3a",
+      "trainable_parameters": 1499144,
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-random-shift-20261119-v7/task7-seed20261106-window_shift4_online_3a-u500.pt",
+        "sha256": "492310b75e49e7be5852203363eff4849c64dadc35f2843bf4c30c34990f407e",
+        "weight_hash": "ea12a7847c9a1014d823361433f1b74c0e8e35e863cda0fb34dd8800c30ab9f4"
+      },
+      "initial_state_sha256": "bbb579fbb1fb3095b9a30d07869b93fac421e5ecc5cfeabbaa5c628c6323f351",
+      "sampling_sha256": "cc7cad5079f7a4f875761c5196203f21a27ffdf1d3ffc23191ca2db85b77dc15",
+      "offsets_sha256": "9d47f46373ec1893454dff7da195d473ac69b82e1ca00236640286b381b62495",
+      "offset_axis_histograms": [
+        [
+          [
+            401,
+            463,
+            446,
+            469,
+            454,
+            430,
+            453,
+            455,
+            429
+          ],
+          [
+            472,
+            459,
+            431,
+            453,
+            429,
+            404,
+            463,
+            434,
+            455
+          ]
+        ],
+        [
+          [
+            440,
+            454,
+            439,
+            443,
+            460,
+            472,
+            422,
+            448,
+            422
+          ],
+          [
+            439,
+            438,
+            445,
+            471,
+            435,
+            429,
+            442,
+            460,
+            441
+          ]
+        ]
+      ],
+      "first50_own_input_loss": 0.100198904722929,
+      "last50_own_input_loss": 0.029733435017988086,
+      "actual_optimizer_steps": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "seed": 20261107,
+      "controller": "identity_online_3a",
+      "trainable_parameters": 1499144,
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-random-shift-20261119-v7/task7-seed20261107-identity_online_3a-u500.pt",
+        "sha256": "fd858353998909ebdfcf87f5c6db6b0302708edc2d951bf611a0c1cde3c5f186",
+        "weight_hash": "77606e3ad1c30bb3e2660c1958a2cedbdda208141b70a2f1e3ae99f6697047e8"
+      },
+      "initial_state_sha256": "a3d3e4fc80ce539764d89681749c31855ddd13c3d2b2c402672f9b535c76d15c",
+      "sampling_sha256": "377e6dd12d743dd61008d31101b79f74c5392d791d02a23b2614aaa8aed92353",
+      "offsets_sha256": null,
+      "offset_axis_histograms": null,
+      "first50_own_input_loss": 0.09585257228463888,
+      "last50_own_input_loss": 0.0211674296669662,
+      "actual_optimizer_steps": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "seed": 20261107,
+      "controller": "window_shift4_online_3a",
+      "trainable_parameters": 1499144,
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-random-shift-20261119-v7/task7-seed20261107-window_shift4_online_3a-u500.pt",
+        "sha256": "d4fdfb9b7fc0f0f40402b6de0bf48efcee99d95601e5e0b106c472b0034a5402",
+        "weight_hash": "7f5e2fa4cf3d4ce7ad5f3abfd9d84039d378eae9f5004db06b8af80d22c7a864"
+      },
+      "initial_state_sha256": "a3d3e4fc80ce539764d89681749c31855ddd13c3d2b2c402672f9b535c76d15c",
+      "sampling_sha256": "377e6dd12d743dd61008d31101b79f74c5392d791d02a23b2614aaa8aed92353",
+      "offsets_sha256": "c6fe511088e1a4f7124f9339245e1f5564944cdd252a7537a9f02a36c1bdeaa7",
+      "offset_axis_histograms": [
+        [
+          [
+            438,
+            455,
+            424,
+            438,
+            418,
+            425,
+            469,
+            478,
+            455
+          ],
+          [
+            454,
+            437,
+            462,
+            443,
+            420,
+            419,
+            465,
+            457,
+            443
+          ]
+        ],
+        [
+          [
+            423,
+            437,
+            448,
+            429,
+            424,
+            462,
+            461,
+            452,
+            464
+          ],
+          [
+            461,
+            452,
+            417,
+            453,
+            446,
+            475,
+            416,
+            454,
+            426
+          ]
+        ]
+      ],
+      "first50_own_input_loss": 0.09808003630489111,
+      "last50_own_input_loss": 0.02566302452236414,
+      "actual_optimizer_steps": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "seed": 20261108,
+      "controller": "identity_online_3a",
+      "trainable_parameters": 1499144,
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-random-shift-20261119-v7/task7-seed20261108-identity_online_3a-u500.pt",
+        "sha256": "5b5cc7e9187e951fee15da7d7667fb642c232419d3ec15181324455f9a006488",
+        "weight_hash": "952542994df73e0054d679946f8944db44bc0e5fd84ca8cb420d63549bd6616a"
+      },
+      "initial_state_sha256": "d786b08b1c2e608c822a95ebdc51159b6b255e6b068d44acd1a9fc3f4f2c484b",
+      "sampling_sha256": "0e6989d8af9e79664a3ce3f59ba5cfa8849482b7716add727d991965ecba60d3",
+      "offsets_sha256": null,
+      "offset_axis_histograms": null,
+      "first50_own_input_loss": 0.10412035882472992,
+      "last50_own_input_loss": 0.022646567365154625,
+      "actual_optimizer_steps": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "seed": 20261108,
+      "controller": "window_shift4_online_3a",
+      "trainable_parameters": 1499144,
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-task7-random-shift-20261119-v7/task7-seed20261108-window_shift4_online_3a-u500.pt",
+        "sha256": "73a5b0906a025260aeb478bf1343d06777963c1e41c9cc65944209b185ab8dd8",
+        "weight_hash": "035aa0d456a359a59d6f66f42fae17a0aea7b12056a9685f3b0c8891f10d3eb2"
+      },
+      "initial_state_sha256": "d786b08b1c2e608c822a95ebdc51159b6b255e6b068d44acd1a9fc3f4f2c484b",
+      "sampling_sha256": "0e6989d8af9e79664a3ce3f59ba5cfa8849482b7716add727d991965ecba60d3",
+      "offsets_sha256": "043c550e1936f39eb5c8896755004d1a12446fa2e1877692a7607348ba6e2a27",
+      "offset_axis_histograms": [
+        [
+          [
+            421,
+            442,
+            409,
+            464,
+            444,
+            433,
+            463,
+            462,
+            462
+          ],
+          [
+            447,
+            492,
+            436,
+            408,
+            439,
+            427,
+            462,
+            465,
+            424
+          ]
+        ],
+        [
+          [
+            450,
+            425,
+            438,
+            393,
+            485,
+            477,
+            459,
+            437,
+            436
+          ],
+          [
+            443,
+            410,
+            439,
+            435,
+            448,
+            464,
+            447,
+            451,
+            463
+          ]
+        ]
+      ],
+      "first50_own_input_loss": 0.11115697711706161,
+      "last50_own_input_loss": 0.0309678450319916,
+      "actual_optimizer_steps": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ]
+    }
+  ],
+  "training_ledger": {
+    "caps": {
+      "train_forward": 3000,
+      "backward": 3000,
+      "optimizer": 3000,
+      "checkpoint": 6,
+      "model_create": 6,
+      "source_sha": 1,
+      "public_weight_sha": 1,
+      "public_weight_load": 1,
+      "dataset_items": 432,
+      "hdf5_opens": 2,
+      "hdf5_slices": 2160,
+      "frozen_encoder": 6000,
+      "frozen_encoder_image_rows": 480000,
+      "spatial_readout": 6000,
+      "spatial_image_rows": 480000,
+      "spatial_heatmaps": 122880000,
+      "spatial_probability_values": 1966080000,
+      "spatial_coordinate_values": 245760000,
+      "spatial_entropy_values": 122880000,
+      "entropy_training_summaries": 3000,
+      "action_output_values": 1680000,
+      "zero_xyz_coordinate_writes": 720000,
+      "identity_pair_transforms": 1500,
+      "identity_image_rows": 240000,
+      "shifted_pair_transforms": 1500,
+      "shifted_image_rows": 240000,
+      "augmentation_rng_calls": 1500,
+      "augmentation_integer_draws": 48000,
+      "minibatch_rng_calls": 3000,
+      "minibatch_window_draws": 24000,
+      "offset_trace_hash_updates": 1500,
+      "parity_forward": 0,
+      "feature_cache_builds": 0,
+      "feature_cache_reads": 0,
+      "initial_row_loads": 0,
+      "numeric_rows": 0,
+      "native_steps": 0,
+      "eef_payload_reads": 0,
+      "private_object_state_reads": 0,
+      "extra_render_calls": 0
+    },
+    "counts": {
+      "train_forward": {
+        "attempted": 3000,
+        "completed": 3000
+      },
+      "backward": {
+        "attempted": 3000,
+        "completed": 3000
+      },
+      "optimizer": {
+        "attempted": 3000,
+        "completed": 3000
+      },
+      "checkpoint": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "model_create": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "source_sha": {
+        "attempted": 1,
+        "completed": 1
+      },
+      "public_weight_sha": {
+        "attempted": 1,
+        "completed": 1
+      },
+      "public_weight_load": {
+        "attempted": 1,
+        "completed": 1
+      },
+      "dataset_items": {
+        "attempted": 432,
+        "completed": 432
+      },
+      "hdf5_opens": {
+        "attempted": 2,
+        "completed": 2
+      },
+      "hdf5_slices": {
+        "attempted": 2160,
+        "completed": 2160
+      },
+      "frozen_encoder": {
+        "attempted": 6000,
+        "completed": 6000
+      },
+      "frozen_encoder_image_rows": {
+        "attempted": 480000,
+        "completed": 480000
+      },
+      "spatial_readout": {
+        "attempted": 6000,
+        "completed": 6000
+      },
+      "spatial_image_rows": {
+        "attempted": 480000,
+        "completed": 480000
+      },
+      "spatial_heatmaps": {
+        "attempted": 122880000,
+        "completed": 122880000
+      },
+      "spatial_probability_values": {
+        "attempted": 1966080000,
+        "completed": 1966080000
+      },
+      "spatial_coordinate_values": {
+        "attempted": 245760000,
+        "completed": 245760000
+      },
+      "spatial_entropy_values": {
+        "attempted": 122880000,
+        "completed": 122880000
+      },
+      "entropy_training_summaries": {
+        "attempted": 3000,
+        "completed": 3000
+      },
+      "action_output_values": {
+        "attempted": 1680000,
+        "completed": 1680000
+      },
+      "zero_xyz_coordinate_writes": {
+        "attempted": 720000,
+        "completed": 720000
+      },
+      "identity_pair_transforms": {
+        "attempted": 1500,
+        "completed": 1500
+      },
+      "identity_image_rows": {
+        "attempted": 240000,
+        "completed": 240000
+      },
+      "shifted_pair_transforms": {
+        "attempted": 1500,
+        "completed": 1500
+      },
+      "shifted_image_rows": {
+        "attempted": 240000,
+        "completed": 240000
+      },
+      "augmentation_rng_calls": {
+        "attempted": 1500,
+        "completed": 1500
+      },
+      "augmentation_integer_draws": {
+        "attempted": 48000,
+        "completed": 48000
+      },
+      "minibatch_rng_calls": {
+        "attempted": 3000,
+        "completed": 3000
+      },
+      "minibatch_window_draws": {
+        "attempted": 24000,
+        "completed": 24000
+      },
+      "offset_trace_hash_updates": {
+        "attempted": 1500,
+        "completed": 1500
+      },
+      "parity_forward": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "feature_cache_builds": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "feature_cache_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "initial_row_loads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "numeric_rows": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "native_steps": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "eef_payload_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "private_object_state_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "extra_render_calls": {
+        "attempted": 0,
+        "completed": 0
+      }
+    },
+    "elapsed_seconds": 47.53562017099466
+  },
+  "training_seconds": 47.53562017099466,
+  "peak_cuda_allocated_bytes": 358285312,
+  "peak_rss_bytes": 2001063936,
+  "checks": 4062,
+  "tests": 58,
+  "science_dependencies": 1070,
+  "training_dependencies": 1080,
+  "handoff_dependencies": 1083,
+  "raw_source_domain": "task7_meta_support_demos0..29_only",
+  "initial_state_reads": 0,
+  "native_steps": 0,
+  "handoff_episodes": 0,
+  "continuation_decision": null,
+  "full_episodes": 0,
+  "resource_gate": "physical_GPU1_no_compute_processes_memory_le512MiB_util_le5percent",
+  "historical_control_bitwise_reproduction_claimed": false,
+  "checkpoint_selection": false,
+  "execution_contract": {
+    "path": "/data/zl202621/KECRL/docs/libero-task7-random-shift-execution-contract-v7-2026-11-20.md",
+    "sha256": "118f0c99a28686c7dd9d27e71c6d3f154f180c209bdbe76eee5fd7664af18140"
+  }
+}

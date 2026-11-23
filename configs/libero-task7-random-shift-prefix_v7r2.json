@@ -1,0 +1,63 @@
+{
+  "kind": "libero_v7_approved_segmented_prefix_gate",
+  "version": 2,
+  "prior_config": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-gpu0-evaluation_v7.json",
+    "sha256": "e0e2aa67cec196ac9bc608e99b03bfbb5f36f0ccc5ce7e89fc4efe4f2ffbf8c3"
+  },
+  "prior_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-gpu0-handoff-binding_v7.json",
+    "sha256": "4692003b9c1c634087c97c2188e23c404d3025b5529cb8365f84f96a346f8fff"
+  },
+  "prior_stop": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-gpu0-evaluation-20261120-v7/handoff/failure.json",
+    "sha256": "6db3463dfcbe210a5eafa7af3fce5f35c76ec22ff88609ff25ec08b5608ecf9d"
+  },
+  "approved_proposal": {
+    "path": "/data/zl202621/KECRL/docs/libero-task7-random-shift-prefix-revision-proposal-v7-2026-11-20.md",
+    "sha256": "cfa274ead3cf4d66bb75145a8dbf621ccacb71c34c48ec07b8595e33e2eefd66"
+  },
+  "original_science": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift_v7.json",
+    "sha256": "7bf3f27f8e1b57e7df9e3cf8013752bc6136f6b27b2b1a43f2f98bfa58cd9b23"
+  },
+  "training": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/training.json",
+    "sha256": "0fc19c1a706bc730b6b96e936bdb00a43856438d99540dd617c15346c976d247"
+  },
+  "training_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/independent-audit.json",
+    "sha256": "76bab630689b522e24af9ee223483f86f1c4032210e1d0f2c8986dd6cd86908b"
+  },
+  "training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/completion.json",
+    "sha256": "01f387e4dcc75b533a87b3393ef71ab3ead975cc9d3297e2e40d7591fe3a64b3"
+  },
+  "physical_gpu": 0,
+  "GPU_UUID": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+  "runtime_environment": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "MUJOCO_EGL_DEVICE_ID": "0",
+    "MUJOCO_GL": "egl",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "output": "/data/zl202621/KECRL/results/libero-task7-random-shift-prefix-20261120-v7r2",
+  "prefix_gate": {
+    "reset": "bitwise_exact",
+    "public_state_action_outcome": "bitwise_exact",
+    "strict_RGB_frames": "a-9..a_inclusive",
+    "bounded_RGB_frames": "1..a-10_inclusive",
+    "maximum_absolute_channel_difference": 1,
+    "maximum_differing_pixels_per_frame_per_camera": 16,
+    "comparison": "current_control_vs_candidate_only",
+    "warnings": "all_changed_channel_coordinates_and_signed_delta"
+  },
+  "new_training_updates": 0,
+  "previous_native_steps": 1072,
+  "new_handoff_native_step_cap": 15980,
+  "full_requires_new_binding_and_audited_handoff_pass": true
+}

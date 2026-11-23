@@ -1,0 +1,38 @@
+{
+  "status": "training_audited_handoff_resource_wait_expired",
+  "at_UTC": "2026-11-20T00:23:07.612765+00:00",
+  "queue_pipeline": {
+    "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-execution-20261119-v7/evaluation-pipeline.json",
+    "sha256": "95db2ee909b4013ae185d57bfba8fa8a6ca335849065f8cb7e3dbb9ede53ece3"
+  },
+  "queue_events": {
+    "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-execution-20261119-v7/queue-events.jsonl",
+    "sha256": "dbfa0065bf21b1eebee28c496ae5de6c002bf900b0d3d21fd52745cd7ab4fa7b"
+  },
+  "training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/completion.json",
+    "sha256": "01f387e4dcc75b533a87b3393ef71ab3ead975cc9d3297e2e40d7591fe3a64b3"
+  },
+  "gpu_query": "0, GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe, 4, 0\n1, GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff, 2852, 0\n",
+  "compute_processes": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff, 3096632, 2842, /opt/anaconda3/bin/python\n",
+  "handoff_episodes": 0,
+  "initial_state_reads": 0,
+  "native_steps": 0,
+  "continuation_decision": null,
+  "full_episodes": 0,
+  "scientific_dependencies": 1070,
+  "training_dependencies": 1080,
+  "handoff_dependencies": 1083,
+  "old_visible_files_preserved": 2111,
+  "other_user_process_touched": false,
+  "device_changed": false,
+  "next_action_requires": "GPU1 meets original idle gate, or user explicitly chooses a newly versioned GPU0 evaluation; never rerun training",
+  "durable_resource_snapshot": {
+    "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-execution-20261119-v7/resource-wait-expired.json",
+    "sha256": "8392d1e6606b4d48c2d287d81d7545e927213154456e584a8764bcc67c8a8f4d"
+  },
+  "training_evidence": {
+    "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-random-shift-training-results-2026-11-20.json",
+    "sha256": "cc3408a01b42158b3ff0057e569c73b1974995e94014a83ac809bdf0a6cf75ca"
+  }
+}

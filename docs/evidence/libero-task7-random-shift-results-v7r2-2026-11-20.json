@@ -1,0 +1,792 @@
+{
+  "status": "complete_independently_audited_v7_random_shift_handoff_candidate_rejected",
+  "formal_result": false,
+  "at_UTC": "2026-11-20T01:14:09.518418+00:00",
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-prefix_v7r2.json",
+    "sha256": "28907a2234f015da1fba7fee6c2bf4407ec7ef9eed0af0018885fa95d3cb9a7e"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-prefix-handoff-binding_v7r2.json",
+    "sha256": "9ac0b6bc088070a9d978b85d5bd9badf7d6aea804ca3e37321bd37bff453c275"
+  },
+  "execution_dependencies": 1105,
+  "original_training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/completion.json",
+    "sha256": "01f387e4dcc75b533a87b3393ef71ab3ead975cc9d3297e2e40d7591fe3a64b3"
+  },
+  "primary": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-prefix-20261120-v7r2/handoff/result.json",
+    "sha256": "ba0b64c22cdaac23e8311523da9c9f11168532c13d435bc35a12aed141e76e3c"
+  },
+  "audit": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-prefix-20261120-v7r2/handoff/independent-audit.json",
+    "sha256": "8beb679d9a1d9d4258435e64ed2065899c94a395c13e7a46574a1cba6ff00e7b"
+  },
+  "completion": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-prefix-20261120-v7r2/handoff/completion.json",
+    "sha256": "93ab46999968a7a5462b3e6dd3f428dbbdd619b040aa8d267cb42554b455ca59"
+  },
+  "runtime": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-prefix-20261120-v7r2/handoff-runtime.json",
+    "sha256": "bc6b9d1bf0adfe45b003eb43b577dd5158cdab204db80e1b77e46e9f850a6c37"
+  },
+  "pipeline": {
+    "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-prefix-20261120-v7r2/pipeline.json",
+    "sha256": "4590fa522163c7d45c86c51ac34660f01309b9a4f9de25e076161de91cef5410"
+  },
+  "decision": {
+    "stage": "handoff",
+    "pairs": 22,
+    "totals": {
+      "identity_online_3a": 10,
+      "window_shift4_online_3a": 11
+    },
+    "per_seed": {
+      "20261106": {
+        "identity_online_3a": 7,
+        "window_shift4_online_3a": 8
+      },
+      "20261107": {
+        "identity_online_3a": 3,
+        "window_shift4_online_3a": 1
+      },
+      "20261108": {
+        "identity_online_3a": 0,
+        "window_shift4_online_3a": 2
+      }
+    },
+    "required_net": 4,
+    "gain_fraction": "1/22",
+    "gates": {
+      "net_gain_at_least_threshold": false,
+      "each_seed_nonregressing": false
+    },
+    "passed": false
+  },
+  "pairs": [
+    {
+      "source_id": "flip00-unchanged",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 3,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 113,
+        "controlled_steps": 38
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 110,
+        "controlled_steps": 35
+      }
+    },
+    {
+      "source_id": "flip00-confirm5",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 3,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 131,
+        "controlled_steps": 56
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 128,
+        "controlled_steps": 53
+      }
+    },
+    {
+      "source_id": "flip01-unchanged",
+      "seed": 20261106,
+      "anchor_step": 150,
+      "initial_state_index": 5,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 150
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 150
+      }
+    },
+    {
+      "source_id": "flip01-confirm5",
+      "seed": 20261106,
+      "anchor_step": 150,
+      "initial_state_index": 5,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 150
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 150
+      }
+    },
+    {
+      "source_id": "flip03-unchanged",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 11,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 139,
+        "controlled_steps": 64
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 132,
+        "controlled_steps": 57
+      }
+    },
+    {
+      "source_id": "flip03-confirm5",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 11,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 128,
+        "controlled_steps": 53
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 126,
+        "controlled_steps": 51
+      }
+    },
+    {
+      "source_id": "flip04-unchanged",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 13,
+      "cell": "candidate_only",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 225
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 132,
+        "controlled_steps": 57
+      }
+    },
+    {
+      "source_id": "flip04-confirm5",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 13,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 225
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 225
+      }
+    },
+    {
+      "source_id": "flip05-unchanged",
+      "seed": 20261106,
+      "anchor_step": 100,
+      "initial_state_index": 15,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 141,
+        "controlled_steps": 41
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 140,
+        "controlled_steps": 40
+      }
+    },
+    {
+      "source_id": "flip05-confirm5",
+      "seed": 20261106,
+      "anchor_step": 100,
+      "initial_state_index": 15,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 170,
+        "controlled_steps": 70
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 168,
+        "controlled_steps": 68
+      }
+    },
+    {
+      "source_id": "flip06-unchanged",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 17,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 123,
+        "controlled_steps": 48
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 117,
+        "controlled_steps": 42
+      }
+    },
+    {
+      "source_id": "flip06-confirm5",
+      "seed": 20261106,
+      "anchor_step": 75,
+      "initial_state_index": 17,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 225
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 225
+      }
+    },
+    {
+      "source_id": "flip08-unchanged",
+      "seed": 20261107,
+      "anchor_step": 100,
+      "initial_state_index": 13,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      }
+    },
+    {
+      "source_id": "flip08-confirm5",
+      "seed": 20261107,
+      "anchor_step": 100,
+      "initial_state_index": 13,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      }
+    },
+    {
+      "source_id": "flip09-unchanged",
+      "seed": 20261107,
+      "anchor_step": 125,
+      "initial_state_index": 14,
+      "cell": "both_success",
+      "control": {
+        "success": true,
+        "terminal_step": 133,
+        "controlled_steps": 8
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 235,
+        "controlled_steps": 110
+      }
+    },
+    {
+      "source_id": "flip09-confirm5",
+      "seed": 20261107,
+      "anchor_step": 125,
+      "initial_state_index": 14,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 175
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 175
+      }
+    },
+    {
+      "source_id": "flip10-unchanged",
+      "seed": 20261107,
+      "anchor_step": 100,
+      "initial_state_index": 18,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      }
+    },
+    {
+      "source_id": "flip10-confirm5",
+      "seed": 20261107,
+      "anchor_step": 100,
+      "initial_state_index": 18,
+      "cell": "both_fail",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      }
+    },
+    {
+      "source_id": "flip11-unchanged",
+      "seed": 20261107,
+      "anchor_step": 200,
+      "initial_state_index": 14,
+      "cell": "control_only",
+      "control": {
+        "success": true,
+        "terminal_step": 222,
+        "controlled_steps": 22
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 100
+      }
+    },
+    {
+      "source_id": "flip11-confirm5",
+      "seed": 20261107,
+      "anchor_step": 200,
+      "initial_state_index": 14,
+      "cell": "control_only",
+      "control": {
+        "success": true,
+        "terminal_step": 226,
+        "controlled_steps": 26
+      },
+      "candidate": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 100
+      }
+    },
+    {
+      "source_id": "flip12-unchanged",
+      "seed": 20261108,
+      "anchor_step": 100,
+      "initial_state_index": 5,
+      "cell": "candidate_only",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 137,
+        "controlled_steps": 37
+      }
+    },
+    {
+      "source_id": "flip12-confirm5",
+      "seed": 20261108,
+      "anchor_step": 100,
+      "initial_state_index": 5,
+      "cell": "candidate_only",
+      "control": {
+        "success": false,
+        "terminal_step": 300,
+        "controlled_steps": 200
+      },
+      "candidate": {
+        "success": true,
+        "terminal_step": 174,
+        "controlled_steps": 74
+      }
+    }
+  ],
+  "cells": {
+    "both_success": [
+      "flip00-unchanged",
+      "flip00-confirm5",
+      "flip03-unchanged",
+      "flip03-confirm5",
+      "flip05-unchanged",
+      "flip05-confirm5",
+      "flip06-unchanged",
+      "flip09-unchanged"
+    ],
+    "candidate_only": [
+      "flip04-unchanged",
+      "flip12-unchanged",
+      "flip12-confirm5"
+    ],
+    "control_only": [
+      "flip11-unchanged",
+      "flip11-confirm5"
+    ],
+    "both_fail": [
+      "flip01-unchanged",
+      "flip01-confirm5",
+      "flip04-confirm5",
+      "flip06-confirm5",
+      "flip08-unchanged",
+      "flip08-confirm5",
+      "flip09-confirm5",
+      "flip10-unchanged",
+      "flip10-confirm5"
+    ]
+  },
+  "common_success_control_cost": {
+    "common_success_pairs": 8,
+    "control_mean_steps": 47.25,
+    "candidate_mean_steps": 57,
+    "per_pair_deltas": {
+      "flip00-unchanged": -3,
+      "flip00-confirm5": -3,
+      "flip03-unchanged": -7,
+      "flip03-confirm5": -2,
+      "flip05-unchanged": -1,
+      "flip05-confirm5": -2,
+      "flip06-unchanged": -6,
+      "flip09-unchanged": 102
+    }
+  },
+  "source_scope": "task7 source development only;22 frozen postgrasp states, no sealed roles",
+  "actual_native_steps": 12805,
+  "previous_stopped_version_native_steps": 1072,
+  "cumulative_evaluation_native_steps": 13877,
+  "new_training_updates": 0,
+  "original_total_training_updates": 3000,
+  "primary_seconds": 674.2626444770722,
+  "processes": [
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.run_libero_random_shift_prefix_v7r2",
+        "--config",
+        "configs/libero-task7-random-shift-prefix_v7r2.json",
+        "--binding",
+        "/data/zl202621/KECRL/configs/libero-task7-random-shift-prefix-handoff-binding_v7r2.json",
+        "--stage",
+        "handoff"
+      ],
+      "pid": 3244971,
+      "returncode": 0,
+      "wall_seconds": 689.9864725659136,
+      "peak_rss_bytes": 3115507712,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-prefix-20261120-v7r2/handoff-console.txt",
+        "sha256": "0b9b9bb8624ebed400812e4acae8c523e12fcdbe305d97d0f458524e52e0f22f"
+      }
+    },
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.audit_libero_random_shift_prefix_v7r2",
+        "--config",
+        "configs/libero-task7-random-shift-prefix_v7r2.json",
+        "--binding",
+        "/data/zl202621/KECRL/configs/libero-task7-random-shift-prefix-handoff-binding_v7r2.json",
+        "--stage",
+        "handoff"
+      ],
+      "pid": 3260468,
+      "returncode": 0,
+      "wall_seconds": 20.48639971599914,
+      "peak_rss_bytes": 242778112,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-prefix-20261120-v7r2/handoff-audit-console.txt",
+        "sha256": "a9133c1adbe12db572d6822e2e4569b8f575a2bdfa8f84c5f5d59f2060f50cc2"
+      }
+    }
+  ],
+  "independent_checks": 146687,
+  "prefix_comparisons": 2372,
+  "strict_prefix_frames": 242,
+  "bounded_unread_frames": 2130,
+  "render_warning_frames": 0,
+  "actual_prefix_RGB_all_bitwise_exact": true,
+  "physical_or_model_work_added_by_audit": 0,
+  "full_episodes": 0,
+  "tests_passed": 19,
+  "full_pytest_run": false,
+  "ledger": {
+    "caps": {
+      "model_create": 6,
+      "checkpoint_sha": 6,
+      "checkpoint_load": 6,
+      "model_weight_checks": 12,
+      "adapters": 44,
+      "resets": 556,
+      "episodes": 44,
+      "prefix_actions": 4700,
+      "warm_forward": 396,
+      "policy_forward": 8500,
+      "policy_actions": 8500,
+      "frozen_encoder": 17792,
+      "temporal_rows": 8896,
+      "spatial_readout": 17792,
+      "spatial_image_rows": 17792,
+      "spatial_heatmaps": 4554752,
+      "spatial_probability_values": 72876032,
+      "spatial_coordinate_values": 9109504,
+      "spatial_entropy_values": 4554752,
+      "entropy_evaluation_summaries": 8896,
+      "zero_xyz_coordinate_writes": 26688,
+      "zero_steps": 2780,
+      "native_steps": 15980,
+      "initial_row_loads": 1,
+      "numeric_rows": 19,
+      "observations": 13756,
+      "rgb_frames": 27512,
+      "raw_rgb_bytes": 1352269824,
+      "source_episode_parses": 22,
+      "source_episode_bytes": 16777216,
+      "source_scalar_projections": 58948,
+      "backwards": 0,
+      "optimizer_updates": 0,
+      "hdf5_reads": 0,
+      "public_weight_reads": 0,
+      "eef_payload_reads": 0,
+      "private_object_state_reads": 0,
+      "extra_render_calls": 0,
+      "action_output_values": 62272,
+      "spatial_readout_control": 8896,
+      "spatial_readout_candidate": 8896,
+      "training_augmentation_calls": 0,
+      "augmentation_rng_calls": 0,
+      "prefix_reference_frames": 2372,
+      "prefix_pair_comparisons": 2372,
+      "prefix_reference_bytes": 233262480
+    },
+    "counts": {
+      "model_create": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "checkpoint_sha": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "checkpoint_load": {
+        "attempted": 6,
+        "completed": 6
+      },
+      "model_weight_checks": {
+        "attempted": 12,
+        "completed": 12
+      },
+      "adapters": {
+        "attempted": 44,
+        "completed": 44
+      },
+      "resets": {
+        "attempted": 556,
+        "completed": 556
+      },
+      "episodes": {
+        "attempted": 44,
+        "completed": 44
+      },
+      "prefix_actions": {
+        "attempted": 4700,
+        "completed": 4700
+      },
+      "warm_forward": {
+        "attempted": 396,
+        "completed": 396
+      },
+      "policy_forward": {
+        "attempted": 5325,
+        "completed": 5325
+      },
+      "policy_actions": {
+        "attempted": 5325,
+        "completed": 5325
+      },
+      "frozen_encoder": {
+        "attempted": 11442,
+        "completed": 11442
+      },
+      "temporal_rows": {
+        "attempted": 5721,
+        "completed": 5721
+      },
+      "spatial_readout": {
+        "attempted": 11442,
+        "completed": 11442
+      },
+      "spatial_image_rows": {
+        "attempted": 11442,
+        "completed": 11442
+      },
+      "spatial_heatmaps": {
+        "attempted": 2929152,
+        "completed": 2929152
+      },
+      "spatial_probability_values": {
+        "attempted": 46866432,
+        "completed": 46866432
+      },
+      "spatial_coordinate_values": {
+        "attempted": 5858304,
+        "completed": 5858304
+      },
+      "spatial_entropy_values": {
+        "attempted": 2929152,
+        "completed": 2929152
+      },
+      "entropy_evaluation_summaries": {
+        "attempted": 5721,
+        "completed": 5721
+      },
+      "zero_xyz_coordinate_writes": {
+        "attempted": 17163,
+        "completed": 17163
+      },
+      "zero_steps": {
+        "attempted": 2780,
+        "completed": 2780
+      },
+      "native_steps": {
+        "attempted": 12805,
+        "completed": 12805
+      },
+      "initial_row_loads": {
+        "attempted": 1,
+        "completed": 1
+      },
+      "numeric_rows": {
+        "attempted": 19,
+        "completed": 19
+      },
+      "observations": {
+        "attempted": 10581,
+        "completed": 10581
+      },
+      "rgb_frames": {
+        "attempted": 21162,
+        "completed": 21162
+      },
+      "raw_rgb_bytes": {
+        "attempted": 1040154624,
+        "completed": 1040154624
+      },
+      "source_episode_parses": {
+        "attempted": 22,
+        "completed": 22
+      },
+      "source_episode_bytes": {
+        "attempted": 4642666,
+        "completed": 4642666
+      },
+      "source_scalar_projections": {
+        "attempted": 58948,
+        "completed": 58948
+      },
+      "backwards": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "optimizer_updates": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "hdf5_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "public_weight_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "eef_payload_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "private_object_state_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "extra_render_calls": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "action_output_values": {
+        "attempted": 40047,
+        "completed": 40047
+      },
+      "spatial_readout_control": {
+        "attempted": 5948,
+        "completed": 5948
+      },
+      "spatial_readout_candidate": {
+        "attempted": 5494,
+        "completed": 5494
+      },
+      "training_augmentation_calls": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "augmentation_rng_calls": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "prefix_reference_frames": {
+        "attempted": 2372,
+        "completed": 2372
+      },
+      "prefix_pair_comparisons": {
+        "attempted": 2372,
+        "completed": 2372
+      },
+      "prefix_reference_bytes": {
+        "attempted": 233262480,
+        "completed": 233262480
+      }
+    },
+    "elapsed_seconds": 674.2626444770722
+  },
+  "historical_v3_control_used_for_gate": false,
+  "automatic_retry": false,
+  "checkpoint_selection": "all_six_original_last500",
+  "checkpoint_training_repeated": false
+}

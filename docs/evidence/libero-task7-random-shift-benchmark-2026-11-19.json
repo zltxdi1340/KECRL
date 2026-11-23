@@ -1,0 +1,2007 @@
+{
+  "status": "complete_invented_cpu_gpu_benchmark",
+  "research_result": false,
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-benchmark_v7.json",
+    "sha256": "90dbdc0cc3d7392154536f7fa0ccb18342ee11e73dfd8f045921d6888a04ae57"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-benchmark-binding_v7.json",
+    "sha256": "c857a95c0b0874fb0f594f1a561aadfabd477f6742c4ed485f5a670d73f62e70"
+  },
+  "devices": {
+    "cpu": {
+      "status": "complete_invented_device_benchmark",
+      "device": "cpu",
+      "hardware": {
+        "name": "single_thread_CPU",
+        "physical_index": null
+      },
+      "config": {
+        "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-benchmark_v7.json",
+        "sha256": "90dbdc0cc3d7392154536f7fa0ccb18342ee11e73dfd8f045921d6888a04ae57"
+      },
+      "binding": {
+        "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-benchmark-binding_v7.json",
+        "sha256": "c857a95c0b0874fb0f594f1a561aadfabd477f6742c4ed485f5a670d73f62e70"
+      },
+      "encoder_forwards": 20,
+      "image_rows": 1600,
+      "repeat_bitwise": true,
+      "state_unchanged": true,
+      "human_state_hash": "80558c7b317add8851e4e5763e5c847fe9c0326806aee72826aae70a3ba67bf0",
+      "human_input_hash": "cdbac7460f319d9029d42903bd4cf15e54ed9edf3795b201c6f0d419c97f0dc2",
+      "records": [
+        {
+          "index": 0,
+          "timed": false,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              2,
+              -3
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -3
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              -3,
+              -1
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              3,
+              -4
+            ]
+          ],
+          "transfer_seconds": 4.6869972720742226e-06,
+          "transform_seconds": 0.029017286957241595,
+          "encoder_seconds": 0.9193539859261364,
+          "total_seconds": 0.94837595988065
+        },
+        {
+          "index": 1,
+          "timed": false,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              2,
+              -3
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -3
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              -3,
+              -1
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              3,
+              -4
+            ]
+          ],
+          "transfer_seconds": 4.746951162815094e-06,
+          "transform_seconds": 0.018091795034706593,
+          "encoder_seconds": 0.9194986679358408,
+          "total_seconds": 0.9375952099217102
+        },
+        {
+          "index": 2,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 6.2390463426709175e-06,
+          "transform_seconds": 0.00403315294533968,
+          "encoder_seconds": 0.9301853810902685,
+          "total_seconds": 0.9342247730819508
+        },
+        {
+          "index": 3,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              -4
+            ],
+            [
+              -4,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              -3,
+              -4
+            ],
+            [
+              -1,
+              -2
+            ],
+            [
+              2,
+              -3
+            ]
+          ],
+          "transfer_seconds": 5.958951078355312e-06,
+          "transform_seconds": 0.01883400895167142,
+          "encoder_seconds": 0.8610166880534962,
+          "total_seconds": 0.879856655956246
+        },
+        {
+          "index": 4,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 8.943025022745132e-06,
+          "transform_seconds": 0.004442612989805639,
+          "encoder_seconds": 0.9345643720589578,
+          "total_seconds": 0.9390159280737862
+        },
+        {
+          "index": 5,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              4,
+              -2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              -3,
+              -2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              -4
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              -3,
+              -3
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "transfer_seconds": 6.309011951088905e-06,
+          "transform_seconds": 0.01189061300829053,
+          "encoder_seconds": 0.8692409960785881,
+          "total_seconds": 0.8811379180988297
+        },
+        {
+          "index": 6,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 9.153969585895538e-06,
+          "transform_seconds": 0.005188702023588121,
+          "encoder_seconds": 0.9345558340428397,
+          "total_seconds": 0.9397536900360137
+        },
+        {
+          "index": 7,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              1,
+              4
+            ],
+            [
+              -1,
+              -2
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              -2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              -3,
+              2
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "transfer_seconds": 6.029033102095127e-06,
+          "transform_seconds": 0.023507592966780066,
+          "encoder_seconds": 0.8645712729776278,
+          "total_seconds": 0.88808489497751
+        },
+        {
+          "index": 8,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 9.424984455108643e-06,
+          "transform_seconds": 0.006641980027779937,
+          "encoder_seconds": 0.9326283329864964,
+          "total_seconds": 0.9392797379987314
+        },
+        {
+          "index": 9,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              -3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              -4,
+              -2
+            ],
+            [
+              -4,
+              -4
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              4,
+              -2
+            ]
+          ],
+          "transfer_seconds": 6.349990144371986e-06,
+          "transform_seconds": 0.014028187957592309,
+          "encoder_seconds": 0.9146809470839798,
+          "total_seconds": 0.9287154850317165
+        },
+        {
+          "index": 10,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 9.184004738926888e-06,
+          "transform_seconds": 0.005389295052736998,
+          "encoder_seconds": 0.9322841069661081,
+          "total_seconds": 0.937682586023584
+        },
+        {
+          "index": 11,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "transfer_seconds": 6.008893251419067e-06,
+          "transform_seconds": 0.02498701203148812,
+          "encoder_seconds": 0.8629321010084823,
+          "total_seconds": 0.8879251219332218
+        },
+        {
+          "index": 12,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 8.882954716682434e-06,
+          "transform_seconds": 0.006888875039294362,
+          "encoder_seconds": 0.9336005550576374,
+          "total_seconds": 0.9404983130516484
+        },
+        {
+          "index": 13,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              -4,
+              0
+            ],
+            [
+              1,
+              -3
+            ],
+            [
+              3,
+              -2
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          "transfer_seconds": 6.158952601253986e-06,
+          "transform_seconds": 0.013413337990641594,
+          "encoder_seconds": 0.9185406670439988,
+          "total_seconds": 0.9319601639872417
+        },
+        {
+          "index": 14,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 1.0445015504956245e-05,
+          "transform_seconds": 0.0011772910365834832,
+          "encoder_seconds": 0.9331080740084872,
+          "total_seconds": 0.9342958100605756
+        },
+        {
+          "index": 15,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              -2,
+              -4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -4,
+              2
+            ],
+            [
+              3,
+              -1
+            ],
+            [
+              2,
+              -3
+            ],
+            [
+              4,
+              -1
+            ]
+          ],
+          "transfer_seconds": 6.1389291658997536e-06,
+          "transform_seconds": 0.030090317013673484,
+          "encoder_seconds": 0.8150041040498763,
+          "total_seconds": 0.8451005599927157
+        },
+        {
+          "index": 16,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 9.194016456604004e-06,
+          "transform_seconds": 0.006854162900708616,
+          "encoder_seconds": 0.9356557440478355,
+          "total_seconds": 0.9425191009650007
+        },
+        {
+          "index": 17,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              -2
+            ]
+          ],
+          "transfer_seconds": 6.219022907316685e-06,
+          "transform_seconds": 0.01044074003584683,
+          "encoder_seconds": 0.9097036808962002,
+          "total_seconds": 0.9201506399549544
+        },
+        {
+          "index": 18,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 9.955023415386677e-06,
+          "transform_seconds": 0.001237882999703288,
+          "encoder_seconds": 0.9201440529432148,
+          "total_seconds": 0.9213918909663334
+        },
+        {
+          "index": 19,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              -1,
+              2
+            ],
+            [
+              -1,
+              4
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              -4,
+              -2
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              -4
+            ]
+          ],
+          "transfer_seconds": 5.507958121597767e-06,
+          "transform_seconds": 0.01575323101133108,
+          "encoder_seconds": 0.9176461750175804,
+          "total_seconds": 0.9334049139870331
+        }
+      ],
+      "timed": {
+        "identity_online_3a": {
+          "batches": 9,
+          "encoder_mean_seconds": 0.931858494800205,
+          "encoder_p95_seconds": 0.9352191952522844,
+          "transform_mean_seconds": 0.0046504394461711245,
+          "transfer_mean_seconds": 9.046893359886275e-06,
+          "total_mean_seconds": 0.936517981139736,
+          "total_p95_seconds": 0.9417107857996598
+        },
+        "window_shift4_online_3a": {
+          "batches": 9,
+          "encoder_mean_seconds": 0.8814818480233144,
+          "encoder_p95_seconds": 0.9181828702334315,
+          "transform_mean_seconds": 0.018105004551923938,
+          "transfer_mean_seconds": 6.075638035933177e-06,
+          "total_mean_seconds": 0.8995929282132743,
+          "total_p95_seconds": 0.9328270139871165
+        }
+      },
+      "tf32": false,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "deterministic_algorithms": true,
+      "dtype": "float32",
+      "AMP": false,
+      "cpu_threads": 1,
+      "interop_threads": 1,
+      "torch": "2.4.1+cu124",
+      "torchvision": "0.19.1+cu124",
+      "CUDA": "12.4",
+      "cudnn": 90100,
+      "peak_gpu_allocated_bytes": 0,
+      "peak_rss_bytes": 849149952,
+      "process_body_seconds": 19.007121111033484,
+      "optimizer_updates": 0,
+      "research_payload_reads": 0,
+      "research_payload_hashes": 0,
+      "public_weight_loads": 0,
+      "policy_forwards": 0,
+      "backwards": 0,
+      "native_steps": 0,
+      "initial_state_reads": 0
+    },
+    "cuda:0": {
+      "status": "complete_invented_device_benchmark",
+      "device": "cuda:0",
+      "hardware": {
+        "physical_index": "0",
+        "uuid": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+        "name": "NVIDIA GeForce RTX 4090",
+        "memory_total_mib": "49140",
+        "memory_used_mib": "4",
+        "utilization_percent": "0",
+        "driver": "580.178.04"
+      },
+      "config": {
+        "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-benchmark_v7.json",
+        "sha256": "90dbdc0cc3d7392154536f7fa0ccb18342ee11e73dfd8f045921d6888a04ae57"
+      },
+      "binding": {
+        "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-benchmark-binding_v7.json",
+        "sha256": "c857a95c0b0874fb0f594f1a561aadfabd477f6742c4ed485f5a670d73f62e70"
+      },
+      "encoder_forwards": 20,
+      "image_rows": 1600,
+      "repeat_bitwise": true,
+      "state_unchanged": true,
+      "human_state_hash": "80558c7b317add8851e4e5763e5c847fe9c0326806aee72826aae70a3ba67bf0",
+      "human_input_hash": "cdbac7460f319d9029d42903bd4cf15e54ed9edf3795b201c6f0d419c97f0dc2",
+      "records": [
+        {
+          "index": 0,
+          "timed": false,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              2,
+              -3
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -3
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              -3,
+              -1
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              3,
+              -4
+            ]
+          ],
+          "transfer_seconds": 0.0002996930852532387,
+          "transform_seconds": 0.06318347400519997,
+          "encoder_seconds": 0.1542239369591698,
+          "total_seconds": 0.217707104049623
+        },
+        {
+          "index": 1,
+          "timed": false,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              2,
+              -3
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -3
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              -3,
+              -1
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              3,
+              -4
+            ]
+          ],
+          "transfer_seconds": 0.00028268794994801283,
+          "transform_seconds": 0.0005972640356048942,
+          "encoder_seconds": 0.0039112200029194355,
+          "total_seconds": 0.0047911719884723425
+        },
+        {
+          "index": 2,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.00024401897098869085,
+          "transform_seconds": 8.469796739518642e-05,
+          "encoder_seconds": 0.0038559160893782973,
+          "total_seconds": 0.004184633027762175
+        },
+        {
+          "index": 3,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              -4
+            ],
+            [
+              -4,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              -3,
+              -4
+            ],
+            [
+              -1,
+              -2
+            ],
+            [
+              2,
+              -3
+            ]
+          ],
+          "transfer_seconds": 0.0002314599696546793,
+          "transform_seconds": 0.0004461359931156039,
+          "encoder_seconds": 0.003848974942229688,
+          "total_seconds": 0.004526570904999971
+        },
+        {
+          "index": 4,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.0002588919596746564,
+          "transform_seconds": 7.930002175271511e-05,
+          "encoder_seconds": 0.00384874502196908,
+          "total_seconds": 0.0041869370033964515
+        },
+        {
+          "index": 5,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              4,
+              -2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              -3,
+              -2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              -4
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              -3,
+              -3
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "transfer_seconds": 0.00023002899251878262,
+          "transform_seconds": 0.0003950579557567835,
+          "encoder_seconds": 0.0038404520601034164,
+          "total_seconds": 0.0044655390083789825
+        },
+        {
+          "index": 6,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.0002295880112797022,
+          "transform_seconds": 8.756306488066912e-05,
+          "encoder_seconds": 0.003851187997497618,
+          "total_seconds": 0.0041683390736579895
+        },
+        {
+          "index": 7,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              1,
+              4
+            ],
+            [
+              -1,
+              -2
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              -2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              -3,
+              2
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "transfer_seconds": 0.0002431180328130722,
+          "transform_seconds": 0.0003780919359996915,
+          "encoder_seconds": 0.003846060950309038,
+          "total_seconds": 0.004467270919121802
+        },
+        {
+          "index": 8,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.0002290270058438182,
+          "transform_seconds": 7.866905070841312e-05,
+          "encoder_seconds": 0.0038568780291825533,
+          "total_seconds": 0.004164574085734785
+        },
+        {
+          "index": 9,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              -3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              -4,
+              -2
+            ],
+            [
+              -4,
+              -4
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              4,
+              -2
+            ]
+          ],
+          "transfer_seconds": 0.00023606698960065842,
+          "transform_seconds": 0.0003781629493460059,
+          "encoder_seconds": 0.003841352998279035,
+          "total_seconds": 0.004455582937225699
+        },
+        {
+          "index": 10,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.00022840604651719332,
+          "transform_seconds": 7.861910853534937e-05,
+          "encoder_seconds": 0.0038488850696012378,
+          "total_seconds": 0.0041559102246537805
+        },
+        {
+          "index": 11,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "transfer_seconds": 0.00022884609643369913,
+          "transform_seconds": 0.00039448693860322237,
+          "encoder_seconds": 0.003842676058411598,
+          "total_seconds": 0.00446600909344852
+        },
+        {
+          "index": 12,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.0002291869604960084,
+          "transform_seconds": 7.919000927358866e-05,
+          "encoder_seconds": 0.0038462510565295815,
+          "total_seconds": 0.004154628026299179
+        },
+        {
+          "index": 13,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              -4,
+              0
+            ],
+            [
+              1,
+              -3
+            ],
+            [
+              3,
+              -2
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.00022856600116938353,
+          "transform_seconds": 0.0003841909347102046,
+          "encoder_seconds": 0.003805889980867505,
+          "total_seconds": 0.004418646916747093
+        },
+        {
+          "index": 14,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.0002284760121256113,
+          "transform_seconds": 7.87489116191864e-05,
+          "encoder_seconds": 0.003790827002376318,
+          "total_seconds": 0.004098051926121116
+        },
+        {
+          "index": 15,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              -2,
+              -4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -4,
+              2
+            ],
+            [
+              3,
+              -1
+            ],
+            [
+              2,
+              -3
+            ],
+            [
+              4,
+              -1
+            ]
+          ],
+          "transfer_seconds": 0.0002290569245815277,
+          "transform_seconds": 0.0004079570062458515,
+          "encoder_seconds": 0.0037900960305705667,
+          "total_seconds": 0.004427109961397946
+        },
+        {
+          "index": 16,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.0002277649473398924,
+          "transform_seconds": 7.761793676763773e-05,
+          "encoder_seconds": 0.0038013330195099115,
+          "total_seconds": 0.004106715903617442
+        },
+        {
+          "index": 17,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 1,
+          "rows": 80,
+          "offsets": [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              -2
+            ]
+          ],
+          "transfer_seconds": 0.00022839591838419437,
+          "transform_seconds": 0.00039439694955945015,
+          "encoder_seconds": 0.0038291449891403317,
+          "total_seconds": 0.004451937857083976
+        },
+        {
+          "index": 18,
+          "timed": true,
+          "arm": "identity_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "transfer_seconds": 0.00022913701832294464,
+          "transform_seconds": 7.852900307625532e-05,
+          "encoder_seconds": 0.003838389995507896,
+          "total_seconds": 0.004146056016907096
+        },
+        {
+          "index": 19,
+          "timed": true,
+          "arm": "window_shift4_online_3a",
+          "view": 0,
+          "rows": 80,
+          "offsets": [
+            [
+              -1,
+              2
+            ],
+            [
+              -1,
+              4
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              -4,
+              -2
+            ],
+            [
+              4,
+              -3
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              -4
+            ]
+          ],
+          "transfer_seconds": 0.00022880698088556528,
+          "transform_seconds": 0.00039929396007210016,
+          "encoder_seconds": 0.003831427893601358,
+          "total_seconds": 0.004459528834559023
+        }
+      ],
+      "timed": {
+        "identity_online_3a": {
+          "batches": 9,
+          "encoder_mean_seconds": 0.003837601475728055,
+          "encoder_p95_seconds": 0.003856493253260851,
+          "transform_mean_seconds": 8.032611933433347e-05,
+          "transfer_mean_seconds": 0.00023383299250983528,
+          "total_mean_seconds": 0.0041517605875722235,
+          "total_p95_seconds": 0.004186015413142741
+        },
+        "window_shift4_online_3a": {
+          "batches": 9,
+          "encoder_mean_seconds": 0.003830675100390282,
+          "encoder_p95_seconds": 0.0038478093454614283,
+          "transform_mean_seconds": 0.0003975305137121015,
+          "transfer_mean_seconds": 0.00023159398956017362,
+          "total_mean_seconds": 0.004459799603662557,
+          "total_p95_seconds": 0.004502850910648703
+        }
+      },
+      "tf32": false,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "deterministic_algorithms": true,
+      "dtype": "float32",
+      "AMP": false,
+      "cpu_threads": 1,
+      "interop_threads": 1,
+      "torch": "2.4.1+cu124",
+      "torchvision": "0.19.1+cu124",
+      "CUDA": "12.4",
+      "cudnn": 90100,
+      "peak_gpu_allocated_bytes": 255788032,
+      "peak_rss_bytes": 1065787392,
+      "process_body_seconds": 1.0749986560549587,
+      "optimizer_updates": 0,
+      "research_payload_reads": 0,
+      "research_payload_hashes": 0,
+      "public_weight_loads": 0,
+      "policy_forwards": 0,
+      "backwards": 0,
+      "native_steps": 0,
+      "initial_state_reads": 0
+    }
+  },
+  "worker_results": {
+    "cpu": {
+      "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-benchmark-20261119-v7/cpu.json",
+      "sha256": "49f67a3ee0e28cac9a229a5a601716c980d66938034e6f13550d42572e590d0d"
+    },
+    "cuda:0": {
+      "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-benchmark-20261119-v7/gpu0.json",
+      "sha256": "a0a4826d42ce1d2af1fce9d0bdf357c78e089c36b7a3b6d4f6466d37971fa368"
+    }
+  },
+  "processes": [
+    {
+      "device": "cpu",
+      "pid": 3175604,
+      "returncode": 0,
+      "wall_seconds": 20.124638232053258,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-freeze-20261119-v7/benchmark-cpu.log",
+        "sha256": "3801e284c5511e5236eb292f5f4a3cc36d8786b74c1564e62bccaaec6e6fe743"
+      }
+    },
+    {
+      "device": "cuda:0",
+      "pid": 3175751,
+      "returncode": 0,
+      "wall_seconds": 2.2153654240537435,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-task7-random-shift-freeze-20261119-v7/benchmark-gpu0.log",
+        "sha256": "72cbe60a8580f632fc48786281b3e93fe9f4c8d123ebc937114e774ca877daa0"
+      }
+    }
+  ],
+  "encoder_forwards": 40,
+  "image_rows": 3200,
+  "optimizer_updates": 0,
+  "research_payload_reads": 0,
+  "research_payload_hashes": 0,
+  "native_steps": 0,
+  "runtime_plan": {
+    "training_device": "cuda:0",
+    "physical_GPU": 0,
+    "GPU_UUID": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "selection": "lower_worst_arm_p95_total_after_both_bitwise_checks_no_policy_metrics",
+    "encoder_seconds_extrapolated": 23.00482972835501,
+    "encoder_transform_transfer_seconds_extrapolated": 25.834680573704343,
+    "conservative_p95_path_seconds": 27.017105463892218,
+    "training_wall_seconds_max": 600,
+    "wall_formula": "max(600,ceil((5*6000*max_arm_p95_total+180)/60)*60)",
+    "limitation": "blank_backbone_encoding_calibration_not_full_training_or_accuracy_benchmark",
+    "source_loading_head_backward_optimizer_checkpoint_overhead_in_headroom_only": true,
+    "gpu_allocated_bytes_max": 8589934592,
+    "resident_bytes_max": 4294967296,
+    "automatic_fallback_or_batch_change": false
+  }
+}

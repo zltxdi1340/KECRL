@@ -1,0 +1,154 @@
+{
+  "status": "scientific_frozen_execution_not_bound",
+  "formal_result": false,
+  "at_UTC": "2026-11-23T04:39:06.765664+00:00",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-science_v1.json",
+    "sha256": "99d39623c0d42dfce5b2a4c3f84a6273a1b55e0fcbddb8b68c33890f370d6302"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-scientific-freeze_v1.json",
+    "sha256": "7c67bc53fd9d1eee4ac0380dc535487d57132b80ea4f6fa1d42facf9b5491794"
+  },
+  "scientific_dependencies": 1010,
+  "declared_historical_pins_preserved_not_reopened": 107,
+  "new_implementation": [
+    {
+      "path": "/data/zl202621/KECRL/src/skills/libero_pick_place_spt_v3.py",
+      "sha256": "688470b93bcb365185531c5b0ab5c55968ee52bc4d4f3667b8582c119455d5e8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml_v3.py",
+      "sha256": "05193fdc7205a2c3bbdeb3a02916d18238c93f2289fab1fef8936aee810d969a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_source_abc_protocol.py",
+      "sha256": "d21028c6688599c25a4f437ef36537da986f164afd07fa8f2411cec115d63c43"
+    }
+  ],
+  "legacy_files_preserved": [
+    {
+      "path": "/data/zl202621/KECRL/src/skills/libero_pick_place_spt.py",
+      "sha256": "23f6a46ece0fccfb55337d107ac1566e2192a4e05858b68514eb566316376200"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml.py",
+      "sha256": "d428efc93e56caec7f917daeb3f9374cfbb60329949dad7300c3c46364341ac8"
+    }
+  ],
+  "protocol": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-source-abc-scientific-protocol-2026-11-23.md",
+    "sha256": "e3c2c793b6d5d231810261fe2d3cf6f2247b81125b4a1775175878d95e9d66a1"
+  },
+  "tests": {
+    "passed": 113,
+    "by_module": {
+      "tests.test_libero_v3_spt_fomaml": 23,
+      "tests.test_libero_v3_source_abc_protocol": 45,
+      "tests.test_libero_bc_fomaml": 15,
+      "tests.test_libero_pick_place_spt": 6,
+      "tests.test_libero_spatial_readout_policy_v3": 24
+    },
+    "junit": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-abc-scientific-freeze-20261123-v1/tests-ready.xml",
+      "sha256": "45aa306f2b7d5bd1d33b8655c3ad2b680d1a69257d2e29af099b9e5f23609038"
+    },
+    "console": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-abc-scientific-freeze-20261123-v1/tests-ready.log",
+      "sha256": "485deaf7656baf362bda545ca8834a7ee17056dc310f0431f31a59dc36085cc1"
+    },
+    "full_pytest_run": false
+  },
+  "synthetic_adaptation": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-abc-scientific-freeze-20261123-v1/human-adapt500.json",
+    "sha256": "1feff45d8eea022a753eb0ac81ea1664138fac287ea56dd2aeb4ee4445170ec1"
+  },
+  "environment": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-abc-scientific-freeze-20261123-v1/environment.log",
+    "sha256": "bc51fbd8a06c7cb10720c8a302a1356eea85fea277a31e0f8fab1061474abad0"
+  },
+  "policy_parameters": 1499144,
+  "context_parameters": 19789,
+  "generator_parameters": 1518933,
+  "planned_budget": {
+    "policy_trainable_parameters": 1499144,
+    "context_parameters": 19789,
+    "generator_trainable_parameters": 1518933,
+    "source_generator_instances": 18,
+    "source_outer_optimizer_updates": 600,
+    "disposable_source_sgd_updates": 1200,
+    "source_data_gradient_calls": 4800,
+    "generator_vjp_calls": 2400,
+    "target_policies": 18,
+    "target_adaptation_updates": 9000,
+    "target_query_forwards_max": 2304,
+    "training_forwards": 13800,
+    "policy_forwards_training_and_query_max": 16104,
+    "spatial_readout_calls_training_and_query_max": 32208,
+    "source_gradient_coordinates": 7195891200,
+    "source_inner_coordinate_writes": 1798972800,
+    "generator_gradient_coordinates": 3645439200,
+    "generator_optimizer_coordinate_writes": 911359800,
+    "target_adaptation_coordinate_writes": 13492296000,
+    "window_cache_constructions_max": 20,
+    "windows_per_role_max": 1024,
+    "dataset_items_max": 20480,
+    "hdf5_slice_calls_max": 102400,
+    "hdf5_opens_max": 40,
+    "source_hdf5_sha_max": 10,
+    "public_weight_sha_max": 1,
+    "public_weight_load_max": 1,
+    "frozen_encoder_calls_cache_max": 5120,
+    "frozen_encoder_image_rows_cache_max": 409600,
+    "feature_cache_payload_bytes_per_fold_max": 6710886400,
+    "target_last500_checkpoints": 18,
+    "source_last50_checkpoints": 12,
+    "closed_loop_episodes": 360,
+    "adapters": 18,
+    "resets": 360,
+    "stabilization_steps": 1800,
+    "closed_loop_policy_actions_max": 108000,
+    "native_steps_max": 109800,
+    "closed_loop_encoder_calls_max": 216000,
+    "initial_banks": 2,
+    "initial_rows_decoded": 40,
+    "validation_episodes": 0,
+    "heldout_episodes": 0,
+    "qualification_episodes": 0,
+    "extra_render_calls": 0
+  },
+  "planned_seeds": [
+    2026112301,
+    2026112302,
+    2026112303
+  ],
+  "continuation": {
+    "comparisons": [
+      "B_fomaml-A_original",
+      "B_fomaml-C_pooled_bc"
+    ],
+    "minimum_gain_successes_per_120": 6,
+    "per_seed_net_nonnegative": true,
+    "strict_winning_seeds_at_least": 2,
+    "per_probe_net_successes_minimum": -3,
+    "denominator_per_probe": 60,
+    "development_gate_only": true,
+    "active_SPT_acceptance": false,
+    "validation_auto_unlock": false,
+    "heldout_auto_unlock": false
+  },
+  "research_payload_reads": 0,
+  "research_payload_sha": 0,
+  "research_model_forwards": 0,
+  "research_gradient_queries": 0,
+  "research_training_updates": 0,
+  "research_initial_reads": 0,
+  "research_native_steps": 0,
+  "source_execution_binding_created": false,
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "active_SPT_accepted": false,
+  "module_registered": false,
+  "Knowledge_updated": false
+}

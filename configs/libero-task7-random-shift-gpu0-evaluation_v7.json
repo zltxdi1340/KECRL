@@ -1,0 +1,51 @@
+{
+  "kind": "libero_random_shift_v7_gpu0_evaluation_revision",
+  "version": 1,
+  "original_science": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift_v7.json",
+    "sha256": "7bf3f27f8e1b57e7df9e3cf8013752bc6136f6b27b2b1a43f2f98bfa58cd9b23"
+  },
+  "original_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-freeze-binding_v7.json",
+    "sha256": "3479dc35de5640b2aca962930e57718c24c858b044b315e2253977b7c389ad06"
+  },
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-task7-random-shift-training-binding_v7.json",
+    "sha256": "bd52d838ad672b01b9621164721d8c74a500bb809b9d0d449cffb0a2893fe7fd"
+  },
+  "training": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/training.json",
+    "sha256": "0fc19c1a706bc730b6b96e936bdb00a43856438d99540dd617c15346c976d247"
+  },
+  "training_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/independent-audit.json",
+    "sha256": "76bab630689b522e24af9ee223483f86f1c4032210e1d0f2c8986dd6cd86908b"
+  },
+  "training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-task7-random-shift-20261119-v7/train/completion.json",
+    "sha256": "01f387e4dcc75b533a87b3393ef71ab3ead975cc9d3297e2e40d7591fe3a64b3"
+  },
+  "physical_gpu": 0,
+  "GPU_UUID": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+  "runtime_environment": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "MUJOCO_EGL_DEVICE_ID": "0",
+    "MUJOCO_GL": "egl",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "output": "/data/zl202621/KECRL/results/libero-task7-random-shift-gpu0-evaluation-20261120-v7",
+  "training_updates": 0,
+  "prefix_tolerance": 0,
+  "RGB_tolerance": 0,
+  "model_selection": "all_six_original_audited_last500",
+  "allowed_config_changes": [
+    "runtime_environment",
+    "output",
+    "numeric.eval_device"
+  ],
+  "full_requires_new_binding_and_audited_handoff_pass": true
+}

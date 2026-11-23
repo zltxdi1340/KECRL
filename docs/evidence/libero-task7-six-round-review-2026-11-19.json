@@ -1,0 +1,246 @@
+{
+  "status": "metadata_only_six_round_review",
+  "formal_result": false,
+  "sources": {
+    "v1": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-postgrasp-temporal-control-results-2026-11-15.json",
+      "sha256": "ca66e68aa2adcd0cf0ee595c1b77680fb3e0487afd591e0ed6ac210f0e504ece"
+    },
+    "v2": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-eef-xyz-control-results-2026-11-17.json",
+      "sha256": "3a6791d05c0e2d7013a1a1fca57bdfe7c1af490541826400f29b66ad5192167e"
+    },
+    "v3": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-spatial-readout-results-2026-11-17.json",
+      "sha256": "e4e79b3042373df7d31b1b37300ee2a204f432ffb2959f51c0661ebfcaccfe13"
+    },
+    "v4": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-view-specific-readout-results-2026-11-18.json",
+      "sha256": "e89eee71940a73dc35d41dd0eeee646db77ebce141b182262d357a2f772d2996"
+    },
+    "v5": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-action-chunk-results-2026-11-18.json",
+      "sha256": "b60dd5337ab4151dfa0f3a1380e03452a3b90f8e02b4c3fb8aef7f56708157a2"
+    },
+    "v6": {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-task7-window-focus-results-2026-11-19.json",
+      "sha256": "cfcc8c526dd964b5c072708119648eee988a198b21bb8cd550d71aaf4b1819a9"
+    }
+  },
+  "rounds": [
+    {
+      "version": 1,
+      "control": 3,
+      "candidate": 4,
+      "net": 1,
+      "each_seed_nonregressing": true,
+      "passed": false,
+      "per_seed": {
+        "20261106": {
+          "frame_mlp": 0,
+          "gru_window10": 1
+        },
+        "20261107": {
+          "frame_mlp": 3,
+          "gru_window10": 3
+        },
+        "20261108": {
+          "frame_mlp": 0,
+          "gru_window10": 0
+        }
+      }
+    },
+    {
+      "version": 2,
+      "control": 8,
+      "candidate": 10,
+      "net": 2,
+      "each_seed_nonregressing": false,
+      "passed": false,
+      "per_seed": {
+        "20261106": {
+          "zero_xyz_mlp": 4,
+          "cached_xyz_mlp": 7
+        },
+        "20261107": {
+          "zero_xyz_mlp": 4,
+          "cached_xyz_mlp": 3
+        },
+        "20261108": {
+          "zero_xyz_mlp": 0,
+          "cached_xyz_mlp": 0
+        }
+      }
+    },
+    {
+      "version": 3,
+      "control": 8,
+      "candidate": 11,
+      "net": 3,
+      "each_seed_nonregressing": false,
+      "passed": false,
+      "per_seed": {
+        "20261106": {
+          "flat_zero_xyz": 4,
+          "spatial_coordinates_zero_xyz": 8
+        },
+        "20261107": {
+          "flat_zero_xyz": 4,
+          "spatial_coordinates_zero_xyz": 3
+        },
+        "20261108": {
+          "flat_zero_xyz": 0,
+          "spatial_coordinates_zero_xyz": 0
+        }
+      }
+    },
+    {
+      "version": 4,
+      "control": 8,
+      "candidate": 10,
+      "net": 2,
+      "each_seed_nonregressing": true,
+      "passed": false,
+      "per_seed": {
+        "20261106": {
+          "flat_zero_xyz": 4,
+          "view_specific_spatial_zero_xyz": 6
+        },
+        "20261107": {
+          "flat_zero_xyz": 4,
+          "view_specific_spatial_zero_xyz": 4
+        },
+        "20261108": {
+          "flat_zero_xyz": 0,
+          "view_specific_spatial_zero_xyz": 0
+        }
+      }
+    },
+    {
+      "version": 5,
+      "control": 11,
+      "candidate": 7,
+      "net": -4,
+      "each_seed_nonregressing": false,
+      "passed": false,
+      "per_seed": {
+        "20261106": {
+          "h1_spatial_control": 8,
+          "joint_h4_k1_spatial": 5
+        },
+        "20261107": {
+          "h1_spatial_control": 3,
+          "joint_h4_k1_spatial": 0
+        },
+        "20261108": {
+          "h1_spatial_control": 0,
+          "joint_h4_k1_spatial": 2
+        }
+      }
+    },
+    {
+      "version": 6,
+      "control": 11,
+      "candidate": 7,
+      "net": -4,
+      "each_seed_nonregressing": false,
+      "passed": false,
+      "per_seed": {
+        "20261106": {
+          "uniform_shared_3a": 8,
+          "late_half_x3_shared_3a": 2
+        },
+        "20261107": {
+          "uniform_shared_3a": 3,
+          "late_half_x3_shared_3a": 3
+        },
+        "20261108": {
+          "uniform_shared_3a": 0,
+          "late_half_x3_shared_3a": 2
+        }
+      }
+    }
+  ],
+  "anchor_comparison": [
+    {
+      "anchor_step": 75,
+      "pairs": 8,
+      "source_ids": [
+        "flip00-unchanged",
+        "flip00-confirm5",
+        "flip03-unchanged",
+        "flip03-confirm5",
+        "flip04-unchanged",
+        "flip04-confirm5",
+        "flip06-unchanged",
+        "flip06-confirm5"
+      ],
+      "shared3A": 6,
+      "v5": 3,
+      "v6": 0
+    },
+    {
+      "anchor_step": 100,
+      "pairs": 8,
+      "source_ids": [
+        "flip05-unchanged",
+        "flip05-confirm5",
+        "flip08-unchanged",
+        "flip08-confirm5",
+        "flip10-unchanged",
+        "flip10-confirm5",
+        "flip12-unchanged",
+        "flip12-confirm5"
+      ],
+      "shared3A": 2,
+      "v5": 4,
+      "v6": 4
+    },
+    {
+      "anchor_step": 125,
+      "pairs": 2,
+      "source_ids": [
+        "flip09-unchanged",
+        "flip09-confirm5"
+      ],
+      "shared3A": 1,
+      "v5": 0,
+      "v6": 1
+    },
+    {
+      "anchor_step": 150,
+      "pairs": 2,
+      "source_ids": [
+        "flip01-unchanged",
+        "flip01-confirm5"
+      ],
+      "shared3A": 0,
+      "v5": 0,
+      "v6": 0
+    },
+    {
+      "anchor_step": 200,
+      "pairs": 2,
+      "source_ids": [
+        "flip11-unchanged",
+        "flip11-confirm5"
+      ],
+      "shared3A": 2,
+      "v5": 0,
+      "v6": 2
+    }
+  ],
+  "current_reference": "v3_shared3A_11_of_22_not_qualified",
+  "causal_gradient_competition_established": false,
+  "source_half_is_physical_phase": false,
+  "full_evaluation_unlocked": false,
+  "independent_sample_claim": false,
+  "research_work": {
+    "payload_reads": 0,
+    "payload_hashes": 0,
+    "policy_forwards": 0,
+    "gradient_queries": 0,
+    "optimizer_updates": 0,
+    "native_steps": 0
+  }
+}
