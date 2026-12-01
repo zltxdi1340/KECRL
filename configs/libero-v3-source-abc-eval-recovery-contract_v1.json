@@ -1,0 +1,59 @@
+{
+  "kind": "v3_source_ABC_recovery_execution_contract_v1",
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery_v1.json",
+    "sha256": "d58eb157a32ee2c025746376a632e66887df0f004bda133183c0c7b3091a17f3"
+  },
+  "lineage": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery-lineage_v1.json",
+    "sha256": "1ac3a0912be048047a8b00ce4f926a4ed9d81e0078121c192720e282395d6e18"
+  },
+  "parent_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-binding_v2.json",
+    "sha256": "9ab4679da6099c5cd1a95590e224301934cde42ccf2a3102628eee27c870e897"
+  },
+  "training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-no-probe-query-20261123-v2/train/completion.json",
+    "sha256": "9de2b2203855ea91e69e42d37b19b256712b89baec6351670c6e8c869c2e3751"
+  },
+  "primary_caps": {
+    "historical_sha": 99,
+    "checkpoint_sha": 14,
+    "checkpoint_load": 14,
+    "models": 14,
+    "weight_checks": 28,
+    "frozen_checks": 28,
+    "adapters": 14,
+    "resets": 261,
+    "episodes": 261,
+    "archive_writes": 261,
+    "stabilization_steps": 1305,
+    "native_steps": 79605,
+    "policy_forward": 78300,
+    "policy_actions": 78300,
+    "frozen_encoder": 156600,
+    "spatial_readout": 156600,
+    "observations": 78561,
+    "initial_reads": 2,
+    "numeric_rows": 40,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "historical_SHA_before_primary": 99,
+  "historical_numeric_reads_in_primary": 0,
+  "main_checkpoint_loads": 14,
+  "independent_CPU_checkpoint_loads": 18,
+  "original_exact_native_steps": null,
+  "original_verified_native_steps_lower_bound": 19472,
+  "original_attempt_conservative_steps_max": 109800,
+  "new_native_steps_max": 79605,
+  "old_plus_new_conservative_steps_max": 189405,
+  "durability": "archive content+directory fsync before journal fsync; per-episode write-ahead305 reservation and completed ledger",
+  "CPU_audit": "all360 archives, independent per-frame hashes/reset pairing/gate, all18 checkpoint tensor/frozen hashes; no initial/HDF reread",
+  "RGB_and_public_reset_tolerance": 0,
+  "later_partitions": "sealed regardless of gate",
+  "no_automatic_retry": true
+}

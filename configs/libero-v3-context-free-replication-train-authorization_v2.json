@@ -1,0 +1,55 @@
+{
+  "authority": "Current user: 再补最后一组种子，新seed；继续; authorize one final exploratory training and360 source evaluations",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-science_v2.json",
+    "sha256": "a71a4f9e595677cd0fc2d618366fd8918bfbfcbc7cec4a1e3f4e22486d852242"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-execution-contract_v2.json",
+    "sha256": "de0c04c7649b51b6380e9f1bf178e413c1e15cf971a367cae361bd4dfe9ee785"
+  },
+  "binding_preparation_only": false,
+  "real_launch_requires_explicit_bound_command": true,
+  "training_payload_scope": {
+    "sources": {
+      "0": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+        "size_bytes": 508779600
+      },
+      "1": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "bf1090dd4826eacb49eb052f17d04798e2a1eb2f74f8d024bc3b9c5d234c25f9",
+        "size_bytes": 671583385
+      },
+      "3": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "0c053db7317e584632549bddb963bee8a237661b4bd29f0581a245f715e8eb72",
+        "size_bytes": 507189857
+      },
+      "4": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "7ff1ee60447875c152d8c7819f499d23dbc0eb4d4bf045225d5d87a2cdad99bd",
+        "size_bytes": 748271833
+      },
+      "7": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "1fcb3990cf9fd6185f56531cc9f6dec0a77a59bfa0c7f39dff95b7e43cf6aeaa",
+        "size_bytes": 711715594
+      }
+    },
+    "public_weights": {
+      "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "size_bytes": 46830571,
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+    }
+  },
+  "probe_query_allowed": false,
+  "initial_bank_allowed": false,
+  "environment_allowed": false,
+  "validation_allowed": false,
+  "heldout_allowed": false,
+  "qualification_allowed": false
+}

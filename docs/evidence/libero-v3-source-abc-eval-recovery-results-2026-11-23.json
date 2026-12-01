@@ -1,0 +1,370 @@
+{
+  "status": "completed360_independent_audit_continue_gate_failed",
+  "at_UTC": "2026-11-23T09:54:33.802178+00:00",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery-binding_v1.json",
+    "sha256": "1c6b4e8c520cf895938e928e1b87bff4120ea921be0245346d1cd184abe82743"
+  },
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery_v1.json",
+    "sha256": "d58eb157a32ee2c025746376a632e66887df0f004bda133183c0c7b3091a17f3"
+  },
+  "lineage": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery-lineage_v1.json",
+    "sha256": "1ac3a0912be048047a8b00ce4f926a4ed9d81e0078121c192720e282395d6e18"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery-contract_v1.json",
+    "sha256": "fb127b3f1f23f235b576069b2292cfed228010149181c06897b9483cd8c872ae"
+  },
+  "parent_eval_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-binding_v2.json",
+    "sha256": "9ab4679da6099c5cd1a95590e224301934cde42ccf2a3102628eee27c870e897"
+  },
+  "dependencies": 1042,
+  "original_science_dependencies": 1010,
+  "parent_execution_dependencies": 1031,
+  "episodes": {
+    "historical_read_only": 99,
+    "new": 261,
+    "merged": 360
+  },
+  "architecture": "fixed_shared3A_v3_zeroXYZ268_trainable1499144",
+  "decision": {
+    "stage": "source_internal_probe",
+    "totals": {
+      "A_original": 37,
+      "B_fomaml": 58,
+      "C_pooled_bc": 70
+    },
+    "comparisons": {
+      "A_original": {
+        "net": 21,
+        "per_seed": {
+          "2026112301": 7,
+          "2026112302": 5,
+          "2026112303": 9
+        },
+        "per_probe": {
+          "0": 26,
+          "1": -5
+        },
+        "gates": {
+          "net_at_least6": true,
+          "each_seed_nonregressing": true,
+          "at_least2_strict_winning_seeds": true,
+          "each_probe_not_below_minus3": false
+        },
+        "passed": false
+      },
+      "C_pooled_bc": {
+        "net": -12,
+        "per_seed": {
+          "2026112301": -5,
+          "2026112302": -4,
+          "2026112303": -3
+        },
+        "per_probe": {
+          "0": -2,
+          "1": -10
+        },
+        "gates": {
+          "net_at_least6": false,
+          "each_seed_nonregressing": false,
+          "at_least2_strict_winning_seeds": false,
+          "each_probe_not_below_minus3": false
+        },
+        "passed": false
+      }
+    },
+    "passed": false,
+    "validation_authorized": false,
+    "heldout_authorized": false,
+    "active_SPT_accepted": false,
+    "module_registered": false
+  },
+  "paired_comparisons": {
+    "A_original": {
+      "B_wins": 39,
+      "B_losses": 18,
+      "both_success": 19,
+      "both_fail": 44
+    },
+    "C_pooled_bc": {
+      "B_wins": 15,
+      "B_losses": 27,
+      "both_success": 43,
+      "both_fail": 35
+    }
+  },
+  "per_probe_seed": [
+    {
+      "probe": 0,
+      "seed": 2026112301,
+      "denominator": 20,
+      "A_original": 2,
+      "B_fomaml": 14,
+      "C_pooled_bc": 16
+    },
+    {
+      "probe": 0,
+      "seed": 2026112302,
+      "denominator": 20,
+      "A_original": 3,
+      "B_fomaml": 14,
+      "C_pooled_bc": 16
+    },
+    {
+      "probe": 0,
+      "seed": 2026112303,
+      "denominator": 20,
+      "A_original": 9,
+      "B_fomaml": 12,
+      "C_pooled_bc": 10
+    },
+    {
+      "probe": 1,
+      "seed": 2026112301,
+      "denominator": 20,
+      "A_original": 11,
+      "B_fomaml": 6,
+      "C_pooled_bc": 9
+    },
+    {
+      "probe": 1,
+      "seed": 2026112302,
+      "denominator": 20,
+      "A_original": 8,
+      "B_fomaml": 2,
+      "C_pooled_bc": 4
+    },
+    {
+      "probe": 1,
+      "seed": 2026112303,
+      "denominator": 20,
+      "A_original": 4,
+      "B_fomaml": 10,
+      "C_pooled_bc": 15
+    }
+  ],
+  "per_probe": [
+    {
+      "probe": 0,
+      "denominator": 60,
+      "A_original": 14,
+      "B_fomaml": 40,
+      "C_pooled_bc": 42
+    },
+    {
+      "probe": 1,
+      "denominator": 60,
+      "A_original": 23,
+      "B_fomaml": 18,
+      "C_pooled_bc": 28
+    }
+  ],
+  "per_seed": [
+    {
+      "seed": 2026112301,
+      "denominator": 40,
+      "A_original": 13,
+      "B_fomaml": 20,
+      "C_pooled_bc": 25
+    },
+    {
+      "seed": 2026112302,
+      "denominator": 40,
+      "A_original": 11,
+      "B_fomaml": 16,
+      "C_pooled_bc": 20
+    },
+    {
+      "seed": 2026112303,
+      "denominator": 40,
+      "A_original": 13,
+      "B_fomaml": 22,
+      "C_pooled_bc": 25
+    }
+  ],
+  "actual_new_operations": {
+    "historical_sha": 99,
+    "checkpoint_sha": 14,
+    "checkpoint_load": 14,
+    "models": 14,
+    "weight_checks": 28,
+    "frozen_checks": 28,
+    "adapters": 14,
+    "resets": 261,
+    "episodes": 261,
+    "archive_writes": 261,
+    "stabilization_steps": 1305,
+    "native_steps": 59392,
+    "policy_forward": 58087,
+    "policy_actions": 58087,
+    "frozen_encoder": 116174,
+    "spatial_readout": 116174,
+    "observations": 58348,
+    "initial_reads": 2,
+    "numeric_rows": 40,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "CPU_audit_operations": {
+    "caps": {
+      "archive_read": 360,
+      "checkpoint_sha": 18,
+      "checkpoint_load": 18,
+      "tensor_hash": 18,
+      "frozen_hash": 18,
+      "model_forward": 0,
+      "gradient": 0,
+      "optimizer_update": 0,
+      "HDF5_read": 0,
+      "initial_read": 0,
+      "native_step": 0
+    },
+    "counts": {
+      "archive_read": {
+        "attempted": 360,
+        "completed": 360
+      },
+      "checkpoint_sha": {
+        "attempted": 18,
+        "completed": 18
+      },
+      "checkpoint_load": {
+        "attempted": 18,
+        "completed": 18
+      },
+      "tensor_hash": {
+        "attempted": 18,
+        "completed": 18
+      },
+      "frozen_hash": {
+        "attempted": 18,
+        "completed": 18
+      },
+      "model_forward": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "gradient": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "optimizer_update": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "HDF5_read": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "initial_read": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "native_step": {
+        "attempted": 0,
+        "completed": 0
+      }
+    },
+    "elapsed_seconds": 31.59232140200038
+  },
+  "independent_checks": 8206,
+  "public_observation_frames_checked": 77424,
+  "old_verified_retained_steps": 19472,
+  "new_actual_steps": 59392,
+  "retained360_steps": 78864,
+  "original_actual_steps": null,
+  "all_attempts_actual_steps": null,
+  "actual_total_lower_bound": 78864,
+  "postrun_conservative_total_upper_bound": 169192,
+  "approved_recovery_cap": 79605,
+  "approved_cumulative_conservative_cap": 189405,
+  "raw": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-eval-recovery-20261123-v1/eval/evaluation.json",
+    "sha256": "683f7d24ebd0cb28dc198d28d29393753e51e74c7287dbd244ff63d179ebfbda"
+  },
+  "audit": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-eval-recovery-20261123-v1/eval/independent-audit.json",
+    "sha256": "72b928bfbc53165dfb9675e0130dbc86a3184412473a8fbb581c8bd7dfe79b50"
+  },
+  "completion": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-eval-recovery-20261123-v1/eval/completion.json",
+    "sha256": "b089bebdff26e43521951d59ce949fec358de809372651632010edbc049fbddd"
+  },
+  "pipeline": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-eval-recovery-20261123-v1/run/pipeline.json",
+    "sha256": "f24b5ee4d562cab8968d3d93459075ea9828cd5ebd68bdbb7def76a954fddf64"
+  },
+  "processes": [
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.run_libero_v3_source_abc_eval_recovery",
+        "--binding",
+        "configs/libero-v3-source-abc-eval-recovery-binding_v1.json"
+      ],
+      "pid": 51944,
+      "exit_code": 0,
+      "seconds": 1403.760473849,
+      "peak_process_tree_RSS_bytes": 3150229504,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-eval-recovery-20261123-v1/run/primary.log",
+        "sha256": "2d4057ff0ba52914ae020b1ef0834a47131feb63d91ead26f7d1b1464d303593"
+      }
+    },
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.audit_libero_v3_source_abc_eval_recovery",
+        "--binding",
+        "configs/libero-v3-source-abc-eval-recovery-binding_v1.json"
+      ],
+      "pid": 72417,
+      "exit_code": 0,
+      "seconds": 32.91022427400003,
+      "peak_process_tree_RSS_bytes": 548651008,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-eval-recovery-20261123-v1/run/audit.log",
+        "sha256": "4c26686fcdb096c545e43117b4b2f55ce83bc7c19bc9909db2124be75e309071"
+      }
+    }
+  ],
+  "paired_csv": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-eval-recovery-20261123-v1/analysis/paired360.csv",
+    "sha256": "7ba3acd0fdd8311082552d763ce4110529f6e48ac0fed9ebaf43ba517b841578"
+  },
+  "summary_csv": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-eval-recovery-20261123-v1/analysis/probe-seed-summary.csv",
+    "sha256": "79276499012a98f5b44dfcc7819c409c5e33c8703c080c9b51b609c084002c8f"
+  },
+  "original_scene_preservation": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-eval-recovery-20261123-v1/original-scene-preservation.json",
+    "sha256": "53154d0e185b3aa0dc03251c8b86e770d98b35edd4b6710d26592d53d515f062"
+  },
+  "validation": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-eval-recovery-20261123-v1/verification.json",
+    "sha256": "5bd71360c4a0404c8b634710a87815cc249a8a8e1e9ae097887a9fdde239a0e0"
+  },
+  "tests": {
+    "recovery": 27,
+    "related_regression": 9,
+    "full_pytest": false
+  },
+  "optimizer_updates": 0,
+  "original_HDF5_reads": 0,
+  "private_coordinate_inputs": 0,
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "qualification_unlocked": false,
+  "active_SPT_accepted": false,
+  "Knowledge_updated": false,
+  "module_registered": false
+}

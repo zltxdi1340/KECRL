@@ -1,0 +1,162 @@
+{
+  "kind": "context_free_outer200_authorized_full_restart_v3",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-science_v1.json",
+    "sha256": "2c3035f659a32ac29a12b98ba22cee356528a63b8742a5adc0b297dd1d2b7a34"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-scientific-freeze_v1.json",
+    "sha256": "3390e891757b6219c1d8849715eb939c713a8bec868bb70bee7f84b90e8437be"
+  },
+  "train_caps": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "initial_tensor_sets": 6,
+    "source_outer": 2400,
+    "source_data_gradients": 19200,
+    "identity_pullbacks": 9600,
+    "source_inner": 4800,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 19200,
+    "target_forward": 9000,
+    "query_forward": 0,
+    "spatial_readout": 56400,
+    "cache_encoder": 4608,
+    "cache_image_rows": 368640,
+    "window_cache": 18,
+    "dataset_items": 18432,
+    "hdf5_opens": 36,
+    "hdf5_slices": 92160,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "source_gradient_coordinates": 28783564800,
+    "identity_coordinates": 14391782400,
+    "source_inner_coordinates": 7195891200,
+    "source_outer_coordinates": 3597945600,
+    "target_update_coordinates": 13492296000,
+    "frozen_checks": 24052,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0,
+    "telemetry_tasks": 9600,
+    "telemetry_updates": 2400,
+    "telemetry_norms": 19200,
+    "telemetry_norms_B": 4800,
+    "telemetry_norms_C": 14400,
+    "telemetry_norm_coordinates": 28783564800,
+    "telemetry_support_clips": 4800,
+    "telemetry_outer_clips": 2400
+  },
+  "declared_inputs": {
+    "sources": {
+      "0": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+        "size_bytes": 508779600
+      },
+      "1": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "bf1090dd4826eacb49eb052f17d04798e2a1eb2f74f8d024bc3b9c5d234c25f9",
+        "size_bytes": 671583385
+      },
+      "3": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "0c053db7317e584632549bddb963bee8a237661b4bd29f0581a245f715e8eb72",
+        "size_bytes": 507189857
+      },
+      "4": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "7ff1ee60447875c152d8c7819f499d23dbc0eb4d4bf045225d5d87a2cdad99bd",
+        "size_bytes": 748271833
+      },
+      "7": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "1fcb3990cf9fd6185f56531cc9f6dec0a77a59bfa0c7f39dff95b7e43cf6aeaa",
+        "size_bytes": 711715594
+      }
+    },
+    "public_weights": {
+      "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "size_bytes": 46830571,
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+    }
+  },
+  "fold_barrier": "all6 source200 before probe support SHA/open; probe query sealed forever",
+  "identity_initialization": "target initial state equals source template last200 or fixed A",
+  "initial_pairs": "same seed source3 schema/tensors exact; independent storage",
+  "persistence": "fsync final checkpoint+directory; per-update durable admission and completion ledger",
+  "independent_audit": {
+    "fresh_CPU": true,
+    "checkpoint_reads": 30,
+    "public_weight_loads": 1,
+    "HDF5_reads": 0,
+    "initial_bank_reads": 0,
+    "Policy_forwards": 0,
+    "gradients": 0,
+    "updates": 0,
+    "native_steps": 0
+  },
+  "initial_bank_access": false,
+  "physical_environment_access": false,
+  "no_automatic_retry": true,
+  "preparation_only": false,
+  "later_partitions_unlocked": false,
+  "actual_training_seeds": [
+    2026112701,
+    2026112702,
+    2026112703
+  ],
+  "compatibility_slots": "phase/decision metadata only; never model initialization or sampling",
+  "historical_checkpoint_or_result_substitution": false,
+  "source_campaigns": 1,
+  "telemetry": {
+    "task_records": 9600,
+    "update_records": 2400,
+    "per_task": [
+      "task_id",
+      "support_loss",
+      "query_loss",
+      "support_gradient_norm",
+      "query_gradient_norm",
+      "task_gradient_norm",
+      "support_clip_applied",
+      "support_clip_scale",
+      "support_clip_triggered"
+    ],
+    "source_mean_gradient": "preclip L2 norm",
+    "clipping": "actual scale<1, epsilon1e-6 retained; C support clipping not applied",
+    "variance": "RMS dispersion across four sampled task gradients; not across seeds or a convergence certificate",
+    "extra_norm_reductions_B": 4800,
+    "extra_norm_reductions_C": 14400,
+    "extra_norm_reductions_total": 19200,
+    "extra_forwards": 0,
+    "extra_autograd_calls": 0,
+    "norm_count_unit": "complete gradient-tuple L2 evaluations, not primitive tensor operations or kernels",
+    "extra_gradient_coordinate_visits": 28783564800,
+    "extra_optimizer_updates": 0,
+    "extra_data_reads": 0,
+    "extra_model_parameters": 0,
+    "computation_overhead": "detached norm reductions, scalar synchronization and serialization are not zero time/FLOPs",
+    "changes_loss_or_sampling_or_gate": false,
+    "selects_checkpoint": false,
+    "missing_or_nonfinite": "reject",
+    "C_support_frequency_without_events": null
+  },
+  "telemetry_scale_check_abs_tolerance": 4.76837158203125e-07,
+  "telemetry_flags_and_counts": "exact; scalar checks never relax result gate or weight hashes",
+  "recovery": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-recovery_v1.json",
+    "sha256": "79148a92f56ba3e198cd6f0a2fd50c07ec02f6bad9bf8d9444f71fcdc15aba91"
+  },
+  "output": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v2",
+  "checkpoints": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2",
+  "user_real_training_authorized": true,
+  "previous_attempt": "read-only lineage; no checkpoint reuse; expenses retained",
+  "watchdog": "experiments.libero_process_watchdog_v2.launch"
+}

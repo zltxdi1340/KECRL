@@ -1,0 +1,148 @@
+{
+  "status": "prepared_context_free_execution_and_train_binding_research_not_started",
+  "report": "docs/libero-v3-context-free-abc-execution-preparation-2026-11-23.md",
+  "contract": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-context-free-abc-execution-contract-2026-11-23.md",
+    "sha256": "37e44d45b1b62ef41123b0bc815c114a791391d6f198c79cd8f3c78970a998f7"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-train-binding_v1.json",
+    "sha256": "fd411997b5b2427cdb334b0eacca76b78aecb5e85bf08b87f18ed54f7ba0da66"
+  },
+  "machine_contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-execution-contract_v1.json",
+    "sha256": "b538f90e6c8fd4a3d09769a74c8a4d82babe9dbbb3d7dd3f952ba1dcce43fce9"
+  },
+  "authorization": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-train-authorization_v1.json",
+    "sha256": "a99e5761abec99d1c20f4fc29bcb8ff887a8e29b20261a0fb774f1609630afcd"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-scientific-freeze_v1.json",
+    "sha256": "6171e937961b4266c55b7e0acf6d767c6da9202d11a1276c8e2b95e744f6f3d6"
+  },
+  "scientific_dependencies": 1050,
+  "execution_dependencies": 1059,
+  "validation_files": 8,
+  "verification": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-execution-20261123-v1/verification.json",
+    "sha256": "031f641dbeb2c0f9442aa3ba346170a33936b05d1ce6c43742d539e7336e0dd1"
+  },
+  "human_audit": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-execution-20261123-v1/human/audit.json",
+    "sha256": "ed27fb5d798e9d8143206ded44ebbc3fc1d9d3b4de723ef3281cca9e12560f00"
+  },
+  "current_tests_passed": 181,
+  "test_breakdown": {
+    "new_execution": 57,
+    "context_free_science_regression": 72,
+    "shared_guards": 52
+  },
+  "fresh_CPU_audit_checks": 7885,
+  "primary_pid": 226525,
+  "audit_pid": 236773,
+  "actual_persistent_human_operations": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "initial_tensor_sets": 6,
+    "source_outer": 600,
+    "source_data_gradients": 4800,
+    "identity_pullbacks": 2400,
+    "source_inner": 1200,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 4800,
+    "target_forward": 9000,
+    "query_forward": 0,
+    "spatial_readout": 27600,
+    "cache_encoder": 164,
+    "cache_image_rows": 12320,
+    "window_cache": 18,
+    "dataset_items": 616,
+    "hdf5_opens": 36,
+    "hdf5_slices": 3080,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "source_gradient_coordinates": 6657600,
+    "identity_coordinates": 3328800,
+    "source_inner_coordinates": 1664400,
+    "source_outer_coordinates": 832200,
+    "target_update_coordinates": 12483000,
+    "frozen_checks": 6052,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0
+  },
+  "identity_initializations_verified": 18,
+  "simulated_episode_rows": 360,
+  "simulated_continuation": {
+    "stage": "context_free_source_internal_probe",
+    "totals": {
+      "A_original": 0,
+      "B_fomaml_context_free": 0,
+      "C_pooled_bc_context_free": 0
+    },
+    "comparisons": {
+      "A_original": {
+        "net": 0,
+        "per_seed": {
+          "2026112301": 0,
+          "2026112302": 0,
+          "2026112303": 0
+        },
+        "per_probe": {
+          "0": 0,
+          "1": 0
+        },
+        "gates": {
+          "net_at_least6": false,
+          "each_seed_nonregressing": true,
+          "at_least2_strict_winning_seeds": false,
+          "each_probe_not_below_minus3": true
+        },
+        "passed": false
+      },
+      "C_pooled_bc_context_free": {
+        "net": 0,
+        "per_seed": {
+          "2026112301": 0,
+          "2026112302": 0,
+          "2026112303": 0
+        },
+        "per_probe": {
+          "0": 0,
+          "1": 0
+        },
+        "gates": {
+          "net_at_least6": false,
+          "each_seed_nonregressing": true,
+          "at_least2_strict_winning_seeds": false,
+          "each_probe_not_below_minus3": true
+        },
+        "passed": false
+      }
+    },
+    "passed": false,
+    "validation_authorized": false,
+    "heldout_authorized": false,
+    "active_SPT_accepted": false,
+    "module_registered": false
+  },
+  "synthetic_scratch_incident": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-execution-20261123-v1/synthetic-storage-incident.json",
+    "sha256": "902628f2ac29b95696c8e9258a7c97f123d92ad509ee4a3f235767a17581bea9"
+  },
+  "original_research_payload_reads": 0,
+  "original_research_payload_SHA": 0,
+  "real_training_updates": 0,
+  "real_native_steps": 0,
+  "initial_bank_reads": 0,
+  "evaluation_binding_created": false,
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "full_pytest_run": false,
+  "real_GPU_training_run": false
+}

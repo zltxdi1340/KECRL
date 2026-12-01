@@ -1,0 +1,108 @@
+{
+  "status": "Step3_training_complete_independent_audit_passed_eval_binding_prepared",
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-no-probe-query_v2.json",
+    "sha256": "b4ff716cf5fd9c366cf1a50609e831e4f66610cd5bcb6a239b2d2b6242c456dd"
+  },
+  "parent_immutable_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-train-binding_v1.json",
+    "sha256": "cd50b2aee28d7355c8b6d42b5379267a233295dce9a463376b8ea6ca7aa97a32"
+  },
+  "train_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-train-binding_v2.json",
+    "sha256": "a0edb8ec09ff4aa9425025358df3981857dc7fd50778a2a63e62d65ccc2f8ba9"
+  },
+  "eval_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-binding_v2.json",
+    "sha256": "9ab4679da6099c5cd1a95590e224301934cde42ccf2a3102628eee27c870e897"
+  },
+  "training_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-no-probe-query-20261123-v2/train/completion.json",
+    "sha256": "9de2b2203855ea91e69e42d37b19b256712b89baec6351670c6e8c869c2e3751"
+  },
+  "training": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-no-probe-query-20261123-v2/train/training.json",
+    "sha256": "4dc8bcc24ce3df72c6531be0b828e0ee31b3bcd10d2534ea27f95a8b2817d057"
+  },
+  "independent_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-no-probe-query-20261123-v2/train/independent-audit.json",
+    "sha256": "1c6a3e336ccf938136ed2466b394c58279316f4f674a31ff609fcc62f58a0baa"
+  },
+  "pipeline": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-step3-20261123-v2/run/pipeline.json",
+    "sha256": "2c398a53b246a27025ba2f0426f847e9d16cd7ed66c4d1fd201f173cae6f96ee"
+  },
+  "target_manifest": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-no-probe-query-20261123-v2/train/target-last500-manifest.csv",
+    "sha256": "5f6277b1edc1938a147b1ebebd123d91d346edb23dfcbbb9dabad6e83dc0700c"
+  },
+  "tests": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-step3-20261123-v2/verification.json",
+    "sha256": "045f3630ee78deba3418e28393e89734c21306e44938d801149e78f8a3d7e081"
+  },
+  "audit_checks": 15275,
+  "training_dependencies": 1031,
+  "eval_dependencies": 1031,
+  "operations": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "source_outer": 600,
+    "source_data_gradients": 4800,
+    "generator_vjp": 2400,
+    "source_inner": 1200,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 4800,
+    "target_forward": 9000,
+    "query_forward": 0,
+    "spatial_readout": 27600,
+    "cache_encoder": 1504,
+    "cache_image_rows": 119280,
+    "window_cache": 18,
+    "dataset_items": 5964,
+    "hdf5_opens": 36,
+    "hdf5_slices": 29820,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "frozen_checks": 6052,
+    "source_gradient_coordinates": 7195891200,
+    "generator_gradient_coordinates": 3645439200,
+    "source_inner_coordinates": 1798972800,
+    "source_outer_coordinates": 911359800,
+    "target_update_coordinates": 13492296000,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0
+  },
+  "core_seconds": 339.2828110590053,
+  "processes": [
+    {
+      "pid": 758480,
+      "seconds": 341.26201551701524,
+      "peak_process_tree_RSS_bytes": 4109721600,
+      "exit_code": 0
+    },
+    {
+      "pid": 760568,
+      "seconds": 7.32667041401146,
+      "peak_process_tree_RSS_bytes": 1102036992,
+      "exit_code": 0
+    }
+  ],
+  "frozen_signature": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+  "ABC_target_batches_exact": true,
+  "BC_source_batches_exact": true,
+  "probe_query_numeric_reads_per_fold": 0,
+  "initial_rows_decoded": 0,
+  "native_steps": 0,
+  "evaluation_episodes": 0,
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "active_SPT_accepted": false,
+  "Knowledge_updated": false,
+  "Module_registered": false
+}

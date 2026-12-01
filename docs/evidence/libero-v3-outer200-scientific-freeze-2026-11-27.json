@@ -1,0 +1,261 @@
+{
+  "status": "scientific_frozen_execution_not_bound",
+  "date": "2026-11-27",
+  "files": {
+    "configs/libero-v3-outer200-science_v1.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-science_v1.json",
+      "sha256": "2c3035f659a32ac29a12b98ba22cee356528a63b8742a5adc0b297dd1d2b7a34"
+    },
+    "configs/libero-v3-outer200-scientific-freeze_v1.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-scientific-freeze_v1.json",
+      "sha256": "3390e891757b6219c1d8849715eb939c713a8bec868bb70bee7f84b90e8437be"
+    },
+    "docs/libero-v3-outer200-scientific-freeze-2026-11-27.md": {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-outer200-scientific-freeze-2026-11-27.md",
+      "sha256": "833f34aa8b8779276e6da14c96bd979daf525191ea08f26904c29d3e0e80302c"
+    },
+    "docs/libero-v3-outer200-plan-2026-11-27.md": {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-outer200-plan-2026-11-27.md",
+      "sha256": "797b914f33a77b01541ff7f1d722b6b6b39f702b06c6cf44ea342bfb478fd189"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/verification.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/verification.json",
+      "sha256": "c887af0cae73a911be2f610e154de1636dcbe9b1d0082ba0601e7a60143f586c"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/freeze.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/freeze.json",
+      "sha256": "4c473ac7dc5dfcedfa9d85ec5908cf29956fc634471e9a4513ff3c430bb65333"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-bound.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-bound.log",
+      "sha256": "231afa466dfffb99a711b8e47e8cbb1866566ab23ffe4e8dc8251acf2366c374"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-bound.xml": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-bound.xml",
+      "sha256": "baf7cccfa2573fd5548ec47194312aef32b88992ed42a74dc9eead360709355f"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-related.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-related.log",
+      "sha256": "e0449aa88abb535c0e9f3f1870ee7464c1555228916355ce6281e7d68ea0a9a8"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-related.xml": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/tests-related.xml",
+      "sha256": "bd955f2d3796bef33ca8e6349e87a691d0d8bde32df37c9edac647d02cd5f94b"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/environment.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/environment.log",
+      "sha256": "1b69a8683923acedda969a3170488338eba9c83359add1e04e83993555532d43"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/compile.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/human-flow.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/human-flow.json",
+      "sha256": "28262b3fc96f326a3fac75137c9fc0bbd4e343773fd2e7769fd832209e9e9fc1"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/implementation-notes.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/implementation-notes.json",
+      "sha256": "ff1e4c52e6f1ce1f3e6bd7165bff5c2a88434404fc23245b495a6f5c30519fa8"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/isomorphism-2026112701.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/isomorphism-2026112701.json",
+      "sha256": "3299171ee27fd301acecd87e77419c72065fbd672bb9d83e8e0adf0c150fef92"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/isomorphism-2026112702.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/isomorphism-2026112702.json",
+      "sha256": "e41a94e906ea654dcfc5bcfc524cd2e2b4a91facda8a0e031c8891bc5b878768"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/isomorphism-2026112703.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/isomorphism-2026112703.json",
+      "sha256": "a5c900d4a4882126a5a42e042fa7d17963a1d6026d2ff6114dd2a6e032cf618d"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/prefix50-B_fomaml_context_free.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/prefix50-B_fomaml_context_free.json",
+      "sha256": "f5225450e7f0d3fc5928df00e992b8b452c545b1b4f491aa1fd8ed3b90fe281a"
+    },
+    "logs/libero-v3-outer200-scientific-freeze-20261127-v1/prefix50-C_pooled_bc_context_free.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-scientific-freeze-20261127-v1/prefix50-C_pooled_bc_context_free.json",
+      "sha256": "ad90daeb14d8a98c53b63c8ae283fa97c78eb8cc5b616084c4a9f8ccf7762c05"
+    }
+  },
+  "dependencies": 1128,
+  "parent_dependencies": 1121,
+  "new_seeds": [
+    2026112701,
+    2026112702,
+    2026112703
+  ],
+  "tests_passed": 189,
+  "test_groups": {
+    "tests-bound.xml": 117,
+    "tests-related.xml": 72
+  },
+  "changed_method_paths": [
+    "budgets.disposable_source_sgd_updates",
+    "budgets.generator_optimizer_coordinate_writes",
+    "budgets.identity_pullback_vectors",
+    "budgets.policy_forwards_training_and_query_max",
+    "budgets.source_data_gradient_calls",
+    "budgets.source_gradient_coordinates",
+    "budgets.source_inner_coordinate_writes",
+    "budgets.source_last200_checkpoints",
+    "budgets.source_last50_checkpoints",
+    "budgets.source_outer_optimizer_updates",
+    "budgets.source_outer_updates_B_prime",
+    "budgets.source_outer_updates_C_prime",
+    "budgets.source_task_gradient_coordinates",
+    "budgets.spatial_readout_calls_training_and_query_max",
+    "budgets.training_forwards",
+    "checkpoints",
+    "comparison_interpretation",
+    "kind",
+    "output",
+    "persistence.checkpoints",
+    "seeds",
+    "source_endpoints",
+    "source_learner",
+    "source_optimizer.outer_updates",
+    "source_optimizer.total_B_prime",
+    "source_optimizer.total_C_prime",
+    "source_optimizer.updates_per_seed_fold_learned_arm"
+  ],
+  "budgets": {
+    "policy_trainable_parameters": 1499144,
+    "context_parameters": 0,
+    "generator_trainable_parameters": 1499144,
+    "source_generator_instances": 18,
+    "source_outer_optimizer_updates": 2400,
+    "disposable_source_sgd_updates": 4800,
+    "source_data_gradient_calls": 19200,
+    "generator_vjp_calls": 0,
+    "target_policies": 18,
+    "target_adaptation_updates": 9000,
+    "target_query_forwards_max": 0,
+    "training_forwards": 28200,
+    "policy_forwards_training_and_query_max": 28200,
+    "spatial_readout_calls_training_and_query_max": 56400,
+    "source_gradient_coordinates": 28783564800,
+    "source_inner_coordinate_writes": 7195891200,
+    "generator_gradient_coordinates": 0,
+    "generator_optimizer_coordinate_writes": 3597945600,
+    "target_adaptation_coordinate_writes": 13492296000,
+    "window_cache_constructions_max": 18,
+    "windows_per_role_max": 1024,
+    "dataset_items_max": 18432,
+    "hdf5_slice_calls_max": 92160,
+    "hdf5_opens_max": 36,
+    "source_hdf5_sha_max": 10,
+    "public_weight_sha_max": 1,
+    "public_weight_load_max": 1,
+    "frozen_encoder_calls_cache_max": 4608,
+    "frozen_encoder_image_rows_cache_max": 368640,
+    "feature_cache_payload_bytes_per_fold_max": 6039797760,
+    "target_last500_checkpoints": 18,
+    "closed_loop_episodes": 360,
+    "adapters": 18,
+    "resets": 360,
+    "stabilization_steps": 1800,
+    "closed_loop_policy_actions_max": 108000,
+    "native_steps_max": 109800,
+    "closed_loop_encoder_calls_max": 216000,
+    "initial_banks": 2,
+    "initial_rows_decoded": 40,
+    "validation_episodes": 0,
+    "heldout_episodes": 0,
+    "qualification_episodes": 0,
+    "extra_render_calls": 0,
+    "source_outer_updates_B_prime": 1200,
+    "source_outer_updates_C_prime": 1200,
+    "identity_pullback_vectors": 9600,
+    "source_task_gradient_coordinates": 14391782400,
+    "source_last200_checkpoints": 12
+  },
+  "telemetry": {
+    "task_records": 9600,
+    "update_records": 2400,
+    "per_task": [
+      "task_id",
+      "support_loss",
+      "query_loss",
+      "support_gradient_norm",
+      "query_gradient_norm",
+      "task_gradient_norm",
+      "support_clip_applied",
+      "support_clip_scale",
+      "support_clip_triggered"
+    ],
+    "source_mean_gradient": "preclip L2 norm",
+    "clipping": "actual scale<1, epsilon1e-6 retained; C support clipping not applied",
+    "variance": "RMS dispersion across four sampled task gradients; not across seeds or a convergence certificate",
+    "extra_norm_reductions_B": 4800,
+    "extra_norm_reductions_C": 14400,
+    "extra_norm_reductions_total": 19200,
+    "extra_forwards": 0,
+    "extra_autograd_calls": 0,
+    "norm_count_unit": "complete gradient-tuple L2 evaluations, not primitive tensor operations or kernels",
+    "extra_gradient_coordinate_visits": 28783564800,
+    "extra_optimizer_updates": 0,
+    "extra_data_reads": 0,
+    "extra_model_parameters": 0,
+    "computation_overhead": "detached norm reductions, scalar synchronization and serialization are not zero time/FLOPs",
+    "changes_loss_or_sampling_or_gate": false,
+    "selects_checkpoint": false,
+    "missing_or_nonfinite": "reject",
+    "C_support_frequency_without_events": null
+  },
+  "new_code": [
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_outer200_protocol.py",
+      "sha256": "70c8377c9a26508b44bd5744076a4ef861fe3a5b78cb584b65ce8cb972810e63"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml_context_free_outer200.py",
+      "sha256": "9018f0207053751a82d597bd02579c6224619e0c58f788cd1ab23f4ce1d9eb1c"
+    }
+  ],
+  "test": {
+    "path": "/data/zl202621/KECRL/tests/test_libero_v3_outer200_protocol.py",
+    "sha256": "d22911ddc6d98ff043f1fdd584bb8349c969f08a95f6c4c61b4548473ad1cb16"
+  },
+  "research_payload_reads": 0,
+  "research_payload_SHA": 0,
+  "real_training_updates": 0,
+  "real_native_steps": 0,
+  "synthetic_flow": {
+    "new_seeds": [
+      2026112701,
+      2026112702,
+      2026112703
+    ],
+    "source_updates": 2400,
+    "data_gradient_calls": 19200,
+    "inner_SGD": 4800,
+    "identity_pullbacks": 9600,
+    "target_updates": 9000,
+    "boolean_episodes": 360,
+    "telemetry_task_records": 9600,
+    "telemetry_update_records": 2400,
+    "telemetry_extra_norm_reductions": 19200,
+    "probe_query_loader_calls": 0,
+    "research_payload_reads": 0,
+    "real_optimizer_updates": 0,
+    "real_native_steps": 0,
+    "all_fail_gate_passed": false,
+    "exact_boundary_gate_passed": true,
+    "actual_algorithm_forwards": 28200
+  },
+  "synthetic_env_episodes": 0,
+  "real_training_started": false,
+  "training_execution_binding_created": false,
+  "evaluation_binding_created": false,
+  "prior_failed_results_preserved": true,
+  "historical_results_pooled": false,
+  "later_partitions_unlocked": false,
+  "full_pytest_run": false,
+  "GPU_idle_checked": false,
+  "CUDA_hidden_for_validation": true,
+  "active_SPT_accepted": false,
+  "Knowledge_updated": false,
+  "module_registered": false
+}

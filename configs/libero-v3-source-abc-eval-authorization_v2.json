@@ -1,0 +1,73 @@
+{
+  "stage": "eval",
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-no-probe-query_v2.json",
+    "sha256": "b4ff716cf5fd9c366cf1a50609e831e4f66610cd5bcb6a239b2d2b6242c456dd"
+  },
+  "parent_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-train-binding_v1.json",
+    "sha256": "cd50b2aee28d7355c8b6d42b5379267a233295dce9a463376b8ea6ca7aa97a32"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-execution-contract_v2.json",
+    "sha256": "333500eda9f0eb571985ab02f667f72643c7d3814bb0aa5a861c1b8d3b6210fe"
+  },
+  "authority": "Step3 user instruction: source training plus CPU audit; prepare eval binding only",
+  "training_execution_authorized": false,
+  "evaluation_binding_preparation_only": true,
+  "tasks": [
+    0,
+    1
+  ],
+  "physical_gpu": 0,
+  "caps": {
+    "models": 18,
+    "checkpoint_sha": 18,
+    "checkpoint_load": 18,
+    "weight_checks": 36,
+    "adapters": 18,
+    "resets": 360,
+    "episodes": 360,
+    "stabilization_steps": 1800,
+    "native_steps": 109800,
+    "policy_forward": 108000,
+    "policy_actions": 108000,
+    "frozen_encoder": 216000,
+    "spatial_readout": 216000,
+    "observations": 108360,
+    "initial_reads": 2,
+    "numeric_rows": 40,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "probe_query_reads": 0,
+  "initial_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "no_retry": true
+}

@@ -1,0 +1,145 @@
+{
+  "kind": "v3_source_ABC_execution_contract",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-science_v1.json",
+    "sha256": "99d39623c0d42dfce5b2a4c3f84a6273a1b55e0fcbddb8b68c33890f370d6302"
+  },
+  "fold_order": [
+    0,
+    1
+  ],
+  "probe_first_payload_after": "all6 source B/C generators of this fold complete50",
+  "probe_query_after": "all9 target policies of this fold complete500",
+  "feature_cache_shared_across_arms": true,
+  "caches_cross_fold": false,
+  "target_initializer": "G_omega(z) on CPU; copy initialized policy to GPU before first training forward",
+  "train_caps": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "source_outer": 600,
+    "source_data_gradients": 4800,
+    "generator_vjp": 2400,
+    "source_inner": 1200,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 4800,
+    "target_forward": 9000,
+    "query_forward": 2304,
+    "spatial_readout": 32208,
+    "cache_encoder": 5120,
+    "cache_image_rows": 409600,
+    "window_cache": 20,
+    "dataset_items": 20480,
+    "hdf5_opens": 40,
+    "hdf5_slices": 102400,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "source_gradient_coordinates": 7195891200,
+    "generator_gradient_coordinates": 3645439200,
+    "source_inner_coordinates": 1798972800,
+    "source_outer_coordinates": 911359800,
+    "target_update_coordinates": 13492296000,
+    "frozen_checks": 6100,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0
+  },
+  "eval_caps": {
+    "models": 18,
+    "checkpoint_sha": 18,
+    "checkpoint_load": 18,
+    "weight_checks": 36,
+    "adapters": 18,
+    "resets": 360,
+    "episodes": 360,
+    "stabilization_steps": 1800,
+    "native_steps": 109800,
+    "policy_forward": 108000,
+    "policy_actions": 108000,
+    "frozen_encoder": 216000,
+    "spatial_readout": 216000,
+    "observations": 108360,
+    "initial_reads": 2,
+    "numeric_rows": 40,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "declared_inputs": {
+    "sources": {
+      "0": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+        "size_bytes": 508779600
+      },
+      "1": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "bf1090dd4826eacb49eb052f17d04798e2a1eb2f74f8d024bc3b9c5d234c25f9",
+        "size_bytes": 671583385
+      },
+      "3": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "0c053db7317e584632549bddb963bee8a237661b4bd29f0581a245f715e8eb72",
+        "size_bytes": 507189857
+      },
+      "4": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "7ff1ee60447875c152d8c7819f499d23dbc0eb4d4bf045225d5d87a2cdad99bd",
+        "size_bytes": 748271833
+      },
+      "7": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "1fcb3990cf9fd6185f56531cc9f6dec0a77a59bfa0c7f39dff95b7e43cf6aeaa",
+        "size_bytes": 711715594
+      }
+    },
+    "public_weights": {
+      "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "size_bytes": 46830571,
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+    },
+    "initial_banks": {
+      "0": {
+        "task_id": 0,
+        "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.pruned_init",
+        "size_bytes": 44271,
+        "sha256": "cbbc73792ce546c9bec181fd328a411d3183074840b282671dee481511381d0a"
+      },
+      "1": {
+        "task_id": 1,
+        "task_name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.pruned_init",
+        "size_bytes": 44207,
+        "sha256": "9b6927b6ef03460ab055141e1a1154ad85e5e290058d8ed3a8a314aff911f864"
+      }
+    }
+  },
+  "no_payload_SHA_or_reads_during_binding": true,
+  "no_automatic_retry": true,
+  "later_stage_unlock": false,
+  "historical_result_mixing": false,
+  "model_factory": "fixed_v3_only_in_real_entry",
+  "training_audit": {
+    "checkpoint_reads_max": 30,
+    "public_weight_reads_max": 1,
+    "HDF5_reads": 0,
+    "model_forwards": 0,
+    "numerical_gradient_reexecution": false,
+    "source_slices_and_actual_autograd_trace_recomputed": true
+  },
+  "eval_audit": {
+    "episodes": 360,
+    "original_initial_bank_reads": 0,
+    "model_forwards": 0,
+    "native_steps": 0
+  },
+  "launch": "explicit stage command required; preparing binding performs no research work"
+}

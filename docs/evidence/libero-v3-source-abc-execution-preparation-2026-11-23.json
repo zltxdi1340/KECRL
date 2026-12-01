@@ -1,0 +1,64 @@
+{
+  "status": "execution_prepared_real_stage_not_started",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-science_v1.json",
+    "sha256": "99d39623c0d42dfce5b2a4c3f84a6273a1b55e0fcbddb8b68c33890f370d6302"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-scientific-freeze_v1.json",
+    "sha256": "7c67bc53fd9d1eee4ac0380dc535487d57132b80ea4f6fa1d42facf9b5491794"
+  },
+  "train_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-train-binding_v1.json",
+    "sha256": "cd50b2aee28d7355c8b6d42b5379267a233295dce9a463376b8ea6ca7aa97a32"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-execution-contract_v1.json",
+    "sha256": "10fdd518682d184c6f6f9996abf01c0e02e7380bbd48b10d9ef14b345f5a6ba9"
+  },
+  "scientific_dependencies": 1010,
+  "execution_dependencies": 1019,
+  "verification": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-execution-20261123-v1/verification.json",
+    "sha256": "01fce98f53733a9e76581ee6c26f8b0efadea01843c8415372923019dba405f2"
+  },
+  "validation": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-execution-20261123-v1/verification.json",
+      "sha256": "01fce98f53733a9e76581ee6c26f8b0efadea01843c8415372923019dba405f2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-execution-20261123-v1/tests-bound.log",
+      "sha256": "3938969fc01bdb01c1ed8e7e4b4c7eb4961fa1ea7dde378aa1773b1c1376b182"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-execution-20261123-v1/tests-bound.xml",
+      "sha256": "9b0489a081d347f361498a0eb45aba0cd165ec4b122fbe699959d28f551d5de5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-execution-20261123-v1/environment.log",
+      "sha256": "bc51fbd8a06c7cb10720c8a302a1356eea85fea277a31e0f8fab1061474abad0"
+    }
+  ],
+  "pytest": {
+    "tests": 187,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "human_training_checks": 7224,
+  "human_evaluation_checks": 8217,
+  "human_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-source-abc-human-20261123-v3/human-completion.json",
+    "sha256": "d99302dda2021ff163e34f605afa4d6f44edaf4facdf565fc2f2e8891b0bd21f"
+  },
+  "original_research_payload_reads": 0,
+  "original_research_payload_SHA": 0,
+  "real_optimizer_updates": 0,
+  "real_native_steps": 0,
+  "eval_binding_created": false,
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "next_stage": "Explicit source training; eval binding only after audited actual training and18 last500 checkpoints."
+}

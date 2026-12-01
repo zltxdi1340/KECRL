@@ -1,0 +1,355 @@
+{
+  "status": "incomplete_real_outer200_training_stopped_by_proc_glob_race",
+  "recorded_at_UTC": "2026-11-27T11:24:17.741361+00:00",
+  "authorization": "GPU0空闲，启动真实训练。",
+  "processes": {
+    "supervisor": {
+      "pid": 51470,
+      "exists": false
+    },
+    "primary": {
+      "pid": 51479,
+      "exists": false
+    }
+  },
+  "compute_processes_after_stop": "",
+  "diagnosis": {
+    "exception": "ProcessLookupError",
+    "path": "/proc/53939/stat",
+    "location": "Path.glob enumeration before loop-body try in execute_libero_v3_source_abc.process_rss",
+    "primary_stopped_by_supervisor_exception_cleanup": true,
+    "model_numerical_failure_observed": false
+  },
+  "last_durable_snapshot": {
+    "identity": {
+      "kind": "source",
+      "probe": 0,
+      "seed": 2026112702,
+      "arm": "B_fomaml_context_free",
+      "update": 127
+    },
+    "status": "update_completed",
+    "completed_update_records": 528,
+    "ledger": {
+      "caps": {
+        "generator_instances": 18,
+        "cache_models": 2,
+        "initial_tensor_sets": 6,
+        "source_outer": 2400,
+        "source_data_gradients": 19200,
+        "identity_pullbacks": 9600,
+        "source_inner": 4800,
+        "target_updates": 9000,
+        "target_backward": 9000,
+        "source_forward": 19200,
+        "target_forward": 9000,
+        "query_forward": 0,
+        "spatial_readout": 56400,
+        "cache_encoder": 4608,
+        "cache_image_rows": 368640,
+        "window_cache": 18,
+        "dataset_items": 18432,
+        "hdf5_opens": 36,
+        "hdf5_slices": 92160,
+        "source_sha": 10,
+        "public_sha": 1,
+        "public_load": 1,
+        "source_checkpoints": 12,
+        "target_checkpoints": 18,
+        "source_gradient_coordinates": 28783564800,
+        "identity_coordinates": 14391782400,
+        "source_inner_coordinates": 7195891200,
+        "source_outer_coordinates": 3597945600,
+        "target_update_coordinates": 13492296000,
+        "frozen_checks": 24052,
+        "initial_reads": 0,
+        "native_steps": 0,
+        "sealed_role_reads": 0,
+        "telemetry_tasks": 9600,
+        "telemetry_updates": 2400,
+        "telemetry_norms": 19200,
+        "telemetry_norms_B": 4800,
+        "telemetry_norms_C": 14400,
+        "telemetry_norm_coordinates": 28783564800,
+        "telemetry_support_clips": 4800,
+        "telemetry_outer_clips": 2400
+      },
+      "counts": {
+        "generator_instances": {
+          "attempted": 6,
+          "completed": 6
+        },
+        "cache_models": {
+          "attempted": 1,
+          "completed": 1
+        },
+        "initial_tensor_sets": {
+          "attempted": 2,
+          "completed": 2
+        },
+        "source_outer": {
+          "attempted": 528,
+          "completed": 528
+        },
+        "source_data_gradients": {
+          "attempted": 4224,
+          "completed": 4224
+        },
+        "identity_pullbacks": {
+          "attempted": 2112,
+          "completed": 2112
+        },
+        "source_inner": {
+          "attempted": 1312,
+          "completed": 1312
+        },
+        "target_updates": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "target_backward": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "source_forward": {
+          "attempted": 4224,
+          "completed": 4224
+        },
+        "target_forward": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "query_forward": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "spatial_readout": {
+          "attempted": 8448,
+          "completed": 8448
+        },
+        "cache_encoder": {
+          "attempted": 682,
+          "completed": 682
+        },
+        "cache_image_rows": {
+          "attempted": 54040,
+          "completed": 54040
+        },
+        "window_cache": {
+          "attempted": 8,
+          "completed": 8
+        },
+        "dataset_items": {
+          "attempted": 2702,
+          "completed": 2702
+        },
+        "hdf5_opens": {
+          "attempted": 16,
+          "completed": 16
+        },
+        "hdf5_slices": {
+          "attempted": 13510,
+          "completed": 13510
+        },
+        "source_sha": {
+          "attempted": 4,
+          "completed": 4
+        },
+        "public_sha": {
+          "attempted": 1,
+          "completed": 1
+        },
+        "public_load": {
+          "attempted": 1,
+          "completed": 1
+        },
+        "source_checkpoints": {
+          "attempted": 2,
+          "completed": 2
+        },
+        "target_checkpoints": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "source_gradient_coordinates": {
+          "attempted": 6332384256,
+          "completed": 6332384256
+        },
+        "identity_coordinates": {
+          "attempted": 3166192128,
+          "completed": 3166192128
+        },
+        "source_inner_coordinates": {
+          "attempted": 1966876928,
+          "completed": 1966876928
+        },
+        "source_outer_coordinates": {
+          "attempted": 791548032,
+          "completed": 791548032
+        },
+        "target_update_coordinates": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "frozen_checks": {
+          "attempted": 5284,
+          "completed": 5284
+        },
+        "initial_reads": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "native_steps": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "sealed_role_reads": {
+          "attempted": 0,
+          "completed": 0
+        },
+        "telemetry_tasks": {
+          "attempted": 2112,
+          "completed": 2112
+        },
+        "telemetry_updates": {
+          "attempted": 528,
+          "completed": 527
+        },
+        "telemetry_norms": {
+          "attempted": 3712,
+          "completed": 3712
+        },
+        "telemetry_norms_B": {
+          "attempted": 1312,
+          "completed": 1312
+        },
+        "telemetry_norms_C": {
+          "attempted": 2400,
+          "completed": 2400
+        },
+        "telemetry_norm_coordinates": {
+          "attempted": 5564822528,
+          "completed": 5564822528
+        },
+        "telemetry_support_clips": {
+          "attempted": 1312,
+          "completed": 1312
+        },
+        "telemetry_outer_clips": {
+          "attempted": 528,
+          "completed": 528
+        }
+      },
+      "elapsed_seconds": 218.2751981149995
+    },
+    "final_independently_audited_counts": false
+  },
+  "checkpoints_existence_and_size_only": [
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v1/source-0-2026112701-B_fomaml_context_free-last200.pt",
+      "bytes": 62790864,
+      "content_read": false,
+      "sha256_recomputed": false,
+      "independently_audited": false
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v1/source-0-2026112701-C_pooled_bc_context_free-last200.pt",
+      "bytes": 62790864,
+      "content_read": false,
+      "sha256_recomputed": false,
+      "independently_audited": false
+    }
+  ],
+  "missing_completion_files": [
+    "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train/training.json",
+    "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train/process.json",
+    "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train/audit.json",
+    "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train/completion.json"
+  ],
+  "post_stop_original_payload_reads": 0,
+  "post_stop_original_payload_SHA": 0,
+  "checkpoint_content_reads_after_stop": 0,
+  "research_retry_started": false,
+  "recovery_binding_created": false,
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "watchdog_candidate": {
+    "real_runner_uses_this_code": false,
+    "tests_passed": 23,
+    "extra_model_forwards": 0,
+    "extra_optimizer_updates": 0,
+    "extra_physical_steps": 0
+  },
+  "proposed_recovery": {
+    "status": "pending_user_approval_then_versioned_binding",
+    "source_updates": 2400,
+    "target_updates": 9000,
+    "source_data_gradients": 19200,
+    "source_inner": 4800,
+    "identity_pullbacks": 9600,
+    "physical_steps": 0,
+    "output": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v2",
+    "checkpoints": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2",
+    "binding": "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v3.json",
+    "reuse_partial_checkpoints": false,
+    "old_expenditure_retained_separately": true
+  },
+  "evidence_pins": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-preflight-20261127-v1/preflight.json",
+      "sha256": "23d09d355687858d8e170de39e678b5b877227af1ca5626513e62421ba3bf993"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-preflight-20261127-v1/launch.json",
+      "sha256": "93c670a71249ee1744e23706195bb1d7f6cd791981660bfe0a792e4f08db753d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-preflight-20261127-v1/console.log",
+      "sha256": "234a3d72c9877f0b874531fb611a0e30b9fdf0cf39b9e2762c63bd38ae7b697f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-20261127-v1/stopped.json",
+      "sha256": "410a5721c717cffcb464abe51060bf4193aea9fec6c6a2d909348347a31ee0e6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train-started.json",
+      "sha256": "2a9101308f391a8d29af0596cdd3a25122ccb996a24c45996d5a650d99ab119d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train/progress.json",
+      "sha256": "b78c066713439bf5aa0d9f58cc1a089e91b0ebb44e84cbc4f578330916c750e0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-stop-20261127-v1/watchdog-tests.log",
+      "sha256": "ea4f29390f662bbb90f18c85f627216d587ff62ecb1ff408b4f06e113b8a46dc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-stop-20261127-v1/watchdog-tests.xml",
+      "sha256": "fa0fc21befcf69a870498c0875694e0db1a487b9217593e0436a77863192ef8d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-stop-20261127-v1/environment.log",
+      "sha256": "0fea6ed98dbb8ba84f03abbe15a0af8261debdd87736619cb44d2c8e4fcf4c60"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-stop-20261127-v1/compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-stop-20261127-v1/binding-integrity.json",
+      "sha256": "096aa4c6d8c05430bef0b7f9de9f259eee44da950a4cea90293ee03ea5e3970a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_process_watchdog_v2.py",
+      "sha256": "4dbf1db468fa41e6c173978e83f770946abb4f5d51039c96282263332150a96f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_process_watchdog_v2.py",
+      "sha256": "0f5c2f79c253a938fc11230b490fa09172e8e97b681113eb6cb2f44788174ed0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-outer200-training-stop-2026-11-27.md",
+      "sha256": "d5150ad2bf35dd80fbaf4b89c20f9ecf1296116d4e28fffc8710b83046db2163"
+    }
+  ]
+}

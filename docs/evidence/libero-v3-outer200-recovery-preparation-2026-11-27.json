@@ -1,0 +1,65 @@
+{
+  "status": "authorized_restart_prepared_and_real_training_launched",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v3.json",
+    "sha256": "c96248b1f9a186d7a7295a5b0e593330fad6e663f0d61654203a3943d8ace76a"
+  },
+  "execution_dependencies": 1155,
+  "scientific_dependencies": 1128,
+  "tests_passed": 156,
+  "full_test_suite_run": false,
+  "new_human_training_updates": 0,
+  "fresh_human_audit": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-recovery-preparation-20261127-v1/fresh-human-audit.json",
+    "sha256": "6f3a65845a315ed2097970deda468d341f3779fb12594244c822a801b4a366eb"
+  },
+  "verification": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-recovery-preparation-20261127-v1/verification.json",
+    "sha256": "6e8f0c941d4451efadd5cbe57395c98e0a1cf23b45b7f459eca65798f3ea1742"
+  },
+  "code_equivalence": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-recovery-preparation-20261127-v1/core-equivalence.json",
+    "sha256": "954d61c8b05c269e12bc1e34e86a6c837ceb3ba86f2fd026e0074564429a3351"
+  },
+  "recovery": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-recovery_v1.json",
+    "sha256": "79148a92f56ba3e198cd6f0a2fd50c07ec02f6bad9bf8d9444f71fcdc15aba91"
+  },
+  "old_stop_lineage": [
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-outer200-training-stop-2026-11-27.md",
+      "sha256": "d5150ad2bf35dd80fbaf4b89c20f9ecf1296116d4e28fffc8710b83046db2163"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-v3-outer200-training-stop-2026-11-27.json",
+      "sha256": "346896f9de685771980d2ee94b0551de3475e3a536ec7d615af22b4048864a6e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train-started.json",
+      "sha256": "2a9101308f391a8d29af0596cdd3a25122ccb996a24c45996d5a650d99ab119d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v1/train/progress.json",
+      "sha256": "b78c066713439bf5aa0d9f58cc1a089e91b0ebb44e84cbc4f578330916c750e0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-20261127-v1/stopped.json",
+      "sha256": "410a5721c717cffcb464abe51060bf4193aea9fec6c6a2d909348347a31ee0e6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-preflight-20261127-v1/console.log",
+      "sha256": "234a3d72c9877f0b874531fb611a0e30b9fdf0cf39b9e2762c63bd38ae7b697f"
+    }
+  ],
+  "authority": "Current user: 重跑",
+  "training_output": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v2",
+  "checkpoints": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2",
+  "real_launch": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-preflight-20261127-v2/launch.json",
+    "sha256": "a16ad0f850a2ce478a7c6a5add9320f42434712e69caa93377f1f445a16a4f29"
+  },
+  "training_not_yet_audited": true,
+  "evaluation_started": false,
+  "validation_unlocked": false,
+  "heldout_unlocked": false
+}

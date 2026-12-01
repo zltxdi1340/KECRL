@@ -1,0 +1,79 @@
+{
+  "status": "evaluation_binding_and_synthetic_validation_complete_real_run_is_separate",
+  "contract_document": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-context-free-abc-evaluation-contract-2026-11-24.md",
+    "sha256": "a52887b97535e715505ccfc8d05c1e5723ef795edb48830706abd58399eb9852"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-eval-binding_v1.json",
+    "sha256": "d8493a08b4fd0ae046abbb0ce54876965253852617aad61f3174c2326a3a95c8"
+  },
+  "evaluation_config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-evaluation_v1.json",
+    "sha256": "4968991676c4381b105c082f174ad556147a182fc65e0366e244b24644dd74c8"
+  },
+  "lineage": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-eval-lineage_v1.json",
+    "sha256": "6954075730b9510b678194dddee21c1646bc80f162d64c16e4348041fa21488e"
+  },
+  "execution_dependencies": 1070,
+  "parent_training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-train-binding_v1.json",
+    "sha256": "fd411997b5b2427cdb334b0eacca76b78aecb5e85bf08b87f18ed54f7ba0da66"
+  },
+  "parent_dependencies": 1059,
+  "validation": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-evaluation-preparation-20261124-v1/verification.json",
+    "sha256": "3ddfa311bcb36f7357173a65111fd901d833485881bfb78830a3787cc628f3be"
+  },
+  "tests_passed": 103,
+  "synthetic_CPU_checks": 8481,
+  "synthetic_primary": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-evaluation-preparation-20261124-v1/human/output/eval/evaluation.json",
+    "sha256": "91e68f383385e140dbc59072fd1b2229eba3f2d3eaef6d6c2d6ea15e8c04c955"
+  },
+  "synthetic_audit": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-evaluation-preparation-20261124-v1/human/audit.json",
+    "sha256": "9cc574224bba6d9ac97cf8e85d07716c2b2fda3f9e63a2a0387f83376d8b5195"
+  },
+  "bound_target_checkpoints": 18,
+  "source_initial_tasks": [
+    0,
+    1
+  ],
+  "source_initial_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "planned_episodes": 360,
+  "planned_native_steps_max": 109800,
+  "original_research_payload_reads_before_binding": 0,
+  "original_research_payload_SHA_before_binding": 0,
+  "real_optimizer_updates_during_preparation": 0,
+  "real_native_steps_during_preparation": 0,
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "real_run_admission": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-evaluation-preparation-20261124-v1/real-launch-preflight.json",
+    "sha256": "0d8163d5a516fe0981c701ac0895dee68fb8b57f5e0a03d39e55ec9699b24ed7"
+  }
+}

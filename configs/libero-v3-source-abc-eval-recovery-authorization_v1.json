@@ -1,0 +1,15 @@
+{
+  "authority": "Explicit user approval after reboot: versioned recovery of261, zero training, new79605 physical steps",
+  "historical_read_only": 99,
+  "new_episodes": 261,
+  "new_native_steps_max": 79605,
+  "target_checkpoints": 18,
+  "optimizer_updates": 0,
+  "HDF5_reads": 0,
+  "private_coordinate_inputs": 0,
+  "physical_gpu": 0,
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "no_automatic_retry": true
+}

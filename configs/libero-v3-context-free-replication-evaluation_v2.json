@@ -1,0 +1,143 @@
+{
+  "kind": "context_free_final_exploratory_seed_360_evaluation",
+  "version": 2,
+  "formal_result": false,
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-science_v2.json",
+    "sha256": "a71a4f9e595677cd0fc2d618366fd8918bfbfcbc7cec4a1e3f4e22486d852242"
+  },
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-train-binding_v2.json",
+    "sha256": "5d8ca2e024fa3cd2981177d79c7504d4a1856284712d68041b3a879a381a02f4"
+  },
+  "arms": [
+    "A_original",
+    "B_fomaml_context_free",
+    "C_pooled_bc_context_free"
+  ],
+  "seeds": [
+    2026112604,
+    2026112605,
+    2026112606
+  ],
+  "probes": [
+    0,
+    1
+  ],
+  "policy": {
+    "cnn_channels": [
+      32,
+      64,
+      128
+    ],
+    "spatial_pool_size": 4,
+    "visual_embedding_dim": 128,
+    "fusion_dim": 256,
+    "recurrent_hidden_dim": 256,
+    "action_dimension": 7,
+    "memory_mode": "cnn_only"
+  },
+  "policy_parameters": 1499144,
+  "context_parameters": 0,
+  "versions": {
+    "torch": "2.4.1+cu124",
+    "torchvision": "0.19.1+cu124",
+    "numpy": "1.22.4",
+    "h5py": "3.11.0",
+    "robosuite": "1.4.0",
+    "mujoco": "3.2.3"
+  },
+  "runtime": {
+    "physical_gpu": 0,
+    "dtype": "float32",
+    "TF32": false,
+    "AMP": false,
+    "deterministic": true,
+    "torch_threads": 1,
+    "interop_threads": 1,
+    "feature_cache_limit_bytes": 7516192768,
+    "RSS_limit_bytes": 8589934592,
+    "CUDA_allocated_limit_bytes": 8589934592,
+    "training_and_cache_wall_seconds_max": 3600,
+    "closed_loop_wall_seconds_max": 7200,
+    "CUDA_VISIBLE_DEVICES": "0",
+    "MUJOCO_EGL_DEVICE_ID": "0",
+    "MUJOCO_GL": "egl",
+    "GPU_UUID": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "idle_memory_MiB_max": 512,
+    "idle_utilization_percent_max": 5,
+    "compute_processes_allowed": 0
+  },
+  "closed_loop": {
+    "initial_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "episode_horizon": 300,
+    "stabilization_steps": 5,
+    "environment_seed": 20261022,
+    "reset_pairing": "all_three_arms_exact_RGB_and_public_state_per_probe_seed_initial",
+    "original_initial_bank_namespace": true,
+    "demonstration_initial_index_pairing": false,
+    "historical_results_mixed": false
+  },
+  "continuation": {
+    "comparisons": [
+      "B_fomaml_context_free-A_original",
+      "B_fomaml_context_free-C_pooled_bc_context_free"
+    ],
+    "minimum_gain_successes_per_120": 6,
+    "per_seed_net_nonnegative": true,
+    "strict_winning_seeds_at_least": 2,
+    "per_probe_net_successes_minimum": -3,
+    "denominator_per_probe": 60,
+    "development_gate_only": true,
+    "active_SPT_acceptance": false,
+    "validation_auto_unlock": false,
+    "heldout_auto_unlock": false
+  },
+  "native_steps_max": 109800,
+  "initial_banks": {
+    "0": {
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "size_bytes": 44271,
+      "sha256": "cbbc73792ce546c9bec181fd328a411d3183074840b282671dee481511381d0a"
+    },
+    "1": {
+      "task_id": 1,
+      "task_name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "size_bytes": 44207,
+      "sha256": "9b6927b6ef03460ab055141e1a1154ad85e5e290058d8ed3a8a314aff911f864"
+    }
+  },
+  "output": "/data/zl202621/KECRL/results/libero-v3-context-free-replication-eval-20261126-v2",
+  "training_updates": 0,
+  "HDF5_reads": 0,
+  "probe_query_reads": 0,
+  "private_object_coordinates": false,
+  "no_automatic_retry": true,
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "qualification_unlocked": false
+}

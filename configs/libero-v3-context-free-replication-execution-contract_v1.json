@@ -1,0 +1,110 @@
+{
+  "kind": "context_free_fixed_configuration_new_seed_replication_training_execution_v1",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-science_v1.json",
+    "sha256": "8534b4bb9ac9206943851d4e9aee2c4b4c2cc0c689a8366ea4f8ed0fe5694714"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-scientific-freeze_v1.json",
+    "sha256": "922cfdcef0cd88e8b0c04192b50a1914a6d48d2135c5f1a88edef5a40c213824"
+  },
+  "train_caps": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "initial_tensor_sets": 6,
+    "source_outer": 600,
+    "source_data_gradients": 4800,
+    "identity_pullbacks": 2400,
+    "source_inner": 1200,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 4800,
+    "target_forward": 9000,
+    "query_forward": 0,
+    "spatial_readout": 27600,
+    "cache_encoder": 4608,
+    "cache_image_rows": 368640,
+    "window_cache": 18,
+    "dataset_items": 18432,
+    "hdf5_opens": 36,
+    "hdf5_slices": 92160,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "source_gradient_coordinates": 7195891200,
+    "identity_coordinates": 3597945600,
+    "source_inner_coordinates": 1798972800,
+    "source_outer_coordinates": 899486400,
+    "target_update_coordinates": 13492296000,
+    "frozen_checks": 6052,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0
+  },
+  "declared_inputs": {
+    "sources": {
+      "0": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+        "size_bytes": 508779600
+      },
+      "1": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "bf1090dd4826eacb49eb052f17d04798e2a1eb2f74f8d024bc3b9c5d234c25f9",
+        "size_bytes": 671583385
+      },
+      "3": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "0c053db7317e584632549bddb963bee8a237661b4bd29f0581a245f715e8eb72",
+        "size_bytes": 507189857
+      },
+      "4": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "7ff1ee60447875c152d8c7819f499d23dbc0eb4d4bf045225d5d87a2cdad99bd",
+        "size_bytes": 748271833
+      },
+      "7": {
+        "path": "/data/zl202621/KECRL/third_party/LIBERO/datasets/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5",
+        "sha256": "1fcb3990cf9fd6185f56531cc9f6dec0a77a59bfa0c7f39dff95b7e43cf6aeaa",
+        "size_bytes": 711715594
+      }
+    },
+    "public_weights": {
+      "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "size_bytes": 46830571,
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+    }
+  },
+  "fold_barrier": "all6 source50 before probe support SHA/open; probe query sealed forever",
+  "identity_initialization": "target initial complete state equals corresponding source template last50; A equals fixed initial template",
+  "initial_pairs": "same seed source3 schema/tensors exact; independent storage",
+  "persistence": "fsync final checkpoint+directory; per-update durable admission and completion ledger",
+  "independent_audit": {
+    "fresh_CPU": true,
+    "checkpoint_reads": 30,
+    "public_weight_loads": 1,
+    "HDF5_reads": 0,
+    "initial_bank_reads": 0,
+    "Policy_forwards": 0,
+    "gradients": 0,
+    "updates": 0,
+    "native_steps": 0
+  },
+  "initial_bank_access": false,
+  "physical_environment_access": false,
+  "no_automatic_retry": true,
+  "preparation_only": true,
+  "later_partitions_unlocked": false,
+  "actual_training_seeds": [
+    2026112601,
+    2026112602,
+    2026112603
+  ],
+  "compatibility_slots": "phase/decision metadata only; never model initialization or sampling",
+  "historical_checkpoint_or_result_substitution": false,
+  "source_campaigns": 1
+}

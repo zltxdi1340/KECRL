@@ -1,0 +1,42 @@
+{
+  "authority": "User: 再补最后一组种子，新seed；继续; final exploratory group training and360 source episodes",
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-train-binding_v2.json",
+    "sha256": "5d8ca2e024fa3cd2981177d79c7504d4a1856284712d68041b3a879a381a02f4"
+  },
+  "episodes": 360,
+  "native_steps_max": 109800,
+  "updates": 0,
+  "HDF5_reads": 0,
+  "initial_tasks": [
+    0,
+    1
+  ],
+  "initial_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "private_object_coordinates": false,
+  "validation": false,
+  "heldout": false,
+  "qualification": false,
+  "no_automatic_retry": true
+}

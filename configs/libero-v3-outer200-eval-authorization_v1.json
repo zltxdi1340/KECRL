@@ -1,0 +1,44 @@
+{
+  "authority": "Current user: 建立360条source闭环评估绑定",
+  "preparation_only": true,
+  "real_launch_requires_next_explicit_command": true,
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v3.json",
+    "sha256": "c96248b1f9a186d7a7295a5b0e593330fad6e663f0d61654203a3943d8ace76a"
+  },
+  "episodes": 360,
+  "native_steps_max": 109800,
+  "updates": 0,
+  "HDF5_reads": 0,
+  "initial_tasks": [
+    0,
+    1
+  ],
+  "initial_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "private_object_coordinates": false,
+  "validation": false,
+  "heldout": false,
+  "qualification": false,
+  "no_automatic_retry": true
+}

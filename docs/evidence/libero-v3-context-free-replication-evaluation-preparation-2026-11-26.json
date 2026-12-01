@@ -1,0 +1,137 @@
+{
+  "status": "evaluation_preparation_completed_before_research_payload",
+  "scope": "Prelaunch preparation evidence, not current running experiment counters",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-eval-binding_v1.json",
+    "sha256": "a8851409486663b46c942e341dec8a10ee4b9740ac855959037cce4de3b6ad0a"
+  },
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-evaluation_v1.json",
+    "sha256": "1022dc5075dfafc9261e8fc9ad73dee67bd8fa477b25fcbf0d8e5b136cd2c4e8"
+  },
+  "lineage": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-eval-lineage_v1.json",
+    "sha256": "81b6679ff18f5737b82062cc9a57c4e701543e4b12bbeddf469d1fc1e397d8ea"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-eval-contract_v1.json",
+    "sha256": "ce544ae369256aaa6103bbcabc32184068551161e73d763f70e9f507b52a497f"
+  },
+  "authorization": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-eval-authorization_v1.json",
+    "sha256": "5211ae9404f09190a23ec7d791b4ec020fc9770dda73841e27133b9a239d0de3"
+  },
+  "contract_doc": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-context-free-replication-evaluation-contract-2026-11-26.md",
+    "sha256": "a8429a0b8405f2316ce8bd24d883628f9ab5e4485be6b80cd055a6381b11b03f"
+  },
+  "dependencies": 1097,
+  "parent_training_dependencies": 1086,
+  "seeds": [
+    2026112601,
+    2026112602,
+    2026112603
+  ],
+  "target_models": 18,
+  "episode_jobs": 360,
+  "native_steps_max": 109800,
+  "tests_passed": 62,
+  "test_groups": {
+    "tests-focused.xml": 46,
+    "tests-reader.xml": 16
+  },
+  "human_checks": 8481,
+  "human_primary": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/human/output/eval/evaluation.json",
+    "sha256": "aedd5f3c64204f6ed1961b64aeed22e8dc4201d03eb275aa089e0f09f5ed72f2"
+  },
+  "human_audit": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/human/audit.json",
+    "sha256": "637c9504201fe9b6ea0f5da5499f57d8fc431593e5918a1e6c07e40915abeaab"
+  },
+  "synthetic_actual_operations": {
+    "models": 18,
+    "checkpoint_sha": 18,
+    "checkpoint_load": 18,
+    "weight_checks": 36,
+    "frozen_checks": 36,
+    "adapters": 18,
+    "resets": 360,
+    "episodes": 360,
+    "archive_writes": 360,
+    "stabilization_steps": 1800,
+    "native_steps": 109800,
+    "policy_forward": 108000,
+    "policy_actions": 108000,
+    "frozen_encoder": 216000,
+    "spatial_readout": 216000,
+    "observations": 108360,
+    "initial_reads": 2,
+    "numeric_rows": 40,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "validation": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/verification.json",
+      "sha256": "46faa88fabf5c62e2b5ff3c823dd7615ccbf26e7b15a71a7e9f122fef1a3fe8e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/tests-focused.log",
+      "sha256": "73f5d0833e97cab1a91e7f7e65041f050aec7c31f6a3b1ef6437770ba4b6c557"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/tests-focused.xml",
+      "sha256": "9676146134a28fe7a7e6caaaeb743fd72bb51130de6b508e4d85e32d06dcec37"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/tests-reader.log",
+      "sha256": "b090b01877e0dd8150df822b42be3ce8157cc70c16284c93788c03c9dec781e6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/tests-reader.xml",
+      "sha256": "e0d6061fa0db4245472fbcf193fd316b588d3b3efdac76dcad1429f28d7220b8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/environment.log",
+      "sha256": "1b69a8683923acedda969a3170488338eba9c83359add1e04e83993555532d43"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-evaluation-preparation-20261126-v1/core-equivalence.json",
+      "sha256": "42acfa0abe95abb1603826f003dabbfd0a4d8cf9665fc6c03dd74185f4d51f79"
+    }
+  ],
+  "training_metadata": [
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-replication-20261126-v1/train/training.json",
+      "sha256": "1202f1822175fc1be42570988c298f3d2f4cc4687b95eb3a08bd80241c8e2376"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-replication-20261126-v1/train/process.json",
+      "sha256": "f86506c8ed447543966fd015f0789e2333c18f8e6e39ea73f72abb4f8cf2a554"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-replication-20261126-v1/train/independent-audit.json",
+      "sha256": "719c2567502dfbea711d1274582eac0825df49793cd3c793cf930d646fa75d01"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-replication-20261126-v1/train/completion.json",
+      "sha256": "6a117befd9bfb21dc157eb258549802896f4d2286336803b32d2da7ddc25b99a"
+    }
+  ],
+  "prelaunch_gpu_query": "0, GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe, NVIDIA GeForce RTX 4090, 1 MiB, 0 %\n1, GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff, NVIDIA GeForce RTX 4090, 1 MiB, 0 %\n",
+  "prelaunch_compute_apps": "",
+  "research_payload_reads_before_binding": 0,
+  "research_payload_SHA_before_binding": 0,
+  "real_native_steps_before_launch": 0,
+  "real_optimizer_updates": 0,
+  "full_pytest_run": false,
+  "later_partitions_unlocked": false
+}

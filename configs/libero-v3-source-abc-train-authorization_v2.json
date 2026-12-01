@@ -1,0 +1,66 @@
+{
+  "stage": "train",
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-no-probe-query_v2.json",
+    "sha256": "b4ff716cf5fd9c366cf1a50609e831e4f66610cd5bcb6a239b2d2b6242c456dd"
+  },
+  "parent_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-train-binding_v1.json",
+    "sha256": "cd50b2aee28d7355c8b6d42b5379267a233295dce9a463376b8ea6ca7aa97a32"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-execution-contract_v2.json",
+    "sha256": "333500eda9f0eb571985ab02f667f72643c7d3814bb0aa5a861c1b8d3b6210fe"
+  },
+  "authority": "Step3 user instruction: source training plus CPU audit; prepare eval binding only",
+  "training_execution_authorized": true,
+  "evaluation_binding_preparation_only": false,
+  "tasks": [
+    0,
+    1,
+    3,
+    4,
+    7
+  ],
+  "physical_gpu": 0,
+  "caps": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "source_outer": 600,
+    "source_data_gradients": 4800,
+    "generator_vjp": 2400,
+    "source_inner": 1200,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 4800,
+    "target_forward": 9000,
+    "query_forward": 0,
+    "spatial_readout": 27600,
+    "cache_encoder": 4608,
+    "cache_image_rows": 368640,
+    "window_cache": 18,
+    "dataset_items": 18432,
+    "hdf5_opens": 36,
+    "hdf5_slices": 92160,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "source_gradient_coordinates": 7195891200,
+    "generator_gradient_coordinates": 3645439200,
+    "source_inner_coordinates": 1798972800,
+    "source_outer_coordinates": 911359800,
+    "target_update_coordinates": 13492296000,
+    "frozen_checks": 6100,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0
+  },
+  "probe_query_reads": 0,
+  "initial_rows": [],
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "no_retry": true
+}

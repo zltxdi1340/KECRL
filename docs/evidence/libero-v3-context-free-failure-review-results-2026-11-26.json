@@ -1,0 +1,345 @@
+{
+  "status": "complete_readonly28_numerical_audit_and_manual_keyframe_review",
+  "date": "2026-11-26",
+  "scope": "Outcome-selected source diagnostic; no causal mechanism identification or full KECRL validation",
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-context-free-failure-review-results-2026-11-26.md",
+    "sha256": "0ed23a07a05c54416e69e6a5975163a03df9568bbb5563c5eae75c512716176a"
+  },
+  "protocol": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-context-free-failure-review-protocol-2026-11-26.md",
+    "sha256": "d5e5c206163f24e746397596894a907ab875e9ba00c35fb43085488acca41b90"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-failure-review-binding_v1.json",
+    "sha256": "c1d96a4cca0f03e3672b476e02f26a3d646abc7996b90ed3cf359dc567829ee7"
+  },
+  "code_dependencies": 1078,
+  "parent_eval_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-eval-binding_v1.json",
+    "sha256": "d8493a08b4fd0ae046abbb0ce54876965253852617aad61f3174c2326a3a95c8"
+  },
+  "parent_dependencies": 1070,
+  "validation": {
+    "tests_passed": 34,
+    "test_groups": {
+      "tests-initial.xml": 20,
+      "tests-regression.xml": 14
+    },
+    "human_checks": 7279,
+    "environment_passed": true,
+    "full_pytest_run": false
+  },
+  "outputs": {
+    "analysis.json": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/analysis.json",
+      "sha256": "b10718273c91555936a25bfde5bd8d6c2c0b15c2142cb42239ab0e9079d8c352"
+    },
+    "process.json": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/process.json",
+      "sha256": "222ffd25c752f1e46a18a0af22ff9033257b40816640f98559a887b52f0f5404"
+    },
+    "independent-audit.json": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/independent-audit.json",
+      "sha256": "05a69594ddcd41973e8e1ab09da7dd9727f78ed131fe7dd4dbe8193f2e975284"
+    },
+    "completion.json": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/completion.json",
+      "sha256": "c1f17be94660920c65b18c2ef1010062194bfbac43107563cf962a8e49f262f4"
+    },
+    "review-summary.json": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/review-summary.json",
+      "sha256": "65646f859d2a61d6fc61c71bd39d19ffcab8a838f16f6af7a02a3809fd3e155f"
+    },
+    "visual-review.json": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/visual-review.json",
+      "sha256": "41e9d39f69b711f2dba1120bf21b2ef12aedf239ee54faf330c9af59d5db71ca"
+    },
+    "visual-observations.ndjson": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/visual-observations.ndjson",
+      "sha256": "edc6d46c3c5047028d41b0f9785e06dd924e18e9c04cd40b7d857d4246402574"
+    },
+    "review-displays/manifest.json": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-context-free-failure-review-20261126-v1/review-displays/manifest.json",
+      "sha256": "8b6c31320bed37b0eeefb2880f6666e26481cad08446d408114d1c1657b5e2f3"
+    },
+    "pipeline": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-failure-review-run-20261126-v1/pipeline.json",
+      "sha256": "a294e7f50fb4a6ababc43d62d509d77806c814967d731162a98e3e0b6f51ddc9"
+    },
+    "human_audit": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-failure-review-20261126-v1/human/audit.json",
+      "sha256": "4060e9d5e80fa41902acc7621fc67399c56be87459c481988592b0bd1c6fe63e"
+    },
+    "verification": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-failure-review-20261126-v1/verification.json",
+      "sha256": "09272dd94744172507722aba2928010acd9b3fe5f1f2bafa7a3b7f073ff244f9"
+    }
+  },
+  "independent_audit": {
+    "checks": 7055,
+    "pid": 515036,
+    "primary_pid": 514997,
+    "reset_frames_verified": 84,
+    "contact_sheet_tiles_verified": 1026,
+    "parser_independently_implemented": false,
+    "scalar_formulas_independent": true,
+    "pixel_provenance_verified": true,
+    "manual_semantic_labels_independently_audited": false
+  },
+  "role_ledger": {
+    "caps": {
+      "archives": 84,
+      "archive_SHA": 84,
+      "headers": 672,
+      "numeric_members": 504,
+      "numeric_scalars": 383606,
+      "RGB_selected_frames": 858,
+      "RGB_stream_bytes": 1989083136,
+      "model_constructions": 0,
+      "model_forwards": 0,
+      "gradients": 0,
+      "optimizer_updates": 0,
+      "native_steps": 0,
+      "HDF5_reads": 0,
+      "checkpoint_reads": 0,
+      "initial_bank_reads": 0,
+      "private_coordinates": 0
+    },
+    "counts": {
+      "archives": {
+        "attempted": 84,
+        "completed": 84
+      },
+      "archive_SHA": {
+        "attempted": 84,
+        "completed": 84
+      },
+      "headers": {
+        "attempted": 672,
+        "completed": 672
+      },
+      "numeric_members": {
+        "attempted": 504,
+        "completed": 504
+      },
+      "numeric_scalars": {
+        "attempted": 383606,
+        "completed": 383606
+      },
+      "RGB_selected_frames": {
+        "attempted": 858,
+        "completed": 858
+      },
+      "RGB_stream_bytes": {
+        "attempted": 1989083136,
+        "completed": 1989083136
+      },
+      "model_constructions": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "model_forwards": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "gradients": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "optimizer_updates": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "native_steps": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "HDF5_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "checkpoint_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "initial_bank_reads": {
+        "attempted": 0,
+        "completed": 0
+      },
+      "private_coordinates": {
+        "attempted": 0,
+        "completed": 0
+      }
+    },
+    "elapsed_seconds": 5.961188993998803
+  },
+  "aggregate": {
+    "groups": 28,
+    "comparisons": 56,
+    "successful_baseline_comparisons": 32,
+    "first_action_difference_all": {
+      "1": 56
+    },
+    "first_public_difference_all": {
+      "1": 56
+    },
+    "successful_baseline_lengths": {
+      "n": 32,
+      "minimum": 68,
+      "median": 145.0,
+      "maximum": 230,
+      "mean": 142.1875
+    },
+    "successful_baseline_translation_command_MAE": {
+      "n": 32,
+      "minimum": 0.06999965155293107,
+      "median": 0.1605708919671016,
+      "maximum": 0.2612012825350554,
+      "mean": 0.1572867351357499
+    },
+    "successful_baseline_rotation_command_MAE": {
+      "n": 32,
+      "minimum": 0.010385933264891768,
+      "median": 0.018040539377190586,
+      "maximum": 0.029251746366729333,
+      "mean": 0.018201442060698868
+    },
+    "successful_baseline_sign_disagreements": {
+      "n": 32,
+      "minimum": 0,
+      "median": 4.0,
+      "maximum": 67,
+      "mean": 11.875
+    },
+    "B_first_positive": {
+      "n": 28,
+      "minimum": 32,
+      "median": 53.5,
+      "maximum": 65,
+      "mean": 48.07142857142857
+    },
+    "B_has_negative_after_positive": 21,
+    "B_adjacent_nonzero_sign_flips": {
+      "n": 28,
+      "minimum": 1,
+      "median": 6.0,
+      "maximum": 49,
+      "mean": 11.607142857142858
+    },
+    "B_tail50_translation_command_MAE": {
+      "n": 28,
+      "minimum": 0.03626689138977478,
+      "median": 0.0885870648548007,
+      "maximum": 0.30785495658715567,
+      "mean": 0.10698163272209404
+    },
+    "B_tail50_rotation_command_MAE": {
+      "n": 28,
+      "minimum": 0.005539722383449164,
+      "median": 0.01893276490280793,
+      "maximum": 0.038547539457213134,
+      "mean": 0.02117930607656793
+    },
+    "B_tail50_joint_step_L2_RMS": {
+      "n": 28,
+      "minimum": 0.0018929429428134875,
+      "median": 0.005777783262506657,
+      "maximum": 0.03189162577697758,
+      "mean": 0.008216007560994158
+    },
+    "first_positive_comparison_common_prefix": {
+      "B_earlier": 21,
+      "B_later": 6,
+      "same": 5
+    },
+    "B_negative_after_positive_by_successful_baseline_end": 16,
+    "visual_labels": {
+      "near_target_unfinished": 20,
+      "unclear": 6,
+      "shown_transport_not_near_target": 2
+    },
+    "visual_by_probe": {
+      "0": {
+        "near_target_unfinished": 9,
+        "unclear": 1
+      },
+      "1": {
+        "near_target_unfinished": 11,
+        "shown_transport_not_near_target": 2,
+        "unclear": 5
+      }
+    },
+    "visual_by_seed": {
+      "2026112301": {
+        "near_target_unfinished": 4,
+        "shown_transport_not_near_target": 2
+      },
+      "2026112302": {
+        "near_target_unfinished": 6,
+        "unclear": 4
+      },
+      "2026112303": {
+        "near_target_unfinished": 10,
+        "unclear": 2
+      }
+    },
+    "scopes": [
+      "Outcome-selected 28 groups, not all 51 B failures or population",
+      "Command statistics are not physical geometry",
+      "B temporal comparisons clipped to baseline terminal step",
+      "Manual labels are not part of independent scalar/pixel audit"
+    ]
+  },
+  "supervised_processes": [
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.analyze_libero_v3_context_free_failures",
+        "--binding",
+        "configs/libero-v3-context-free-failure-review-binding_v1.json"
+      ],
+      "pid": 514997,
+      "exit_code": 0,
+      "seconds": 9.911362134997034,
+      "peak_process_tree_RSS_bytes": 413372416,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-failure-review-run-20261126-v1/analyze_libero_v3_context_free_failures.log",
+        "sha256": "22220f11ef0392aaacba3f307c44b5107178917571ec821444f33135749c7005"
+      }
+    },
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.audit_libero_v3_context_free_failures",
+        "--binding",
+        "configs/libero-v3-context-free-failure-review-binding_v1.json"
+      ],
+      "pid": 515036,
+      "exit_code": 0,
+      "seconds": 7.302819674019702,
+      "peak_process_tree_RSS_bytes": 427089920,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-failure-review-run-20261126-v1/audit_libero_v3_context_free_failures.log",
+        "sha256": "04d1230c01351eb714e52ec2ac802c2276c83442f980a827706b9edceae758b1"
+      }
+    }
+  ],
+  "decisions": {
+    "original_gate_passed": false,
+    "old_results_changed": false,
+    "causes_proven": false,
+    "geometry_measured": false,
+    "policy_or_loss_changed": false,
+    "later_partitions_unlocked": false,
+    "SPT_accepted": false,
+    "Knowledge_updated": false,
+    "Module_registered": false,
+    "recommendation": "One prospectively frozen fixed-configuration new-seed source replication; not frozen or executed this turn",
+    "new_seed_replication_frozen": false,
+    "new_seed_replication_executed": false
+  },
+  "final_integrity_path": "/data/zl202621/KECRL/logs/libero-v3-context-free-failure-review-20261126-v1/final-integrity.json"
+}

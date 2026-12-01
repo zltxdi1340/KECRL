@@ -1,0 +1,81 @@
+{
+  "status": "scientific_frozen_execution_not_bound",
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-science_v1.json",
+    "sha256": "a00e7ff4dbb11a6b3373cfcc1445198d3a7f65db027e8754338f2094f30f380a"
+  },
+  "freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-abc-scientific-freeze_v1.json",
+    "sha256": "6171e937961b4266c55b7e0acf6d767c6da9202d11a1276c8e2b95e744f6f3d6"
+  },
+  "dependencies": 1050,
+  "parent_definition_dependencies": 1042,
+  "source_and_policy_trainable_parameters": 1499144,
+  "context_parameters": 0,
+  "source_total_updates": 600,
+  "B_prime_updates": 300,
+  "C_prime_updates": 300,
+  "source_data_gradients": 4800,
+  "disposable_inner_updates": 1200,
+  "generator_vjp_calls": 0,
+  "target_policies": 18,
+  "target_updates": 9000,
+  "planned_closed_loop_episodes": 360,
+  "planned_physical_steps_max": 109800,
+  "probe_query_reads": 0,
+  "tests_passed": 140,
+  "new_tests": 72,
+  "related_regressions": 68,
+  "full_pytest": false,
+  "human_flow": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-freeze-20261123-v1/human-flow.json",
+    "sha256": "42313591bfbde45362c11624a2de4a9c318d027435b6b44e87eaf817a2492f51"
+  },
+  "human_actual_counts": {
+    "kind": "invented_scalar_two_fold_context_free_training",
+    "actual_source_outer_updates": 600,
+    "actual_data_gradient_calls": 4800,
+    "actual_disposable_inner_updates": 1200,
+    "actual_identity_pullbacks": 2400,
+    "actual_target_updates": 9000,
+    "generator_vjp_calls": 0,
+    "probe_query_loader_calls": 0,
+    "synthetic_boolean_episodes": 360,
+    "gate_passed": false,
+    "original_research_payload_reads": 0,
+    "real_optimizer_updates": 0,
+    "real_native_steps": 0
+  },
+  "isomorphism": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-freeze-20261123-v1/isomorphism-2026112301.json",
+      "sha256": "bd54deeb481133415702c7dd353c023d2e426295b1de4bd300019bb7398e7808"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-freeze-20261123-v1/isomorphism-2026112302.json",
+      "sha256": "11a73e44c8b1e64f2e8ae184ad35253b67f8510766ccec277312b726d00dcd1f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-freeze-20261123-v1/isomorphism-2026112303.json",
+      "sha256": "ff32ec8f02f084b53daf4ef7d9e25922874735f8964cb97d78d55b0f2aa38eaf"
+    }
+  ],
+  "verification": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-abc-freeze-20261123-v1/verification.json",
+    "sha256": "72533f678dce2ccf1bfbaf5d6d7e944d6cf81a7490c7e817f7b7170f14ce5ba3"
+  },
+  "original_research_payload_reads": 0,
+  "original_research_payload_SHA": 0,
+  "real_training_updates": 0,
+  "real_physical_steps": 0,
+  "execution_bound": false,
+  "real_training_started": false,
+  "real_closed_loop_started": false,
+  "next_required": "new constant-generator access/compute/budget guards, independent audit, synthetic execution and binding before training",
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "qualification_unlocked": false,
+  "active_SPT_accepted": false,
+  "Knowledge_updated": false,
+  "module_registered": false
+}

@@ -1,0 +1,489 @@
+{
+  "status": "complete_authorized_outer200_restart_training_and_fresh_CPU_audit",
+  "recorded_at_UTC": "2026-11-27T12:07:42.061886+00:00",
+  "authority": "Current user: 重跑",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v3.json",
+    "sha256": "c96248b1f9a186d7a7295a5b0e593330fad6e663f0d61654203a3943d8ace76a"
+  },
+  "recovery": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-recovery_v1.json",
+    "sha256": "79148a92f56ba3e198cd6f0a2fd50c07ec02f6bad9bf8d9444f71fcdc15aba91"
+  },
+  "execution_dependencies": 1155,
+  "scientific_dependencies": 1128,
+  "tests_passed": 156,
+  "full_test_suite_run": false,
+  "primary_pid": 66561,
+  "audit_pid": 73154,
+  "audit_checks": 216451,
+  "actual_operations": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "initial_tensor_sets": 6,
+    "source_outer": 2400,
+    "source_data_gradients": 19200,
+    "identity_pullbacks": 9600,
+    "source_inner": 4800,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 19200,
+    "target_forward": 9000,
+    "query_forward": 0,
+    "spatial_readout": 56400,
+    "cache_encoder": 1504,
+    "cache_image_rows": 119280,
+    "window_cache": 18,
+    "dataset_items": 5964,
+    "hdf5_opens": 36,
+    "hdf5_slices": 29820,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "source_gradient_coordinates": 28783564800,
+    "identity_coordinates": 14391782400,
+    "source_inner_coordinates": 7195891200,
+    "source_outer_coordinates": 3597945600,
+    "target_update_coordinates": 13492296000,
+    "frozen_checks": 24052,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0,
+    "telemetry_tasks": 9600,
+    "telemetry_updates": 2400,
+    "telemetry_norms": 19200,
+    "telemetry_norms_B": 4800,
+    "telemetry_norms_C": 14400,
+    "telemetry_norm_coordinates": 28783564800,
+    "telemetry_support_clips": 4800,
+    "telemetry_outer_clips": 2400
+  },
+  "ledger_elapsed_seconds": 1737.583885774,
+  "process_resources": [
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.run_libero_v3_outer200_v3",
+        "--binding",
+        "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v3.json"
+      ],
+      "pid": 66561,
+      "exit_code": 0,
+      "seconds": 1740.1367876879995,
+      "peak_process_tree_RSS_bytes": 4181291008,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-20261127-v2/primary.log",
+        "sha256": "db6679c51ddbb032a9d18195cdad6ce88be2516c24113b82869cf089900916f7"
+      }
+    },
+    {
+      "command": [
+        "/home/zl202621/.conda/envs/libero-kecrl/bin/python",
+        "-m",
+        "experiments.audit_libero_v3_outer200_v3",
+        "--binding",
+        "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v3.json"
+      ],
+      "pid": 73154,
+      "exit_code": 0,
+      "seconds": 9.417735727000036,
+      "peak_process_tree_RSS_bytes": 1230057472,
+      "console": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-20261127-v2/audit.log",
+        "sha256": "73b6123a773c1dd99d49a554a733c27fa3e6c05110036d89a70ffe1ef9966d08"
+      }
+    }
+  ],
+  "fold_cache_peak_bytes": [
+    {
+      "probe": 0,
+      "bytes": 1971966060
+    },
+    {
+      "probe": 1,
+      "bytes": 1940477580
+    }
+  ],
+  "checkpoint_index": [
+    {
+      "kind": "source",
+      "probe": 0,
+      "seed": 2026112701,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-0-2026112701-B_fomaml_context_free-last200.pt",
+        "sha256": "d5af4f99491533f49f5ba0a583c1d0feed1318f92db32a98a181597aff1c4395"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 0,
+      "seed": 2026112701,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-0-2026112701-C_pooled_bc_context_free-last200.pt",
+        "sha256": "9806bf8aeaf7a1b28aec292b52e3e83b6c692b1c4d29b5cd74447dc5fb1edd7f"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 0,
+      "seed": 2026112702,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-0-2026112702-B_fomaml_context_free-last200.pt",
+        "sha256": "4c11045bd1802c4050341681ecb97e38122dd7f9b5dc81caf7c1157674bc182b"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 0,
+      "seed": 2026112702,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-0-2026112702-C_pooled_bc_context_free-last200.pt",
+        "sha256": "c7a84c6b35e1f379aac41586a5bdd80a36667e6c970a1c0bc1c4b75848653d3f"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 0,
+      "seed": 2026112703,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-0-2026112703-B_fomaml_context_free-last200.pt",
+        "sha256": "9a34ae07892680576e3c68af8316e919d0befc02f283c4103a187ca07060eef4"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 0,
+      "seed": 2026112703,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-0-2026112703-C_pooled_bc_context_free-last200.pt",
+        "sha256": "5aefd9c6e78add016f7cd23f2ed81a8e89103aeb3ed37bb55e64e076184cc89d"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 1,
+      "seed": 2026112701,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-1-2026112701-B_fomaml_context_free-last200.pt",
+        "sha256": "59942ae5e0a9998ca7fe5eb36de0fca421c3d2a929be6cd2fa277fd8f08091e2"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 1,
+      "seed": 2026112701,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-1-2026112701-C_pooled_bc_context_free-last200.pt",
+        "sha256": "c9dca908de37be52ae7105cd0d21ccccbf36d5f70fd85f365b21e2d451976378"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 1,
+      "seed": 2026112702,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-1-2026112702-B_fomaml_context_free-last200.pt",
+        "sha256": "8a51b8eb9761cd36c3b3da0152bcddc5008deba8a395449f53cae092cd8f2bfe"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 1,
+      "seed": 2026112702,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-1-2026112702-C_pooled_bc_context_free-last200.pt",
+        "sha256": "3eb869f3823e223bcbbac1d022cc71572c7a024530fc834c8aea7c43dcaac445"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 1,
+      "seed": 2026112703,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-1-2026112703-B_fomaml_context_free-last200.pt",
+        "sha256": "600982ed678bb52a37b54e141ddf5adaa08c338cdaa9e7fb8abe4a6bfb1f9935"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "source",
+      "probe": 1,
+      "seed": 2026112703,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/source-1-2026112703-C_pooled_bc_context_free-last200.pt",
+        "sha256": "aa35578c9a714852a958e39adb2ea3891b89e855e36bd2ac546f1b628ecd1c33"
+      },
+      "updates": 200
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112701,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112701-A_original-last500.pt",
+        "sha256": "3c30a7a734899295b3e081c0a267d43b06d739f92f3e92e751436bdae54737d0"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112701,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112701-B_fomaml_context_free-last500.pt",
+        "sha256": "29be0a87b71d9f718435fd40ff8d7165894edc053c7935a3e93c82dec7a69aae"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112701,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112701-C_pooled_bc_context_free-last500.pt",
+        "sha256": "58c96c1cc573c7974e975e95a417264190cad42253ad916865ef985ccdbda5d2"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112702,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112702-A_original-last500.pt",
+        "sha256": "4cb33805bdb77063f6ef0311e9cdad3f2738c0f97e948de732a759ff93cf187c"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112702,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112702-B_fomaml_context_free-last500.pt",
+        "sha256": "08a7172dc52476fa81dc47aa4840ec6ea9912066e2d15f3ce213d49d523fc2bf"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112702,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112702-C_pooled_bc_context_free-last500.pt",
+        "sha256": "4bc3483ce6c8cef7c2c5c1b3a859407fe00b8ad7c0302dc03891f941ab16eb2c"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112703,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112703-A_original-last500.pt",
+        "sha256": "619e74b09d85975ccd4669cba02dbe6ea91149dfeddb6438ccf85cdb01697482"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112703,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112703-B_fomaml_context_free-last500.pt",
+        "sha256": "4ebaf22c96b2630fc1125f9c6bf94aa0acd15ece9a55fec87a0c35ef56f188c3"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 0,
+      "seed": 2026112703,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-0-2026112703-C_pooled_bc_context_free-last500.pt",
+        "sha256": "d3f12f1eac4be4cdcdbc1c530926762d7b4a3d9d7ce943a3ebb20c09fb92880c"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112701,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112701-A_original-last500.pt",
+        "sha256": "bd0ea2ad435cbc081af9b2e6c796b5a430696391ed53e354a7180c894e22a3b5"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112701,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112701-B_fomaml_context_free-last500.pt",
+        "sha256": "4f555ca8caa400b769bf18103ae652878dd8f2465267eedc577479236a892972"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112701,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112701-C_pooled_bc_context_free-last500.pt",
+        "sha256": "77e1aa50e11562b5b86791d996378391a9100a532b0ca6eaec04d071ab728e21"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112702,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112702-A_original-last500.pt",
+        "sha256": "74b51b857990dc4ebd59bf448d8e31152698ffee1764c62a3f35221c23881020"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112702,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112702-B_fomaml_context_free-last500.pt",
+        "sha256": "71567a1dfb90a8e5fdbe58c0202cad3c331324975863be8238984f8996a07085"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112702,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112702-C_pooled_bc_context_free-last500.pt",
+        "sha256": "71f9faeb0965fec7f12fbffd73dc0d5668390432d6a0194be604102774126ff1"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112703,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112703-A_original-last500.pt",
+        "sha256": "17a97e0b51dfc5be1278ffd01ad38e85d26bac9d340976174c96d6b08c0b494d"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112703,
+      "arm": "B_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112703-B_fomaml_context_free-last500.pt",
+        "sha256": "4b98f76048d801a4874c3abc63352db363efc7126e0f0c82b92c6befab7077c7"
+      },
+      "updates": 500
+    },
+    {
+      "kind": "target",
+      "probe": 1,
+      "seed": 2026112703,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-outer200-20261127-v2/target-1-2026112703-C_pooled_bc_context_free-last500.pt",
+        "sha256": "97dd770773111413868835e7f42f8caeefa1b49f685df31a980dc3aafe84da27"
+      },
+      "updates": 500
+    }
+  ],
+  "checkpoint_pins_source": "Already verified by fresh audit; reporting did not reload or rehash checkpoint binaries",
+  "old_attempt_last_durable_source_updates": 528,
+  "old_attempt_final_accounting_complete": false,
+  "old_checkpoint_reused": false,
+  "evaluation_binding_created": false,
+  "evaluation_started": false,
+  "decision": null,
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "evidence": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-training-20261127-v2/pipeline.json",
+      "sha256": "eac5ce0494e5c62f8633f6d1f78ad0ac0ae619932e4879d80bcb45778e29ee47"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v2/train/training.json",
+      "sha256": "0832ac35cc1dfc36e89dfc43c7741b7e4669ebb16c81bbd927b307b3ea95a25d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v2/train/process.json",
+      "sha256": "839d5a984b42829b0f6c7f3ce6b7435c254ac4ccc094f2616fdf15d70b124e94"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v2/train/independent-audit.json",
+      "sha256": "b20c09670d93c63fac0345028c7b7505660f4d7a6f0b31357d0f02e8c002c00e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-outer200-20261127-v2/train/completion.json",
+      "sha256": "2c990a0d86eebe19179890597f1a8c4b7e5914bcbeb253069bf14a978c623abd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-recovery-preparation-20261127-v1/verification.json",
+      "sha256": "6e8f0c941d4451efadd5cbe57395c98e0a1cf23b45b7f459eca65798f3ea1742"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-recovery-preparation-20261127-v1/tests.log",
+      "sha256": "516f8efe330452179f0e9cdbbd4250067811c6f81030601e09d92468adf58468"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-recovery-preparation-20261127-v1/fresh-human-audit.json",
+      "sha256": "6f3a65845a315ed2097970deda468d341f3779fb12594244c822a801b4a366eb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-outer200-training-results-2026-11-27.md",
+      "sha256": "b45bfee88c168b677e538668590fbb626ac58c9d5326934a9e6d897addad9897"
+    }
+  ]
+}

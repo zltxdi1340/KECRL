@@ -1,0 +1,47 @@
+{
+  "status": "recovery_bound_and_started_pending261_and_independent360_audit",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery-binding_v1.json",
+    "sha256": "1c6b4e8c520cf895938e928e1b87bff4120ea921be0245346d1cd184abe82743"
+  },
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery_v1.json",
+    "sha256": "d58eb157a32ee2c025746376a632e66887df0f004bda133183c0c7b3091a17f3"
+  },
+  "lineage": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery-lineage_v1.json",
+    "sha256": "1ac3a0912be048047a8b00ce4f926a4ed9d81e0078121c192720e282395d6e18"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-recovery-contract_v1.json",
+    "sha256": "fb127b3f1f23f235b576069b2292cfed228010149181c06897b9483cd8c872ae"
+  },
+  "original_eval_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-source-abc-eval-binding_v2.json",
+    "sha256": "9ab4679da6099c5cd1a95590e224301934cde42ccf2a3102628eee27c870e897"
+  },
+  "code_dependencies": 1042,
+  "inherited_dependencies": 1031,
+  "historical_read_only": 99,
+  "new_episodes": 261,
+  "new_models": 14,
+  "target_checkpoint_pins": 18,
+  "new_native_steps_cap": 79605,
+  "real_optimizer_updates": 0,
+  "original_exact_native_steps": null,
+  "recovery_tests": 27,
+  "related_regression_tests": 9,
+  "verification": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-source-abc-eval-recovery-20261123-v1/verification.json",
+    "sha256": "5bd71360c4a0404c8b634710a87815cc249a8a8e1e9ae097887a9fdde239a0e0"
+  },
+  "full_human_CPU_checks": 8371,
+  "synthetic_new_native_steps": 79605,
+  "environment_check_passed": true,
+  "validation_authorized": false,
+  "heldout_authorized": false,
+  "qualification_authorized": false,
+  "output": "/data/zl202621/KECRL/results/libero-v3-source-abc-eval-recovery-20261123-v1",
+  "driver_logs": "/data/zl202621/KECRL/logs/libero-v3-source-abc-eval-recovery-20261123-v1/run",
+  "continue_gate": null
+}

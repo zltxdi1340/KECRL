@@ -1,0 +1,160 @@
+{
+  "status": "complete_outer200_execution_preparation_bound_v2_no_research",
+  "date": "2026-11-27",
+  "files": {
+    "configs/libero-v3-outer200-train-binding_v2.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v2.json",
+      "sha256": "46709b10efc343c1fdc2c2f9e3324a68322767b5c6699871b109e686b0440526"
+    },
+    "configs/libero-v3-outer200-execution-contract_v2.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-execution-contract_v2.json",
+      "sha256": "20197e0d53f126e985abcd446c7e3eae9cf257061e5a0cf533a63dd88446a229"
+    },
+    "configs/libero-v3-outer200-train-authorization_v2.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-train-authorization_v2.json",
+      "sha256": "a88827a1d3daad50e48ec6603be98d6b4e921598e85b13306837a1122b810cd7"
+    },
+    "configs/libero-v3-outer200-science_v1.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-science_v1.json",
+      "sha256": "2c3035f659a32ac29a12b98ba22cee356528a63b8742a5adc0b297dd1d2b7a34"
+    },
+    "configs/libero-v3-outer200-scientific-freeze_v1.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-scientific-freeze_v1.json",
+      "sha256": "3390e891757b6219c1d8849715eb939c713a8bec868bb70bee7f84b90e8437be"
+    },
+    "docs/libero-v3-outer200-execution-preparation-2026-11-27.md": {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-outer200-execution-preparation-2026-11-27.md",
+      "sha256": "24d3363a8a569dc807ef47b8e10a09f199a69853c6068f79a6fcf984199a9244"
+    },
+    "docs/libero-v3-outer200-execution-contract-v2-2026-11-27.md": {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-outer200-execution-contract-v2-2026-11-27.md",
+      "sha256": "bc7a4448588631120c2608b154f1724c302a9ef54f23e0624e2486cdde75faab"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/verification.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/verification.json",
+      "sha256": "506db2f4da2ded835bf49c30bbeab057f9bb19e823ee4483fb8b54ce92b681d2"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/binding-prepared.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/binding-prepared.json",
+      "sha256": "84d3db7943eb5d9c16bfd4ab4737652daef020d941269c9436bb1bbb9284756f"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/verified-human-audit.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/verified-human-audit.json",
+      "sha256": "daf89f2aff1c34a89422a81a41e691a07b86e59a540228d9cf0a5ddfb2d1c013"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/tests-final-bound.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/tests-final-bound.log",
+      "sha256": "623db0d9499f4fbf39eccf6dc83176cfb86402d97586b836679119be87b6a030"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/tests-final-bound.xml": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/tests-final-bound.xml",
+      "sha256": "15d4e48e60dd239edaa775e2c239a40fb97b6e17d8e6e5d1ac625a75441eb9a7"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/tests-related.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/tests-related.log",
+      "sha256": "fa63618ffda2ccbdd7618a17b396dcf06f03b0cd63fa0ab040541c53be7a9ca3"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/tests-related.xml": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/tests-related.xml",
+      "sha256": "fea374d8914bf8f7823d62a570f8499edcb5a561eae2261793fd486cae867a82"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/core-equivalence.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/core-equivalence.json",
+      "sha256": "95523a37f43e50ea026f4515cf97d880ffcc4381ac1c788417f101e15a518c29"
+    },
+    "logs/libero-v3-outer200-execution-20261127-v3/binding-v1-rejection.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v3/binding-v1-rejection.json",
+      "sha256": "519922d836ae5c553b9a6e5e82678da416788dd4cfc97a05ae12a97610f435ec"
+    },
+    "configs/libero-v3-outer200-train-binding_v1.json": {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-train-binding_v1.json",
+      "sha256": "50ff1184adb050033ef830bde5288eabadd8c104eeecba8f846a35c35239d533"
+    }
+  },
+  "dependencies": 1143,
+  "science_dependencies": 1128,
+  "new_seeds": [
+    2026112701,
+    2026112702,
+    2026112703
+  ],
+  "tests_passed": 293,
+  "test_groups": {
+    "tests-final-bound.xml": 104,
+    "tests-related.xml": 189
+  },
+  "full_pytest_run": false,
+  "synthetic_primary_pid": 7288,
+  "synthetic_audit_pid": 12803,
+  "synthetic_audit_checks": 208321,
+  "actual_synthetic_operations": {
+    "generator_instances": 18,
+    "cache_models": 2,
+    "initial_tensor_sets": 6,
+    "source_outer": 2400,
+    "source_data_gradients": 19200,
+    "identity_pullbacks": 9600,
+    "source_inner": 4800,
+    "target_updates": 9000,
+    "target_backward": 9000,
+    "source_forward": 19200,
+    "target_forward": 9000,
+    "query_forward": 0,
+    "spatial_readout": 56400,
+    "cache_encoder": 164,
+    "cache_image_rows": 12320,
+    "window_cache": 18,
+    "dataset_items": 616,
+    "hdf5_opens": 36,
+    "hdf5_slices": 3080,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "source_gradient_coordinates": 26630400,
+    "identity_coordinates": 13315200,
+    "source_inner_coordinates": 6657600,
+    "source_outer_coordinates": 3328800,
+    "target_update_coordinates": 12483000,
+    "frozen_checks": 24052,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0,
+    "telemetry_tasks": 9600,
+    "telemetry_updates": 2400,
+    "telemetry_norms": 19200,
+    "telemetry_norms_B": 4800,
+    "telemetry_norms_C": 14400,
+    "telemetry_norm_coordinates": 26630400,
+    "telemetry_support_clips": 4800,
+    "telemetry_outer_clips": 2400
+  },
+  "synthetic_policy_parameters": 1387,
+  "synthetic_elapsed_seconds": 1035.624495024,
+  "synthetic_primary_metadata": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v2/human/output/train/training.json",
+    "sha256": "dfbc0e741cabe27b3d6f1532bb5fedb54ef204e0d18cdbdc9b149ca7c193ee03"
+  },
+  "synthetic_config": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v2/human/config.json",
+    "sha256": "ca845b559581ebb35a68bb046909404128c31ab300e3c803349a23dacfb79708"
+  },
+  "numerical_gradient_reexecution": false,
+  "simulated_boolean_episodes": 360,
+  "synthetic_environment_episodes": 0,
+  "invalid_binding_v1_preserved_and_rejected": true,
+  "invalid_v1_rejection": "execution dependency changed: /data/zl202621/KECRL/logs/libero-v3-outer200-execution-20261127-v2/binding-console.log",
+  "partial_v1_synthetic_artifacts_reused": false,
+  "real_training_started": false,
+  "research_payload_reads": 0,
+  "research_payload_SHA": 0,
+  "real_training_updates": 0,
+  "real_native_steps": 0,
+  "research_outputs_created": false,
+  "GPU_idle_checked": false,
+  "later_partitions_unlocked": false,
+  "active_SPT_accepted": false,
+  "Knowledge_updated": false,
+  "module_registered": false
+}

@@ -1,0 +1,227 @@
+{
+  "status": "replication_execution_preparation_complete_real_training_not_started",
+  "date": "2026-11-26",
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-context-free-replication-execution-preparation-2026-11-26.md",
+    "sha256": "95a08fcbd3d5f9502246af37b6c5ca648aa5e0f54509abe26b636d06fd42f463"
+  },
+  "contract_doc": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-context-free-replication-execution-contract-2026-11-26.md",
+    "sha256": "11c86c2745f3f932ae3dc88c6c5a9c407fa97e3fc1765f0f00259216da7c555a"
+  },
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-science_v1.json",
+    "sha256": "8534b4bb9ac9206943851d4e9aee2c4b4c2cc0c689a8366ea4f8ed0fe5694714"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-scientific-freeze_v1.json",
+    "sha256": "922cfdcef0cd88e8b0c04192b50a1914a6d48d2135c5f1a88edef5a40c213824"
+  },
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-train-binding_v1.json",
+    "sha256": "456d72f8eee0a0a76bafcbd3809c6059e37a7824e1e814628fe705ca593ded35"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-execution-contract_v1.json",
+    "sha256": "025050ca6fa2642c223ee27e0dea61ed22f0fcf780a9bd3875b14b71522942aa"
+  },
+  "authorization": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-context-free-replication-train-authorization_v1.json",
+    "sha256": "1ed31fc94a00bdec7233c5bf925b5e6fe9a528a3b279f2e5f4aaf198f1aa7a0f"
+  },
+  "dependencies": 1086,
+  "scientific_dependencies": 1077,
+  "seeds": [
+    2026112601,
+    2026112602,
+    2026112603
+  ],
+  "tests_passed": 228,
+  "test_groups": {
+    "tests-focused.xml": 70,
+    "tests-related.xml": 158
+  },
+  "full_pytest_run": false,
+  "synthetic_main_flow": {
+    "policy_trainable_parameters": 1387,
+    "elapsed_seconds": 808.4377107209875,
+    "primary_pid": 536771,
+    "audit_pid": 542580,
+    "independent_checks": 7885,
+    "actual_operations": {
+      "generator_instances": 18,
+      "cache_models": 2,
+      "initial_tensor_sets": 6,
+      "source_outer": 600,
+      "source_data_gradients": 4800,
+      "identity_pullbacks": 2400,
+      "source_inner": 1200,
+      "target_updates": 9000,
+      "target_backward": 9000,
+      "source_forward": 4800,
+      "target_forward": 9000,
+      "query_forward": 0,
+      "spatial_readout": 27600,
+      "cache_encoder": 164,
+      "cache_image_rows": 12320,
+      "window_cache": 18,
+      "dataset_items": 616,
+      "hdf5_opens": 36,
+      "hdf5_slices": 3080,
+      "source_sha": 10,
+      "public_sha": 1,
+      "public_load": 1,
+      "source_checkpoints": 12,
+      "target_checkpoints": 18,
+      "source_gradient_coordinates": 6657600,
+      "identity_coordinates": 3328800,
+      "source_inner_coordinates": 1664400,
+      "source_outer_coordinates": 832200,
+      "target_update_coordinates": 12483000,
+      "frozen_checks": 6052,
+      "initial_reads": 0,
+      "native_steps": 0,
+      "sealed_role_reads": 0
+    },
+    "source_checkpoints": 12,
+    "target_checkpoints": 18,
+    "identity_initializations": 18,
+    "synthetic_boolean_outcomes": 360,
+    "decision": {
+      "stage": "context_free_fixed_configuration_new_seed_source_replication",
+      "totals": {
+        "A_original": 0,
+        "B_fomaml_context_free": 0,
+        "C_pooled_bc_context_free": 0
+      },
+      "comparisons": {
+        "A_original": {
+          "net": 0,
+          "per_seed": {
+            "2026112601": 0,
+            "2026112602": 0,
+            "2026112603": 0
+          },
+          "per_probe": {
+            "0": 0,
+            "1": 0
+          },
+          "gates": {
+            "net_at_least6": false,
+            "each_seed_nonregressing": true,
+            "at_least2_strict_winning_seeds": false,
+            "each_probe_not_below_minus3": true
+          },
+          "passed": false
+        },
+        "C_pooled_bc_context_free": {
+          "net": 0,
+          "per_seed": {
+            "2026112601": 0,
+            "2026112602": 0,
+            "2026112603": 0
+          },
+          "per_probe": {
+            "0": 0,
+            "1": 0
+          },
+          "gates": {
+            "net_at_least6": false,
+            "each_seed_nonregressing": true,
+            "at_least2_strict_winning_seeds": false,
+            "each_probe_not_below_minus3": true
+          },
+          "passed": false
+        }
+      },
+      "passed": false,
+      "validation_authorized": false,
+      "heldout_authorized": false,
+      "active_SPT_accepted": false,
+      "module_registered": false,
+      "primary_cohort": "new360_only",
+      "historical_results_pooled": false,
+      "original_failed_result_preserved": true,
+      "qualification_authorized": false,
+      "Knowledge_updated": false
+    },
+    "physical_episodes_executed": 0
+  },
+  "verification": {
+    "verification.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/verification.json",
+      "sha256": "7cbec23bd6eb1f1fcb068d09a7fe3e0ce13cbc1a2bfac3477813dce44836eb9f"
+    },
+    "validation-files.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/validation-files.json",
+      "sha256": "ae250e6aa8187f00e0c458e26eef4069a4c6ef34b43f8da11e803372ee059681"
+    },
+    "binding-prepared.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/binding-prepared.json",
+      "sha256": "c45d80ba8d0b99f9ee88264a52636d2a13da3e48943be96ce84e6b7db4750aee"
+    },
+    "tests-focused.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/tests-focused.log",
+      "sha256": "2c59db63f7d467659c94f44afef0f3d015a3b7681a6c2627354fafe07369aed3"
+    },
+    "tests-focused.xml": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/tests-focused.xml",
+      "sha256": "4dbc0c9604899e545ba7e26de0477ccbf448854639d53f2623a989930318f11c"
+    },
+    "tests-related.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/tests-related.log",
+      "sha256": "f792a54e4b596c7bf228b022e8ea79eb6b679e5d5d7032871de630f1229eb21b"
+    },
+    "tests-related.xml": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/tests-related.xml",
+      "sha256": "a3fa030f440462cacb4a65c46e90d08e15a85ef24a1522966b70fcdcab539a6c"
+    },
+    "environment.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/environment.log",
+      "sha256": "1b69a8683923acedda969a3170488338eba9c83359add1e04e83993555532d43"
+    },
+    "compile.log": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compute-core-equivalence.json": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/compute-core-equivalence.json",
+      "sha256": "d836ca6e7efb7538698ea966b4fa013cd9365f20bb9d56c6346342468f46bdf9"
+    },
+    "human_primary": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/human/output/train/training.json",
+      "sha256": "c0c3c7520453f4d8dee8543ea0cc282c3db2cfc5941033dc450e01f1a451147a"
+    },
+    "human_audit": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/human/audit.json",
+      "sha256": "7ba919985979271cb89655a78897db00fd059b2aefe09bedab4894a08ebc5210"
+    },
+    "human_config": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/human/config.json",
+      "sha256": "da8d3c6eddd95647240c189109a1b4ae625d8ee8ccf494e5d883ea0b4f5a13c2"
+    },
+    "human_process": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/human/primary-process.json",
+      "sha256": "379dfe6cd184318889fd8b1f6dbb3cf899a74ad27261ff8608402a171edfbb9f"
+    },
+    "human_progress": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/human/output/train/progress.json",
+      "sha256": "9a259b0a2dde8b5e3fc48902380a066f2be13df595a303caec8ba9c2b988a622"
+    }
+  },
+  "original_research_payload_reads": 0,
+  "original_research_payload_SHA": 0,
+  "real_training_updates": 0,
+  "real_native_steps": 0,
+  "research_directories_created": false,
+  "GPU_idle_checked": false,
+  "CUDA_hidden_for_CPU_validation": true,
+  "later_partitions_unlocked": false,
+  "old_gate_failure_preserved": true,
+  "active_SPT_accepted": false,
+  "Knowledge_updated": false,
+  "module_registered": false,
+  "evaluation_binding_created": false,
+  "training_binding_prepared_only": true,
+  "final_integrity_path": "/data/zl202621/KECRL/logs/libero-v3-context-free-replication-execution-20261126-v1/final-integrity.json"
+}
