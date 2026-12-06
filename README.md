@@ -457,3 +457,7 @@ task 4 前缀复现已修复：补采需保留原环境的重置顺序，原生�
 The Crafter work remains a diagnostic and Knowledge Evolution line; no wood Module has passed its complete qualification contract. Read the [archive index](docs/archive/README.md) before interpreting historical reports. Raw RGB traces, features, checkpoints and repeated run directories remain on the experiment host rather than in the source archive.
 
 The previous Crafter SPT/SPI transfer pilots, PPO calibration, RGB audits and failure-attribution reports are historical calibration and remain available under `docs/archive/crafter/`. They do not qualify a natural Crafter Module or validate full KECRL.
+
+**LIBERO Adam-Reptile held-out 盲测已完成（2026-12-06）。** 540 条轨迹均通过独立审计。A、C′、R 分别成功 52/180、63/180、73/180。R 对 C′ 净增 10 条，对 A 净增 21 条。task8 相对 C′ 减少 1 条，seed 2026120401 相对两个基线均退化。原 validation 继续门仍未通过。 [终局报告](docs/libero-v3-adam-reptile-heldout-results-2026-12-06.md)
+
+**LIBERO 三阶段归档（2026-12-06）。** source、validation 与上述 held-out 结果的审计及完成回执已固定。 [机器归档索引](docs/evidence/libero-v3-formal-archive-index-2026-12-06.json)

@@ -1,0 +1,44 @@
+{
+  "authority": "Current user: four-arm480 evaluation adaptation, synthetic envelope and binding only",
+  "preparation_only": true,
+  "real_launch_requires_next_explicit_command": true,
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-binding_v1.json",
+    "sha256": "0152c25b196da69c1b2d5a004e89ce25f680b27e3196e343dce621a58481397e"
+  },
+  "episodes": 480,
+  "native_steps_max": 146400,
+  "updates": 0,
+  "HDF5_reads": 0,
+  "initial_tasks": [
+    0,
+    1
+  ],
+  "initial_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "private_object_coordinates": false,
+  "validation": false,
+  "heldout": false,
+  "qualification": false,
+  "no_automatic_retry": true
+}

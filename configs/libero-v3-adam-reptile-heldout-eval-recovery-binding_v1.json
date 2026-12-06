@@ -1,0 +1,3850 @@
+{
+  "status": "authorized_continuation_of_interrupted_heldout_matrix",
+  "parent_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-eval-gpu1-binding_v2.json",
+    "sha256": "870b4a691d1b554d0403a667ff9e3f0a12b1da895f704c972b64aa28f1a7774b"
+  },
+  "parent_claim": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval-started.json",
+    "sha256": "b45fe55fe49608ccacf57a31fb0a2d2e9c2f6b8c100563ea10794d035e2abcc5"
+  },
+  "training_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1/train/independent-audit.json",
+    "sha256": "5a04ad9cc6238115765b0f4e592dbf0e397bc73c6489ff103895e8c40e77d381"
+  },
+  "partial_integrity": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-adam-reptile-heldout-20261206-v1/eval-gpu1-real/partial-archive-integrity.json",
+    "sha256": "e2365497ddbddfdf26b2f1c3e0e0ffe96dc1ebb47f3438c52e2859af00d6d01a"
+  },
+  "old_output": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval",
+  "recovery_output": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval-recovery-v1",
+  "historical_archives": [
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-20.npz",
+      "sha256": "c4027023df4f29d377bfe863f38de52fc3d99d1cfaec30149e59e7013ccdb965"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-21.npz",
+      "sha256": "f31a936904024d9e582452f0bedb5f2d923f77dbee4528896244da1249791b2b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-22.npz",
+      "sha256": "9816c05adc559defd2975ce56ec25cfab48f65c30e5580a79a009f8dffed5aed"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-23.npz",
+      "sha256": "6a7b608d9741abb3314c4c1b4f4a9b83f5c028af97d7d028a1c782fe10f124b9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-24.npz",
+      "sha256": "4c1552a7d8ac1811aebb26217c9f4d414a4a06079fb0c432f6e1036fd959c8ab"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-25.npz",
+      "sha256": "1f3c6afe8bd2b2e5ccedbbe4b640b69a20ebc16aa163afca82fff70536dc7eed"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-26.npz",
+      "sha256": "d65bbf2e336439480411e7c55aa1af567119f03cb1ccc8dc15bd013f28ed332f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-27.npz",
+      "sha256": "1536d2f8d6054dcb1bcbb6a61d5a47ccdfb6a4def29251ddca36f03cabee95ec"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-28.npz",
+      "sha256": "23689ee5cd68a3934be9da39e6bdcf5f9350492e5a0a0c16159a012f7116da2c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-29.npz",
+      "sha256": "2d9eec0174a412aa9f4b9c0c501d722ae45ed7e6da3d8d1a92051de492cd788a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-30.npz",
+      "sha256": "dbdb481548767823fbe724ac1c26d82dc2356bba73b9ae5e9626e87085135d7b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-31.npz",
+      "sha256": "8cd9c538bcf6aadc3b7f859cffebd00c7cb9978f1f5b6a473f9011ef99cc2072"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-32.npz",
+      "sha256": "f0b6fe9b06842ca39e04fb647b32a18336f944c311c3e00a037289e78bd158a0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-33.npz",
+      "sha256": "b0f76c4ca5ba1fb00512da00480643db0752ed2e789e393388eb1905b9e17f64"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-34.npz",
+      "sha256": "04717b04994bfcef14eab3ff3d51579820861ef33c0e0e493e7b76db81928469"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-35.npz",
+      "sha256": "2c00dd9b59d93b1156196e9a08737f0120ffe508e0053157ee72e208dfeccb6e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-36.npz",
+      "sha256": "55e21f9bc6d4d40f331c1a7c2aae361d2b20d4bfee6ff10461223685694b2019"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-37.npz",
+      "sha256": "1050c6a5282412246030d2ffabc4fc8028f0bf2428dd7a5ae8cdb469c07f2c3e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-38.npz",
+      "sha256": "b98a69fb5e84c7040bf113892b53901cfba7b2d897f5bba86f45d824f449f507"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-A_original-39.npz",
+      "sha256": "af0929ec83e5d2410d21b72335a73607099fde0c44f401b8f9d254f50537ac3d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-20.npz",
+      "sha256": "e455447166855c822c53d446af2e99c19c76d03ad5d883ce32417cb928f2040e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-21.npz",
+      "sha256": "f7f897e9cbf6722cf3e63017251c67d00673f4ee5d2a634f745bfbb20a6d6b1d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-22.npz",
+      "sha256": "472121939745934d88579f92a3b0c13a60176cf5130bae7cf41b16215d7abb22"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-23.npz",
+      "sha256": "6063899176b4acd6ce746d5943c29917543d4f81602012c3680a6277a91e4cf2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-24.npz",
+      "sha256": "f7e1dade6bbff06bed011cf9f8604f0fd3e20599adc964e47d2b6bc8a7f88c87"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-25.npz",
+      "sha256": "ac47d9ff853379bc2a2d925d520479f86656af5a31e746db67317b7635a3f870"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-26.npz",
+      "sha256": "01e7caf371802f39e0358075d1802a60527c59901f855a623b077edf0cccf8ca"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-27.npz",
+      "sha256": "fd8b2110e2fb71e796080b90d24d6eb81021e4bffc46aeee13eec346586ca38b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-28.npz",
+      "sha256": "eedbfc7a36ed8b63fde02db09eb798e3d7a6059b8e427dd8adac60f052aaa4e9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-29.npz",
+      "sha256": "66838d3901146e823cf1a6e6c68544008d6f40ad5f1608d00a16e2cf844faafe"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-30.npz",
+      "sha256": "c7b7f21d4c17115c4244f2a8bb5fb948bab94f02c8806bb0795e13c474054d23"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-31.npz",
+      "sha256": "4d53110b36591183801e3544efe6bfb4e172ec4876ca853fe8131d97ac8691c4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-32.npz",
+      "sha256": "301c81d5f739aa5fade531d1dc8fb615417c564b05211b72fd66584f850076b7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-33.npz",
+      "sha256": "a6820e6588882bb09e0c941947429ef2355e887230ac458c7c6de970f09083a0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-34.npz",
+      "sha256": "6822f3ef046913a0a6c2f57460f8affae6153f6bea935dce6df5297575728d3d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-35.npz",
+      "sha256": "869f79af14d2cc468493c0e9e81a7a1151db87a9621b9ceca54ac759ef8475d3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-36.npz",
+      "sha256": "a94cb342d4f22bf62e004239ace1ec2f3a6d0fd3dc8136b8ceb9a96ed205da82"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-37.npz",
+      "sha256": "5c1e6f9ef01c14b184c4f7ddfeb023a7f9f79d9f6a681cb89e002a9baf11b113"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-38.npz",
+      "sha256": "a1075b55e6255626d19b810d049003d03902d8713392378adea81c76f986332c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-C_pooled_bc_context_free-39.npz",
+      "sha256": "b290ae5d7dbebc6b5d763922c4a82fa4c37200c6b8b3068751dcb15c48921fd6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-20.npz",
+      "sha256": "3fb0bea6fda7e6522f55966ae1eea8dcef058fcab198da8c5c53667577b3eb10"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-21.npz",
+      "sha256": "d4bc7d2c0feec1f06b342f92b6b3c58bdee69a52e45eaee293a2961a29e81867"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-22.npz",
+      "sha256": "39753b8bf186f7ea3ff1663169ebd20f55fe45d64206ae4f6410cd322717f8c0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-23.npz",
+      "sha256": "1f6ecc6a22d15d5b5e1c2672305c9bd4a53d0668444a749067ae26f1768a6575"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-24.npz",
+      "sha256": "b60f3f2b6324c9d203a6bbb43533ed58111603a4f546b5d069530c98bb682431"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-25.npz",
+      "sha256": "53f686288dfee370acac96fa073d286c85b07c6f466a808f3276716e06382303"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-26.npz",
+      "sha256": "f10af21f6f4c91a2968bb44f7d782c9d0192792ab247e19d9b3cc65c076574f8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-27.npz",
+      "sha256": "e64da85c8defa4ea3e5b01274719e951d417d19dc2e5ac24506dcd40012156b1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-28.npz",
+      "sha256": "64806b972444ba457deb18aaf7ab1cd1be3c12da91d8a3804a7ba7f790e25333"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-29.npz",
+      "sha256": "210f0eb12cd354a988157cd66b7aa505b610da78e6a323e707ff9a12f6fdbcae"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-30.npz",
+      "sha256": "ade6e1654ef0dd80d25b33392ff4e78ecf0d4added25f92bf54c8aa4ce7d939e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-31.npz",
+      "sha256": "0bf7f6ce9835a13da52485e5b8cfad0923c67e5e0ac895311fa015678317b134"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-32.npz",
+      "sha256": "5353e97b3ba3e454246a9ccf17d294a1f35fd4261635a336d00bac6695c5f4e1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-33.npz",
+      "sha256": "18b594eb748fef10519cb2f134675116425a14ff9842dbb1626ed6c69cff7b12"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-34.npz",
+      "sha256": "a300c0bb60fde1a729894c3e769f04f143fae4555eb7b15124c1035caaaed6e7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-35.npz",
+      "sha256": "17b7a0e90d959b401ad147ba5f182fc2c7cc51e62b38f35de6c4009e864c1f71"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-36.npz",
+      "sha256": "8719de42dc9e3f9018aecbe0a0c302b698b5b65bd71075ea1d2206ba690b9a53"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-37.npz",
+      "sha256": "2bd3a05fae9d2b6ed421e0e312efa0559cfb512f347c06883a94cbf0e57ca979"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-38.npz",
+      "sha256": "e59b276b133f62015ef89694fa45e9f998b51e3a0ba34bfbb656bb57a02402e6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120401-R_adam_reptile_context_free-39.npz",
+      "sha256": "35cd5092ccf2ad62ca93e224c1048841f30d9216307e0ca3b5029e55499166bd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-20.npz",
+      "sha256": "f6c0e4ef60e89e39e794f7588ca833433b76794f1543199f0bd1ac27694a5d2f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-21.npz",
+      "sha256": "e5ba3ccdd3b51d2d52af87766f86ccd93661740872d43d40c85d7b16b287fef5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-22.npz",
+      "sha256": "c8a08e7c5fe397a0ddd46f7df0fb095e4a9812843fe019c815b43998e115ca82"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-23.npz",
+      "sha256": "2d2803299b53473349721a59aa35250c5cdeb984006d1ad72d4cea4237384c1f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-24.npz",
+      "sha256": "45117ea4fcb90d489e910a005398732a8f6b5b9a39f795d4bb853e35b2e6ec39"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-25.npz",
+      "sha256": "70757057432fc4747d58d13657783d44fa840a6e90586a48e627b3c432845007"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-26.npz",
+      "sha256": "8d0090a71a9cd4aa6012c739df1864af796eb6013f04e0b44072fced9ad2b51b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-27.npz",
+      "sha256": "1b00fa9005824b31a1d66c09d72529a63e9f7e4265c1a9e9231e01f07685c4a8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-28.npz",
+      "sha256": "ab49c1747ec7c58a3dbca932c01e2b524a14e6edfe6c852e973592418628310a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-29.npz",
+      "sha256": "3843ee11c0f6768f56afb573c0ada67414f169001d30945223323d17c42601a2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-30.npz",
+      "sha256": "4a6cb6acf51e33e3cd88a162b9c148821f7643f953c2973329cbc126a06323fc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-31.npz",
+      "sha256": "0da735e1bff51defe20e47a8d529aec8d7c0e5269f7ec70bc920fa9c0c970268"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-32.npz",
+      "sha256": "656894ba7867d770165917d92ab505408abc408186c2dcd12cd20c9bbd7f16b5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-33.npz",
+      "sha256": "72d3b0be6b21a0e5e0261815f85807ad751915cbe657060a3ced2a9d162e3905"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-34.npz",
+      "sha256": "df241add105ab06b496a7d71b19e719383832e439ca754bc204b19ea022383fd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-35.npz",
+      "sha256": "61b10040c86aa68d99584ab9df9e40434639bd301c194c272020a9811e3ad279"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-36.npz",
+      "sha256": "4f05528f5c14cb98f2008085f831872a565e651c7a6d3997a0e95055b8dd05e9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-37.npz",
+      "sha256": "324acab60c76b9aa88f35909dff382ad8e3bcb8144a0eaa7fb99f92a33bb2a03"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-38.npz",
+      "sha256": "c7ed6d7b941a76a1d8113cadb38aca8d12bfe7bfaa399a72e4364081de7d4322"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-A_original-39.npz",
+      "sha256": "be08b6931d3295787543b2adc6540975310a695a342f6f509106b27e52ae080a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-20.npz",
+      "sha256": "cadaeabf14e3abc0a8c70c3be5b6474f7acf829bef3396a29efab718d44c987d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-21.npz",
+      "sha256": "ce379a88549ad488f744d40afe66a7d64435b1cb17c65a436bdc510dc6fd1429"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-22.npz",
+      "sha256": "ea1ee153c8cbd305d53bd4ae1618be2dfcc89ec1c7a6698ac9d7f4a59432fe3e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-23.npz",
+      "sha256": "d97abbd478bd5930196f1845ca2d9719c5049e0587a57a5052854d769f463bb2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-24.npz",
+      "sha256": "0377e805ed8fa3093dd34244e6eb6f924a7191af609eb2bed01189daf7f80b14"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-25.npz",
+      "sha256": "9b3b0daa2c1f116780a01961160667ecabaae83eaf4cdfe14ba5e05c74e7cad4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-26.npz",
+      "sha256": "fad127c98a929e4cfce297155db619ccac416e6933c61b0ae2ac5f6244bf8f5c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-27.npz",
+      "sha256": "4e3f16df40380442b89b4a9b5d6c9b238853e861d7a0e09c6e5474188ed931f5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-28.npz",
+      "sha256": "bf89c961dc19c07f46660c00d2e99e2fec1e25fec6420cfa9441489af40ba8cf"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-29.npz",
+      "sha256": "7c7c171c6f5c0ee90b419dc882077e6f58878dc48fe6097ffadb0de2dbb9f4e3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-30.npz",
+      "sha256": "18d17906e18384cae8e391fc1717ecf1e5c0409e4b25c18b513f166b0f7fafad"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-31.npz",
+      "sha256": "7e96157b3112b6a445ceb6ffecb498c744e33be852be32238bd2dc5a801a0e60"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-32.npz",
+      "sha256": "6cb0b140a7ee269496964cfdcbce06bc102280241eaa914935e3c53ba644a23b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-33.npz",
+      "sha256": "77b4b3f2a3157c284cd5c464382fda3e633bf2a4b33aba7202e4f943d9899e96"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-34.npz",
+      "sha256": "d9ac47dcc6f721e86b680af294841313010b4b8ff7bb740060e26160d2fd0d11"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-35.npz",
+      "sha256": "a443c95ce2c34372a69762b316b00d7d251053c04fc76b2d57af1ee677bb2404"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-36.npz",
+      "sha256": "e8e51baeadeb6fbe8f6f5e645c28d04f7cb6617919a5ca0fdbd7b41386c2565a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-37.npz",
+      "sha256": "ba37b1966f79d78e8a583446919c417cf32d296673909416248f4fd4fa4e2a9e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-38.npz",
+      "sha256": "99572d603e52b8c5f540897e9ccf874dd248c3a6d90292dd398430b4fc272889"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-C_pooled_bc_context_free-39.npz",
+      "sha256": "a49d26c1aa65c2d962ed2d2c168210f272819445ae1b6b502f43a7f220c9a8a9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-20.npz",
+      "sha256": "f8cc589f5b49ee7d0005514b83f6c795e6bdea78c2023e19862d289660e2ad17"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-21.npz",
+      "sha256": "4e7411ed1eecb67fcbd0192eba2b250625d88d128567b57ae6512305c44df5b0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-22.npz",
+      "sha256": "743a50af95a8743ddc282f4cd15ff2bc46379dbd04c1fd2dce0d287746a15744"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-23.npz",
+      "sha256": "92e4fa203042eab1d5dfb58cf4ce0426f694189a8a4a771fa33b2c0bf17954e5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-24.npz",
+      "sha256": "e47e9ea4d2f00c74b65bf1d07002232ae32695dce7821d8926dc169cf9ab782c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-25.npz",
+      "sha256": "5f9c52449808319b260b31bff758cb7c0b27b97946350947f3b56908aa0be281"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-26.npz",
+      "sha256": "a950f6b71dc6e5ec0ff37bf4723c075cea23b7ba9cd4e78d8431f99fed518839"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-27.npz",
+      "sha256": "702f4fcefe56c2c36355a356e8dcc134fe429e38065cd2f7604e7f27c2032fbf"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-28.npz",
+      "sha256": "52aa4f0fe6eefc47964829734cdbda2aa26dc10d16c4da480071197f3e55316f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-29.npz",
+      "sha256": "5e35419b3c27327b3ec65b9e3cc34f9bc28048c58a76a4a3ae77baa229d846f7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-30.npz",
+      "sha256": "a750d47f15cd2df4a44dcf02c1ac366db5a5c4d8ed72b74a245e59d4f603c6c1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-31.npz",
+      "sha256": "39887221348a6cc57d9518256cabb34a54e98563c4916a3e61ac3dcebf960b5b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-32.npz",
+      "sha256": "8db9e222a299bbcdec59226b40db48acf8173ce4dad0d6a082997e795d426398"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-33.npz",
+      "sha256": "89387cb9e487925f894a5dc233113807ed30808dcb49f768135440228889c752"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-34.npz",
+      "sha256": "055a2eefcbc3e0b2872d72d9d0b9285a0fddbaca63c76c0726585a53b7c58c75"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-35.npz",
+      "sha256": "fbf52e4b006879ebf5899c21aa9fdb7d07c42f7286dde09c557bcd6fe5750fae"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-36.npz",
+      "sha256": "8305148c1570267e846f9f88995770c37b7a5f6fd42c02a6a83b869ee5b94920"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-37.npz",
+      "sha256": "1fa263ec714faa2a581979449fdf16f3bcf15719d3c985144a0c829dbb0e36f7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-38.npz",
+      "sha256": "8a1b88ef06cabb73982ea91fc05b2c9c74e8834c18c9dc1ef05d3083469162d8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120402-R_adam_reptile_context_free-39.npz",
+      "sha256": "63ac11226196d8ffc8738d04bca50005478437b56c7948c8e62751a07a5aa309"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-20.npz",
+      "sha256": "9c4662c84b80f48eb48a67d71002d59e71d910c4157c0c3ace81aa1e659fc310"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-21.npz",
+      "sha256": "98595813b36a67d56bcb0cad9cbcfea7670b2207359bac491fd598c1b47fffca"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-22.npz",
+      "sha256": "83338ed68d5afbe3d8f1233af53298bfb5fff1deefa7e81af0ebe56fa26b0b09"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-23.npz",
+      "sha256": "10902e7c70757eccc0b176deb6debb4658bb9f1fe2d183a45ac95aab9a43bba7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-24.npz",
+      "sha256": "33ca0fc69fce5f98b4718139af7226f1540ccc6fe19a37c1b1940d0f513c3dc6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-25.npz",
+      "sha256": "3d906036c505caef342cdb432c335f587bad890ec2d2812c4967d20cc45d2cb3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-26.npz",
+      "sha256": "440e71e7160bc5d522e8da02b8fde77c6dc88de35f3c5b443aaa2318df26ca54"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-27.npz",
+      "sha256": "abfda1373ccc76b2cc14520474153e42dc2fc325cb0d92be96b76d7c3eac6456"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-28.npz",
+      "sha256": "4e6af746a9439e87fbb3fb044e5cc7b237745724d01b3c4ac40244e165fefda7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-29.npz",
+      "sha256": "ba8a4339ba15b129e6e83a9d3d2a44bc3aca8d14ecee1f07357460e936ae83e9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-30.npz",
+      "sha256": "ccebcb5f13c3f98ae1c17b8ab7bcc49a00c9ce8dbcc03091714a00449e547b9a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-31.npz",
+      "sha256": "889a38dad70793c7a13a5230f6311d158e8cc36ab246e08fa3707379a204542c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-32.npz",
+      "sha256": "1f55c560a207a3980912efad9bc4069c392c2d54a465c862de88802939e98134"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-33.npz",
+      "sha256": "77df453e9fdda1fe3be0170f63f01e12c507543988d13e082314af2784baf462"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-34.npz",
+      "sha256": "fca37c5fb8f1dd202e4219116e964f6a143739010de2963950a2ca8dc0cfdccf"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-35.npz",
+      "sha256": "6a7dc693beb113ccf2c23d69ade608078591c4c879be0d780a21a3874fe2613b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-36.npz",
+      "sha256": "afc8e594dc0d73dc210d0f08f6f99af8798bf936f1cced83337eeba838d949c9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-37.npz",
+      "sha256": "6836d8cd146058c8d7d7d28cc7cc63e9b9b707e8ebb20e67cde78866769f2330"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-38.npz",
+      "sha256": "658a16a2fdf13a8cd617ab46c3eba58fc094d2632e45452f45bbe235dd665d72"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-A_original-39.npz",
+      "sha256": "7814befa0571d1447c9df03f544cff695cfa9630ae023b9bf874888d75c3ad88"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-20.npz",
+      "sha256": "50b2f5f8c563da63cdfec5538b3e3abe744e9ffeda69269a3569e0f9f435d268"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-21.npz",
+      "sha256": "04f4662438c9d19998469889d6a960bcc64f9e3bd3e705bf1661d623678e922d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-22.npz",
+      "sha256": "51bfb53598edbba38f312e86baa2c56000bb9c0297feac7dbfda131cc019dd03"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-23.npz",
+      "sha256": "c6131b22b234deeed2c26066e296b12ed44f1fcfa57e61fd4faf39a59518efdd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-24.npz",
+      "sha256": "1cf4292254b8e3587e0cddb82a6378e86d8748f6a0a4247a0ca040b693a62f49"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-25.npz",
+      "sha256": "b17a78fde6e01bb01b804d042b8c8fa617fbb74963284fe2ab048f8790fdec37"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-26.npz",
+      "sha256": "1ed5ffdea27828d0cfde40a0688c61e8ccf01d00ee2c95d745828e57cfabaa2e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-27.npz",
+      "sha256": "6a30b07c6062deb185ab1e9b2e35d236145d1d325a8e5731657814f5543b384d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-28.npz",
+      "sha256": "081b5ce64b76b09cbf07015557704d96aef488a208755e795659144f8ea9bf53"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-29.npz",
+      "sha256": "130f4f11a1aa740c7a0059ae3746645ce099ef11366b104f4f4731f1454ad5a6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-30.npz",
+      "sha256": "b84b3b7a30287618104ff3ce3b12da206257ac89d8262b02283458949e9f50cd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-31.npz",
+      "sha256": "2d83119b1fa8c376cbf17e2b8237058946a28b90365c721ac8ed050363942188"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-32.npz",
+      "sha256": "788129ecde169c33938055389f056a9b7ff49d1e646b9c9763e8316ff45601ab"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-33.npz",
+      "sha256": "fb2cf4e28f7a0c9eecbe87249dd9910450a1442ec9b4bd4bd076d86baf304db1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-34.npz",
+      "sha256": "4136debb7229fb79e865a1a4ae3ac57be688391c13cc66fde3489a3c66d635ce"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-35.npz",
+      "sha256": "3d63f635d838993fef59338ae5a6b82586f01b16e1f8429866eb13bd114e9767"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-36.npz",
+      "sha256": "2a5d385afc4d58aa3ae7e0b92e93df66a82a969a7c3f058e8b421acf470a4567"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-37.npz",
+      "sha256": "50636862113ed77695863f934c2fdd8763572923d0ad09c88084e1163cec3670"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-38.npz",
+      "sha256": "3cc1f95612b012fa4437d067bf220b03d55f32212b0d9611827ed06eefa7f2ac"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-C_pooled_bc_context_free-39.npz",
+      "sha256": "1684faada36e4b19fe6bf127b8c8879c2c4d78b89cbeba386ca702f3b745b3d4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-20.npz",
+      "sha256": "7fd18229fcb8c54387c0a5dca5765e45ede031bc6c4460b1ae46024ee241fea3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-21.npz",
+      "sha256": "156347e694a4087b9b4f980259558eac5b4e4d40c34283b2ddfd67b16bcb3d96"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-22.npz",
+      "sha256": "dd62719301eeea33aa0efe29c185966e2d0f60c1936989da16d00706d5627615"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-23.npz",
+      "sha256": "b4a7b00464b8e7b6b84ded2b49d392e734ba317f816424d058263fdbd31701a6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-24.npz",
+      "sha256": "2a866e725be39020ee59d8071fc39d6ebec49834a5c268985c464182f36aab9d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-25.npz",
+      "sha256": "1f00e1de3d48c37a0132b168d6a343ef8177a00bf4c9ca70d7a05bae72539607"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-26.npz",
+      "sha256": "deeeb9709ec64e4918c7221682f15472f2ab0e1d51d017e1e1587706f2135813"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-27.npz",
+      "sha256": "878d7fdc1e6cbf0742e2ffe404c01b8835d23e43b71205afeb7093b7ec47939c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-28.npz",
+      "sha256": "5f95c75cbf1289c5736cf15bd7bf0a4b2c7d217557d7ab601a34cc802df3bb61"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-29.npz",
+      "sha256": "4057a41d997c8a189641255b61ea227e547ce5657942f8f8c08084d97667f775"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-30.npz",
+      "sha256": "b3f6d909bee684af870d8c92c001187ca7809471d1b0e574a04b186d405cc320"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-31.npz",
+      "sha256": "99cded854dd70ce7f39fafe08ed97a685086d444af5e2b740d6b38d9b055ed71"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-32.npz",
+      "sha256": "4c91c33b7f369467760c2d2a4307250f28a71bcce1bad144c41f453286ce1e07"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-33.npz",
+      "sha256": "035b310ab6bc9d2b0a7169f74a464e98fcb6073b436b5d020b11e140d97ba76a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-34.npz",
+      "sha256": "d71f7a84a835a72a43fc23a9a9cb2e606ed931b8f93f615d57d6a11892faf754"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-35.npz",
+      "sha256": "f96b9efc70d3c689aa914ef1c767210b26fcc3a430787f6554594e8439551784"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-36.npz",
+      "sha256": "d397f7e09a277a467258560e1f23722ed4f1219bc7d2123839b3c57466187a1d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-37.npz",
+      "sha256": "d20bb77ccbaa98b0c8494179d7ddfdd3cb2e9a5f08e975a302f59798782a53f2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-38.npz",
+      "sha256": "27d907925b8c95ae3a64b9fc97e46a53172f9e9c67a2c24a05712201d295eca0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/5-2026120403-R_adam_reptile_context_free-39.npz",
+      "sha256": "2eea6e31dbc596d468eebe6e133cf5fd7af6e92bbb58bcd2e3be4da1b12a8b3d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-20.npz",
+      "sha256": "6b7ca10ddf035804def9270af194f98eb0283b23f95ea79285f2510f52e5482d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-21.npz",
+      "sha256": "0e378f649f1bba70ed4e4089a0ee8f9c94de383f6d2ffad8604858caeec70ffb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-22.npz",
+      "sha256": "24b7711a9d2523bfab56a0a725b8a226333bb3ff82635acb92545c3e699e8b6a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-23.npz",
+      "sha256": "d388a772bcefd0159212e6b4e6cef1f08da6aa294402f723be51477d0d908913"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-24.npz",
+      "sha256": "b27a03d056a77f3e132567d1ec60e1f337cb065bf9714f9469a1b7f2b796d88a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-25.npz",
+      "sha256": "03e902b1ec224cc67775610d1cecb16ccca30e16f31782e0c45618e6d0aa1261"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-26.npz",
+      "sha256": "125b6b5f810e33b9a3cd5b20dc0cc62e6f451ae280ad86e48c4b512eaa7b9678"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-27.npz",
+      "sha256": "d1da1743966e1e618f0e02a10c2e2e4aa4b9e3bf44737e708602f03e2282a53d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-28.npz",
+      "sha256": "b0fa201fd304464a69589ef36dcec91ff78594d36e726397ab71d3caf347dd9a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-29.npz",
+      "sha256": "c25b882409f7c5c8e4284669af3e7ad14738e88fa19217449ec058a2966e4890"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-30.npz",
+      "sha256": "317fd19ccfe560d6fc05647f79a0df24f5aed7aac24a957a246e6abd17223fcb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-31.npz",
+      "sha256": "e48c0569686951a127b0edff90aac1f1be71d480fbcab5311a793efd1e75e8c7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-32.npz",
+      "sha256": "c0c15c90f78c29d96d3369eddb345f3b5d2d7f88bbfe90ce2dac86db8e2838c4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-33.npz",
+      "sha256": "2f49e37de30a111183d5926c9a52d514ed720f7e11acbbc1d890605f3b6d9389"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-34.npz",
+      "sha256": "eb4402498e2567149d85879259a107261843031680e44b094bb64b88d81679a4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-35.npz",
+      "sha256": "508810175cd42a552c62c03ff6151adac3aee28ef77588209d652223be63d7d2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-36.npz",
+      "sha256": "5984d30369c12f1143f2141d414ea2f817ea7868644375fe641a58c18fe783db"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-37.npz",
+      "sha256": "17e77132203c77d3be7e0324a29a1867adab57c46cd861858cb10b67b59324bd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-38.npz",
+      "sha256": "329a620bc8bf44f241b08b5be950343ad9cc742fa13464d5e4f639ebf4f9348e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-A_original-39.npz",
+      "sha256": "a8d8c380b8d0b1d2d7e353ac3ed2fa904eb5384da0baf3875956c9227369424b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-20.npz",
+      "sha256": "2deb61add702428e978982fba99ebac7c10d37dae339d14de9890fda5171f359"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-21.npz",
+      "sha256": "d4d0da4ef07939c2750226ee3fa9c9dfd3075db8a77b17c2900b618757534740"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-22.npz",
+      "sha256": "7e5631e6293a008ce1781d8b5bcd9089c321c0b231cc016bb36a6428bc4ad6c7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-23.npz",
+      "sha256": "643980c57b7deb456238cb4f2ecfee2503b9681d296c8ec61b9b263458a3708c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-24.npz",
+      "sha256": "910d53d3d609e01edded49e0092c02bf7c494c7e7ac5cbd3521a166b601aedcc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-25.npz",
+      "sha256": "e76e857ccd172bea139f43dffeff35ca92d4770e784d405e9875114bd7d50aee"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-26.npz",
+      "sha256": "e4acc0ce6e184155cf420f54b8fac69be751c9d359727083c96bf9fc904e1d3f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-27.npz",
+      "sha256": "dc144d4bf68515608167dbb941e642ac7d3249d20506f582ab612b7538fea623"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-28.npz",
+      "sha256": "8b1850554131840d4c755d297e90cdd33443195581e71d41fda87c5c34db242b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-29.npz",
+      "sha256": "9b48cf0869be9b5a801d0b4344356329a1ec373741ccce568b7ccd54a7591501"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-30.npz",
+      "sha256": "422a0c1964f64021b89f4a025581c20147bac427a223b6267a4ba12ea43716c4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-31.npz",
+      "sha256": "08655410e4b75bdcc320ebf8235735e7b136e7a78d65aeb7eca7e3c4104e88aa"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-32.npz",
+      "sha256": "dff9c740156695d9f18610095a10d994fa538e305981a2742525096700a82fdc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-33.npz",
+      "sha256": "cd6bda37379072927417e116f876dd96030bb48408c5273e1012b73a2ee8b511"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-34.npz",
+      "sha256": "9f1ba85022baf875fe600179ad2ac31907c87a5a8852cf28f630cdcb42dd8563"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-35.npz",
+      "sha256": "6cc5957f497f5f01abd6b63c37f37f4ca0690053ae739f3c3832da95ee9c929f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-36.npz",
+      "sha256": "5c3a6b8aae9598872ccf6f770ebac682d0c0eef3d0cb488c348ce5f1bd3d39b7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-37.npz",
+      "sha256": "5675340c4f3eab6d80aeff4c7973d2203f7f6886ab05b67d45905690fcddf4fc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-38.npz",
+      "sha256": "c36747665fb3a699b53d787b38eed0eb6122fcb52dd1ac145ae27efe5477cfe9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-C_pooled_bc_context_free-39.npz",
+      "sha256": "31324598e230ec236e0eb4492403a73c38a2ce1572704d56c360e44370ea6af0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-20.npz",
+      "sha256": "40dcc884e655204e447bd679be5c13fa750e6120ef0776905d31771b632e7447"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-21.npz",
+      "sha256": "55d9b3486c3172f934c0e63e822759c2921b8f2d16a213a81fe051ddcba0a352"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-22.npz",
+      "sha256": "1146c6b352c6585730adcf9d2d8ee8c4b26777840bfb96d9941f11e8d5b61b30"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-23.npz",
+      "sha256": "f572c916284c6c68ed7c67c89cd86dde775af0e126f31a20d9f6fa03ffa5f86a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-24.npz",
+      "sha256": "9b10b1645a93573eefeaf392c323b95e4189251e135bfb4e83d6ec3fee712152"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-25.npz",
+      "sha256": "bb64181c644f9520ed2683cf3cbdc8946ef9264448e1452ea629e0038fed2872"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-26.npz",
+      "sha256": "a642b9188a878add343d5ff5b74a41bf54815da34d133af1da19e61941ba58fa"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-27.npz",
+      "sha256": "ebb1f647c00ba98f9492f4f61ce101177d4cab94c7a8586857978f77ea34f743"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-28.npz",
+      "sha256": "26ab3e5b74b350c3cf513ca98ae20f86f315cd0106be8ff132088eb8a0a549e6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-29.npz",
+      "sha256": "668dc4182edd78db3ebe28f4db2ab688b6f35a145b0eac4a21652a7c0e01f689"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-30.npz",
+      "sha256": "a2442e2ff87848ac6e495799e71a2b90b564c9b1d074d2365e66cb00dee7ab1f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-31.npz",
+      "sha256": "cbf9f2fcae9b46a67b202ba41cd47fe84b38a9dcbb47c2a1fa1a5176e3f58609"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-32.npz",
+      "sha256": "3ede4d17974ff9090fb2c972d7846cb7078f11dc0da6acc088ef5b4e455059db"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-33.npz",
+      "sha256": "634f6446a56391a7303096c7bea294bb4181fa3ead7b2418677fec66599356dc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-34.npz",
+      "sha256": "93d0852c9b353a3e534a2f1cb01648562c4d1fa43e73fda71e83ff8c38a7c42f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-35.npz",
+      "sha256": "4071de28f856f3ba63a7ec06ffac587fdab3e0a13a7d8bc5c6485f28dcf266b9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-36.npz",
+      "sha256": "47eaa718569d60d093bea1aebd31d1a70288187f108a7fb67db95284a3b876c0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-37.npz",
+      "sha256": "582827a7966a5fae2cb5b44cc0ad2b156b572db145f5d5670c75bc88406d1e10"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-38.npz",
+      "sha256": "7a5e592bbac89d3890e9e7eaf9f65befdac845ee2b587d5a2391dbdff8743d9a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120401-R_adam_reptile_context_free-39.npz",
+      "sha256": "09fb035ca741504baf4be78c146fd002c042d5c4e68b44abd9e657215a123e29"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-20.npz",
+      "sha256": "4ce3b68c9afc83415fbb7ea6e237c846fc9a077d39d98568a4c79313bbf4e18a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-21.npz",
+      "sha256": "974abf5ae7a312bdf8fc090c87a7588a34d2c152033bc351bc6fcee2e237bd0e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-22.npz",
+      "sha256": "bef7235a273fda2627d5fc93671ca772e7e8a47b21f5d6ceedb32b79f5636cd4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-23.npz",
+      "sha256": "83eb215c6ec98d53ec4debd33fc9e5aeda89c3eed47aabd43898a8768c8668f5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-24.npz",
+      "sha256": "318775cc33f32e29e691faf55669ace219686f9fc9b443b9d742be1a21a7919b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-25.npz",
+      "sha256": "36ae488aa21a6eb8a198933074d8554da12e98017d3bef01b563bc5e8962fc45"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-26.npz",
+      "sha256": "d2febc82bcfd4f95dd9343cb2708f798d44136260c12a173c07a9748a651b0fe"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-27.npz",
+      "sha256": "8e7e799526fbeb88038a8e95819030b0a79ae31f3c1be76bcca889fca7d8b02f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-28.npz",
+      "sha256": "34427aee34db67b4429be6ba93c6d446a8a2a9f01ab3c0dc0871044b3a8fb70e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-29.npz",
+      "sha256": "155da57c59a51ed04f016ff710d23ea110cbe7f83f97a69b6e098f01a04d37e8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-30.npz",
+      "sha256": "3a0623b183695dbf1d148b3a4ce6560c1e4a5ce13d96ee4f20aeb9dbdbf569ea"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-31.npz",
+      "sha256": "2c0ec6b06423532e1830948ca9a91cc582d7d51d28b6fc07b770c2b4899ce76f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-32.npz",
+      "sha256": "846492ab298acdb1c459e3c5b3b54d16b64bd0d25ef5ffeede79d5d0ee67afa3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-33.npz",
+      "sha256": "2616b69067aaa95af211fafb7ba0177ebf2bdecf7c776d5a18b3f7d15fca1d3d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-34.npz",
+      "sha256": "74c0030c29b5442d4be11336eb5fcef223cf790ea00ba75063141d199b3b124b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-35.npz",
+      "sha256": "2d04461e35e95c3853f80aab0c1e1c81f2ed4cd2503f9abfe7fd93c184a6c113"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-36.npz",
+      "sha256": "345a4559b765a5c376a971845708275a5f36ba20693bf053d3e232519f635d17"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-37.npz",
+      "sha256": "572279dce2dc74aa890cd6616ec2503fee139836079289e628f301d851380c4d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-38.npz",
+      "sha256": "5e778d2d4a395e444594b0e96ef6eba6fccb42be950b0040a9b8f09cb9b61a98"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-A_original-39.npz",
+      "sha256": "7cc08f76a8b9da590c783674d65ff91ab5d44fc23ce8644e4853614974bec89f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-20.npz",
+      "sha256": "fa0a773d55f655a1c4cb5f32466559bb4015c9ba5e0411e9725e020a6fe9c896"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-21.npz",
+      "sha256": "55d0ae6c823be3b11eaf7a15e9f29745ea048e2ee9d2fda3327495bfe8ac4167"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-22.npz",
+      "sha256": "5d13d0925fd93f284d61c204292dd2c081729fe314046f0675c696cf91b653f1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-23.npz",
+      "sha256": "742f8921620ee830735301cda618ded10ab5ad3889255b399e31a29e2abaff79"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-24.npz",
+      "sha256": "1e373c2279d0d8a341c47228a311d3c9cd29c3226f19e935206b99e8d523c13e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-25.npz",
+      "sha256": "28c3824c51d9dbadd71634df7e4d0bf68985e0c6d9774a6a6109516c4c6d97e9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-26.npz",
+      "sha256": "f4e61cb528d93f793fd0b4c94d79138e3e080432e1d6fa2ae8a0a4af33f74259"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-27.npz",
+      "sha256": "c81a9d3c50d8efbe792a29b320b244609e20bd3741a64a0bf81b87b1309e1807"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-28.npz",
+      "sha256": "09a0259e0a397da162f4116c0562bae9dac85774856c93f8146c9a66ecf65d4a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-29.npz",
+      "sha256": "609eef81f122636d371279c4bc933ad9ef0345b93b66600d1d5e55f0b72d46c0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-30.npz",
+      "sha256": "5625240234738cd0806208c0bd257c05d162a654b4d841b8f4ff6efd02d468d9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-31.npz",
+      "sha256": "cdf4da52d82ac9380d7104992ea523bc0b4dd0afec3ad4b4f49dd93d3fc4a991"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-32.npz",
+      "sha256": "ba44ba04d3e938ad6ac6647f775906989629f1924be3b676ab65d7ce7d103517"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-33.npz",
+      "sha256": "a44563a76607f47aa1c3cff9a2e7f1ad934b7c9137cc08f3996c2201a05cad0e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-34.npz",
+      "sha256": "d340f21885b2f2be073949b9cc1149d1b1481545d9e9cd6b6c250b6b0d338b7b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-35.npz",
+      "sha256": "2b06a5d4d67e740c1247a2f46a97e81d32a5197479fe21a416d9149cc4456c1e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-36.npz",
+      "sha256": "5ff761932f6bc87ed0b7fb71d2fabf75e7aa696bab3118e6d569a843eac763c2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-37.npz",
+      "sha256": "58e6d353f557037acbcd82c96e6a1081fe69c24153bc1ef0b0551142ed2d54e4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-38.npz",
+      "sha256": "46098c13e8e3862bf1f8df6b2db08c6cd917961049ea02cbc6b6d0e407010a0a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-C_pooled_bc_context_free-39.npz",
+      "sha256": "05e2a946ed7e5bf3f836de59f9a578754c95cbdc876804777adc9ba89f04d374"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-20.npz",
+      "sha256": "f50b1e0ab02a8d88589727bbc8a614a957a4a355c47548b6993d311cd46d4455"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-21.npz",
+      "sha256": "6c8908feb093f49b32ed7c54d9577de016507cdbc22d9f9e5dcf35d45792cbd9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-22.npz",
+      "sha256": "547bab630bddd7997c1f74ccfe0ef226744617e40af8c8f57c104b1a133ff3b3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-23.npz",
+      "sha256": "97bcd38fd8800629e10eab10a2b6881e9584feff4d670892db8b81f40c3b2ea8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-24.npz",
+      "sha256": "a220595c8535dac45004cbdb66bf22ed8d27284a0824cd1da97afab9c7da1d27"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-25.npz",
+      "sha256": "80bacf0b26e5799511c81bc8d44dce123cf405861fc01340e685c5c37cbad743"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-26.npz",
+      "sha256": "4051d9c6918369ff9e2917f4d3a5619f3f1b4c7122e044e153ccbf7690027271"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-27.npz",
+      "sha256": "7e9cd21bd41be6f7f288bfd8b2559d62abfb6092c2c91e47e738c03febc29a14"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-28.npz",
+      "sha256": "8008e9ab533692e9258a6be8d9c53ab6b69312bcf024a15df011b874e9df45c8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-29.npz",
+      "sha256": "d082608bdab37bff95998095e1fcdf740e397ab41a507bf0bb19bc75745beb0f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-30.npz",
+      "sha256": "eaa7a4191fad04bd6017ceb63aec72ffb4312394d7e739105f9da4eedd19891c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-31.npz",
+      "sha256": "88fd58f7b3219b9b31159ff1e4dbe1219585b4df5d929b8e0d9ad8282c7697d4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-32.npz",
+      "sha256": "ec3ba95d1b8a65383ef02092be36699eeba37f19ddb260361e3a434602270031"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-33.npz",
+      "sha256": "a8aac9c1e6748ed2be48d4cdb1212deefca6e9273af165ef448b19fdc1f2c8fb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-34.npz",
+      "sha256": "4dd95bac073a1e274cf77f1e19bb00ca93b7602ccf72f380742c4a2c8549b4ae"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-35.npz",
+      "sha256": "6f678b9fced45d995a2963714de99a16413ea22404d767156d9c21437a6c3601"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-36.npz",
+      "sha256": "3207b342d048dd0bcffe19bbc311cea4a72dc65bd9b4c280e93559b340a21ddc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-37.npz",
+      "sha256": "245aeebefcd1ae79a372a11d6671dbade68c90e7a475c3d131a917f2ef58204d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-38.npz",
+      "sha256": "ea8e1028df3ed28f31bffdd568086253325216541ec28509a39357bb91980c87"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120402-R_adam_reptile_context_free-39.npz",
+      "sha256": "d7b71d75699384d83f07cff5f6d824ba9f091e001ab8146c3b2e65d9e8b06980"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-20.npz",
+      "sha256": "410b4da545c225d118bf5b01caf44920a15b961ff5644ec0d6c702a39d195666"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-21.npz",
+      "sha256": "e5f5fe21cf177c2c946e7d37cf4d13769282e65be46808a162e6d73c4f04db34"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-22.npz",
+      "sha256": "7c0b6e095f665a228235d4c0150d5524e027352932ce38c83f98fbdca0dd73cb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-23.npz",
+      "sha256": "0fc94e35f820771818c7721b0709710199d90cd051bb5624c84bc9e8e8ee14b3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-24.npz",
+      "sha256": "d3da946b29b25153829f72931ce1a3e98740b3ead4e614a82db1f8aa57dfff3a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-25.npz",
+      "sha256": "878a6c9a6e7e4672bcffcafbf99649872e461c405950046e2df635fb7832da8b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-26.npz",
+      "sha256": "8a85f25ae18dc4c9812355c8bb49f128fda42a9f2ca07daada42766952ac430b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-27.npz",
+      "sha256": "5621bb818bb1f89904c563ff79abc73b45ee5b240f7398f9b2017beed557c576"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-28.npz",
+      "sha256": "101c820adf5835dd368bb38258740c0a4731214b4a6bfba4bf0cb21c351b7fdf"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-29.npz",
+      "sha256": "63e4819656f4e9ae1839783245c1addf99ef1974d907064b572672242cb5710c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-30.npz",
+      "sha256": "d329a8ddfc3953913117114fb76dd560a0f7ba99c719b2cd42b242ada60ba98f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-31.npz",
+      "sha256": "6f03722f938df372d9a3f71108a7be08923b7e9156af42e8292358fed5f5751d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-32.npz",
+      "sha256": "fd05081c55ed88c7ecf18fcffe49e1190ddd93bbe698ae89ded14cb2cfa13282"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-33.npz",
+      "sha256": "a0d9ba83ea9aa51873499d93ea10e62d7090d39e60abfaece769e1f0a93c1fa1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-34.npz",
+      "sha256": "4413f68775d1a34b7d9f3f147bf9174c4ecfc3f3dec188f99dde8f45d5c88ecb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-35.npz",
+      "sha256": "fa605455b796f00f60a6bb561e0a271d046404c1a532ca77e2bf6d40cd48738f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-36.npz",
+      "sha256": "0f1eaa84a34071193c50fc1a7522b84802b917f27febc338cde78abe2658809c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-37.npz",
+      "sha256": "fd036d3d6c205c4077ce32c41cfc3056cfb7024194d14b7874186ee03337ebb8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-38.npz",
+      "sha256": "dc27473b8afebed1d039deb4f74bf5180682aec35882d10ab009b9e7b68be9bf"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-A_original-39.npz",
+      "sha256": "16a68cb2ffeb99b3b457c02dc38cfd270811f4fbbe45e9d686be581c6e100bc0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-20.npz",
+      "sha256": "129ae0135772129bdbcf0f0219ec8fa1f1b300017f2c001384e887f98683f170"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-21.npz",
+      "sha256": "26059cc4cfba1b3f2949775045b80ccb36b641444ce9e04a38485caf8c8f2fbd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-22.npz",
+      "sha256": "cf36bd1e17d625d5f72a212f311fb117b7b13c9ca31cfd8e414e24e4d48f5b3d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-23.npz",
+      "sha256": "ea868205f5553fd08722653477c6b60896c176427cf2adac2df17b2b6cb690e1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-24.npz",
+      "sha256": "7e583ccd7665b3820459885fbfa6f836cba88d1c2c762071b39e07f57b9d019e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-25.npz",
+      "sha256": "94d02a45d5bdee51aa9982af2e9200289716119d8dd9d2ac3e8b4f7af6b4fe5f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-26.npz",
+      "sha256": "4f44db46c0c2c00e41c7b2d5d38f3622173e65e5fcc565f390c0bf44fcfe842c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-27.npz",
+      "sha256": "84bdbf983b2e6b601e25838e4b02cb69f87da064fdc7867fb0db7a80885aadf0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-28.npz",
+      "sha256": "8dab374ad01dff3e89fa88d962589a42335c2b91a7696c01ef94437c7e70494a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-29.npz",
+      "sha256": "3011c25584c8a42746cf746e42a0117a4327c62536f90aedf2ff50a5411302ff"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-30.npz",
+      "sha256": "1bc3f0ee8f21e8deb37ba7dd9409572eeafdd9b2ec34e7ae9bb4dc18b16554e2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-31.npz",
+      "sha256": "6dce2c2da8c99ca9f4abd7f9e44a8a4861ba51baf4660ec2cacb231690ee4f02"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-32.npz",
+      "sha256": "e9697f9153d30ab45f8f781400660c3cd0e121072eea16a5afa934f21754c745"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-33.npz",
+      "sha256": "47fd8565cd74c69fe223a1515905d8119c7144b0445fe765b551293ae18a3ea5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-34.npz",
+      "sha256": "1ee38708f10307e83ae911bc3b4b9a6a590dfc8a1b643710d0303043fd6fa71f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-35.npz",
+      "sha256": "8495d3f18d572293e762525d01c5863dee0fdbf261afd0724e5f6be17b22918e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-36.npz",
+      "sha256": "6a3059930aa9a803e9518d24b9c05fed71577755c3954573ac5e141fd9a2f1d7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-37.npz",
+      "sha256": "c3d7091f1c1f9ad4d27527f7e9a2dee3e39929e325d737cb973331b1ab9dcf7d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-38.npz",
+      "sha256": "17bf85af8f99eda97444e2c1220175842a083f4a79679795cfc5335aca39f24c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-C_pooled_bc_context_free-39.npz",
+      "sha256": "86676821c2a860df5c526d837e73bcda780ed7c584e6d7524697d015fcf7c70b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-20.npz",
+      "sha256": "c8c40ce6ecb57f6772aa9fb1f59df408d6abc32f26b8ab8619cbd9fbefb3a1c7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-21.npz",
+      "sha256": "8fdbee6778afd5ea906545df513007885d40fdbd0bea4273bfdd60a7a53e85d4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-22.npz",
+      "sha256": "f37e5ef9e8cc4903731e7c8e6f3eda6ae9b643ac548033450985e3efaebb661f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-23.npz",
+      "sha256": "4d383a0ce89a9eeefb01bda3841a00bc4ec6a510f7daae0629475bc1551b3fd4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-24.npz",
+      "sha256": "0212bd05b10c7833162b81c9655e2de20add16dd7e82f2699926fa8118260394"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-25.npz",
+      "sha256": "11b27617e2a7eb39f8d8974bac87cf246a673e1e14fb1ccf358d5b1ee7f200ff"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-26.npz",
+      "sha256": "274a6c11087c52dd4b99d662ae3d93c8162d1d93354c40bcbe1a5cd31fab2369"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-27.npz",
+      "sha256": "dc3dfceb5030351e8105d7ae88d3c44ac2d1ca5fed0e33328e3ac3a259f07a10"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-28.npz",
+      "sha256": "5964df69b87e9d67119fb178b37d6ababc4d57e25b2e66343a7c73b05498e69e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-29.npz",
+      "sha256": "fe8eabdd417ec3b2696ae7ee9164c91467b7142b24794071cb3307d933bcd522"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-30.npz",
+      "sha256": "bb06f627ca127aaa10a6d97ca0f7ac6e138b47cd97466272acc782b44ddee2f1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-31.npz",
+      "sha256": "4c252f998fcbf462ca299c4bd2dba955cb4207e6d4c75128e6f1eb2a3f45073c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-32.npz",
+      "sha256": "3f5dcaa848591eb2a179f1f9383a8db825738384aa33fd9f0b4ec92115dbc810"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-33.npz",
+      "sha256": "15d84e268460fc8a21a7a044b18b27e5a092c7d60d6c1d9baf34e2b2701376bc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-34.npz",
+      "sha256": "c7de442c95e042e208d71f186ff57fb8519038e4f2e7b4a8b47c9cc7cc9fb938"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-35.npz",
+      "sha256": "d778851e6c4b80b0f75c2e9e030bc2023469e210de55a49a1f27974343927490"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-36.npz",
+      "sha256": "c62372b6bf3437c7cd8b7741f37673807223ecec390076a0f46ed18874524615"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-37.npz",
+      "sha256": "4c554a8c36f09d8cf7ce718b21a8adba1df8dfd73044deee24926baebb948279"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-38.npz",
+      "sha256": "44a02e8d50abf224af317d970fb7a79d57eb3d933e0132e25c106d194a4454bd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/8-2026120403-R_adam_reptile_context_free-39.npz",
+      "sha256": "6ba9a9edf158028c349b4e84dd8c97562f2b3a5f46dd1475ed3b635242c405fd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-20.npz",
+      "sha256": "b53f3b8138eaca8947debbaddd80fd9f26daf15a108370fffc5da42f7a6db6f8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-21.npz",
+      "sha256": "58af71bf6609cd3710c7f80e966f85ca4521a059a90ea43de60317670a4f250a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-22.npz",
+      "sha256": "a0a711b3fd9e308cca14ee31bab132886bce0d804c68fe630ff86601d01f1a7c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-23.npz",
+      "sha256": "9866e0646979ed87456b70fc6c2f490b95f21722be0ec3ee7bc8c450d3cbe78c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-24.npz",
+      "sha256": "373b999f25827492eaeadf8096167fe179485e6e0a86879ce6824a310e95377b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-25.npz",
+      "sha256": "996a733431e957bf714f9c867cbf29175d4d3c37dee78693b28f9f4148442949"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-26.npz",
+      "sha256": "c88403085a966d922acc3b82fb5f97fe01d7af547e54ae4be1678a78b275ba3d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-27.npz",
+      "sha256": "d189b47af8c68413e2bf8e4263cfdee4e35415b06d80c2e447fe9dfc3d4e0708"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-28.npz",
+      "sha256": "20dbb07619848eae4537f031956f0b019d4b13f040666939fd233f0c5b347951"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-29.npz",
+      "sha256": "4729b0dc1a3d3df050ac028d40a922c76355add3b674346c3e0cac0407ae6dbb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-30.npz",
+      "sha256": "04dbc59adae3a447be6f3cba1ba2034df021507ff84f785d110d244637c7871f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-31.npz",
+      "sha256": "344454775da2c35cf0b21251e5a888c34eb2a6acb5face154103cb49f39797a0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-32.npz",
+      "sha256": "6512a02f9c133c8f92d06aa83a6ede45ef691ec84a5bc2fd8ea0968cc93ea220"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-33.npz",
+      "sha256": "0097006a92f6b08d3ce0978be08577941192a7f7fdac898c16fc2d725fd3b682"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-34.npz",
+      "sha256": "1281e558e8fe85d142418644e405a80b10fe5c41069d9f4607eeaa961a83fea7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-35.npz",
+      "sha256": "81a9a0e6e4cf7f2b8521273d4e5823f709b4af3c26e5940d012bfef85edbaa46"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-36.npz",
+      "sha256": "4a40ee0e5dda8e4216dd4fe2603aaf579a3428f74d8641d99f20877767d8b811"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-37.npz",
+      "sha256": "13b51e2b7091bd0c3ea06327d2e22afe85b874968a775371dcc3257b42805ad1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-38.npz",
+      "sha256": "461c66ee1e89b98e1a1fc1e678ec129c9581ebc968790e318424b9b862c84be5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-A_original-39.npz",
+      "sha256": "d7032bc1fbc47b96c1f2cfe66b204e6a9126275990c3102ce82ee6c09df8bf2f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-20.npz",
+      "sha256": "7bfb35d49d48de1772023c2e895be6071bcac4a0b2965509b393bb595fd270c0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-21.npz",
+      "sha256": "68d86dc784be54c268c403d4b56e747ad81f0642bf2ca0da902cbfc0575f3519"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-22.npz",
+      "sha256": "31a8704d441d9609f984657f447671bba4e4cfb777a348c314df4535a297ad01"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-23.npz",
+      "sha256": "80aa7c24d4bc4af1cd959082a31edbf34ce4ed6499a126c010ecf348fbfbb3f9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-24.npz",
+      "sha256": "f65ccb38aa2a9c75c4a50dc9d7de0329288edeb46bde88f46ea7011c3a85d830"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-25.npz",
+      "sha256": "6911d2f7addab8062919b21bd2892b5e2fad981e13a28762dc6a29eb271f9cab"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-26.npz",
+      "sha256": "ad3b2cc806ccaffff8f90e69388827ec9729126dfa5527e43e9ac7a717d6a9ee"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-27.npz",
+      "sha256": "edbdcefaa3c20e6b324479b3c98c6e702eed7bfba4901e0c43c0c22cae9872ee"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-28.npz",
+      "sha256": "efb47e9d64748cf0b1228f553d7e2503d3ac5ea6e2812d91ad881ffdb97061ed"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-29.npz",
+      "sha256": "1107490d5ce1bd0651f955672c5ead177375ce1658666ec8d54b4e1d9e4104b3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-30.npz",
+      "sha256": "9df3b2fb5fbe85574d7ca936a7cc4baf582ba9d6fa4130725d21e7341bc8f10f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-31.npz",
+      "sha256": "120927b52942e8ce671c3a838013fb568177b22e9cedb93c41932118d715d646"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-32.npz",
+      "sha256": "a891ab9887c78c68e236998b0907d607d39ba2aed0a1884bae22b844deb5cc1b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-33.npz",
+      "sha256": "75fc7150b1620fef189897cce9f36677a057a52fd0d4a268432967bf1452a1d1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-34.npz",
+      "sha256": "baf4e3429ff9b57780cd2246ec02686e1e26872128443752fb7badd232b10fcd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-35.npz",
+      "sha256": "17af6061c31135eec7f1cf9c26c8552d3b78b39a698e92840e51c498d5d5e697"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-36.npz",
+      "sha256": "c1c00238defe8e67eb70b5f95eea0c0cb28cde1931fcaa55a6d36664d435e653"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-37.npz",
+      "sha256": "f1d42e4b780c1d17152ac942a1bc017aa2e3c085beabebad0eae97df59867086"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-38.npz",
+      "sha256": "461abf0570ef43d3e0df7e331a7af0e15afaa3d3cbac553e9916a30d5911482c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-C_pooled_bc_context_free-39.npz",
+      "sha256": "199d3bd8a44fa4bb5bba00bd70ee5b0e11c649db6d985cb1c97f8cc4709b544c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-R_adam_reptile_context_free-20.npz",
+      "sha256": "f54bccc869ce5736f2f1f8c769003673408326067978eaaaff9a47894653cf76"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-R_adam_reptile_context_free-21.npz",
+      "sha256": "129464250f85803455e9664f2c428e6606150995c9e38502bae9c642fd610fcd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-R_adam_reptile_context_free-22.npz",
+      "sha256": "952cf528f17d92da27c6bd8ba396899ca0dca1feec6276066658b6875e1d5f36"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-R_adam_reptile_context_free-23.npz",
+      "sha256": "1bce418dc1dc93b3d5f1acf9e8cc5d74838354c5d54b13acfb6be7b3b5923979"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/9-2026120401-R_adam_reptile_context_free-24.npz",
+      "sha256": "5c7218c28bf0d89fc2337d372b5dd57997cb3401dceefbd02dd5d4aebce8a770"
+    }
+  ],
+  "pending_jobs": [
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 25,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-25"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 26,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-26"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 27,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-27"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 28,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-28"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 29,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-29"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 30,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-30"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 31,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-31"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 32,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-32"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 33,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-33"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 34,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-34"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 35,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-35"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 36,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-36"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 37,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-37"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 38,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-38"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 39,
+      "episode_id": "9-2026120401-R_adam_reptile_context_free-39"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 20,
+      "episode_id": "9-2026120402-A_original-20"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 21,
+      "episode_id": "9-2026120402-A_original-21"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 22,
+      "episode_id": "9-2026120402-A_original-22"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 23,
+      "episode_id": "9-2026120402-A_original-23"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 24,
+      "episode_id": "9-2026120402-A_original-24"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 25,
+      "episode_id": "9-2026120402-A_original-25"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 26,
+      "episode_id": "9-2026120402-A_original-26"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 27,
+      "episode_id": "9-2026120402-A_original-27"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 28,
+      "episode_id": "9-2026120402-A_original-28"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 29,
+      "episode_id": "9-2026120402-A_original-29"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 30,
+      "episode_id": "9-2026120402-A_original-30"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 31,
+      "episode_id": "9-2026120402-A_original-31"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 32,
+      "episode_id": "9-2026120402-A_original-32"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 33,
+      "episode_id": "9-2026120402-A_original-33"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 34,
+      "episode_id": "9-2026120402-A_original-34"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 35,
+      "episode_id": "9-2026120402-A_original-35"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 36,
+      "episode_id": "9-2026120402-A_original-36"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 37,
+      "episode_id": "9-2026120402-A_original-37"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 38,
+      "episode_id": "9-2026120402-A_original-38"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "initial_state_index": 39,
+      "episode_id": "9-2026120402-A_original-39"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 20,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-20"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 21,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-21"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 22,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-22"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 23,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-23"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 24,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-24"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 25,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-25"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 26,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-26"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 27,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-27"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 28,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-28"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 29,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-29"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 30,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-30"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 31,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-31"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 32,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-32"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 33,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-33"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 34,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-34"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 35,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-35"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 36,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-36"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 37,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-37"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 38,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-38"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 39,
+      "episode_id": "9-2026120402-C_pooled_bc_context_free-39"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 20,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-20"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 21,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-21"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 22,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-22"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 23,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-23"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 24,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-24"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 25,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-25"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 26,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-26"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 27,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-27"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 28,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-28"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 29,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-29"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 30,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-30"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 31,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-31"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 32,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-32"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 33,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-33"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 34,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-34"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 35,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-35"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 36,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-36"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 37,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-37"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 38,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-38"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 39,
+      "episode_id": "9-2026120402-R_adam_reptile_context_free-39"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 20,
+      "episode_id": "9-2026120403-A_original-20"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 21,
+      "episode_id": "9-2026120403-A_original-21"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 22,
+      "episode_id": "9-2026120403-A_original-22"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 23,
+      "episode_id": "9-2026120403-A_original-23"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 24,
+      "episode_id": "9-2026120403-A_original-24"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 25,
+      "episode_id": "9-2026120403-A_original-25"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 26,
+      "episode_id": "9-2026120403-A_original-26"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 27,
+      "episode_id": "9-2026120403-A_original-27"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 28,
+      "episode_id": "9-2026120403-A_original-28"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 29,
+      "episode_id": "9-2026120403-A_original-29"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 30,
+      "episode_id": "9-2026120403-A_original-30"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 31,
+      "episode_id": "9-2026120403-A_original-31"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 32,
+      "episode_id": "9-2026120403-A_original-32"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 33,
+      "episode_id": "9-2026120403-A_original-33"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 34,
+      "episode_id": "9-2026120403-A_original-34"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 35,
+      "episode_id": "9-2026120403-A_original-35"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 36,
+      "episode_id": "9-2026120403-A_original-36"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 37,
+      "episode_id": "9-2026120403-A_original-37"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 38,
+      "episode_id": "9-2026120403-A_original-38"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "initial_state_index": 39,
+      "episode_id": "9-2026120403-A_original-39"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 20,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-20"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 21,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-21"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 22,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-22"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 23,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-23"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 24,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-24"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 25,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-25"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 26,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-26"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 27,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-27"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 28,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-28"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 29,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-29"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 30,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-30"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 31,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-31"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 32,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-32"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 33,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-33"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 34,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-34"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 35,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-35"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 36,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-36"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 37,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-37"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 38,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-38"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "initial_state_index": 39,
+      "episode_id": "9-2026120403-C_pooled_bc_context_free-39"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 20,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-20"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 21,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-21"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 22,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-22"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 23,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-23"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 24,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-24"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 25,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-25"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 26,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-26"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 27,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-27"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 28,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-28"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 29,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-29"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 30,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-30"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 31,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-31"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 32,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-32"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 33,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-33"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 34,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-34"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 35,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-35"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 36,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-36"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 37,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-37"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 38,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-38"
+    },
+    {
+      "probe_task": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "initial_state_index": 39,
+      "episode_id": "9-2026120403-R_adam_reptile_context_free-39"
+    }
+  ],
+  "targets": [
+    {
+      "probe": 5,
+      "seed": 2026120401,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120401-A_original-last500.pt",
+        "sha256": "d7e4a47027ce3de974bd49b821fd9167603c880099d43ac9e7a01d50ea67beb3"
+      },
+      "initial_hash": "e36676e2f2a3daf15960e821ca242df35ebd40dfe83a8d4f916d6bcac9acc6ff",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120401,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120401-C_pooled_bc_context_free-last500.pt",
+        "sha256": "eadbf03d27d0f5574ed2a53da5d66f0a7a2f2209473a965609e59afc4a763460"
+      },
+      "initial_hash": "4befe04d06d658f96e2b36a6d59a77267ca32600efaa9214f433a9e55768fbad",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120401-R_adam_reptile_context_free-last500.pt",
+        "sha256": "0d5092af219205cb44ca05a65eabb1b7cd3d482e7844b12285ab905c40346129"
+      },
+      "initial_hash": "11d9bd13fd8c681084473a5cb9b734d96056c6b43bc13a972384671108e9643c",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120402-A_original-last500.pt",
+        "sha256": "3a027a43517971be19139e768f82db583be510e44046d957da00f320b13dde1c"
+      },
+      "initial_hash": "271b19fdd5eaadc1ce9034359e69f1f9e7ff57a6d479cb59b965f2cffb64e1d1",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120402-C_pooled_bc_context_free-last500.pt",
+        "sha256": "1b4067fdfabc86a4e18c81691c301f50529d7757b9c69339d8ce41fb254f40e7"
+      },
+      "initial_hash": "ad91f35709b8751910d7a185fd2561621a9a6d440b31a6cd3ebe33533df3a7ba",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120402-R_adam_reptile_context_free-last500.pt",
+        "sha256": "686c533d0bdefa2dcb8483e4fec38d20ac6ea05f2a71097193a6b748fe1fca06"
+      },
+      "initial_hash": "ef7168de1d84d02f93792f063608f3df8094baf8ee06422aa2445e9f75140345",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120403-A_original-last500.pt",
+        "sha256": "78960eb29969103ad4a597ad080d2f677f2ac95eace944acd7aded65f014dba9"
+      },
+      "initial_hash": "407901058a84db7a3bce5e7bc5a3b9d5ecb694b9c75ef6df4700a5e31777def9",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120403-C_pooled_bc_context_free-last500.pt",
+        "sha256": "3d8a2b723bf139370c81083d4aea9aed5a8c25cd5234bde8cf27499b76dae01e"
+      },
+      "initial_hash": "dc2d1a780b657d0d8240e41b42298ff08ff4a351e138a73633341bd7c3dca80a",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 5,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-5-2026120403-R_adam_reptile_context_free-last500.pt",
+        "sha256": "7668ebb08cc13852cec270bc2afc1485c20d96b7b9aed101322d927bce5021de"
+      },
+      "initial_hash": "f1687c2dd920c96f67987c272b7e678540028cf80df12c1c37df5b965ba1b397",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120401,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120401-A_original-last500.pt",
+        "sha256": "761a2ebf3fcc0793be51a920800c8e34bbf636ecd379c0e76003e6aa370840c8"
+      },
+      "initial_hash": "e36676e2f2a3daf15960e821ca242df35ebd40dfe83a8d4f916d6bcac9acc6ff",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120401,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120401-C_pooled_bc_context_free-last500.pt",
+        "sha256": "16dddcbce31470c1d89f59f7313587f60e91c57d6b0e4a78c52debf825584ea9"
+      },
+      "initial_hash": "4befe04d06d658f96e2b36a6d59a77267ca32600efaa9214f433a9e55768fbad",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120401-R_adam_reptile_context_free-last500.pt",
+        "sha256": "40401b5742c8730fe6a883eae540adbe3a60b2e3bed75a04c8302a0503d8f5d8"
+      },
+      "initial_hash": "11d9bd13fd8c681084473a5cb9b734d96056c6b43bc13a972384671108e9643c",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120402-A_original-last500.pt",
+        "sha256": "93bc9cc0d834c115861db935c31ca7e12959d2893daaa93858f91bccda10b5c4"
+      },
+      "initial_hash": "271b19fdd5eaadc1ce9034359e69f1f9e7ff57a6d479cb59b965f2cffb64e1d1",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120402-C_pooled_bc_context_free-last500.pt",
+        "sha256": "7f35273133d1776a1c9db78aab5f38918b51206e314ba18835c6d83e21efcc6b"
+      },
+      "initial_hash": "ad91f35709b8751910d7a185fd2561621a9a6d440b31a6cd3ebe33533df3a7ba",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120402-R_adam_reptile_context_free-last500.pt",
+        "sha256": "2294ac95579cf2a73e4786eaaeb1de2a68af4a792efe95df365d751a00983694"
+      },
+      "initial_hash": "ef7168de1d84d02f93792f063608f3df8094baf8ee06422aa2445e9f75140345",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120403-A_original-last500.pt",
+        "sha256": "11b4ef79548f0935ce2dc8088a482c4e9b4cb034e75f3789ca81d61d881ff993"
+      },
+      "initial_hash": "407901058a84db7a3bce5e7bc5a3b9d5ecb694b9c75ef6df4700a5e31777def9",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120403-C_pooled_bc_context_free-last500.pt",
+        "sha256": "5183d94d17f02af74272047b26a4318fe0ff3ba734bdd7455c2315471d0b2bdc"
+      },
+      "initial_hash": "dc2d1a780b657d0d8240e41b42298ff08ff4a351e138a73633341bd7c3dca80a",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 8,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-8-2026120403-R_adam_reptile_context_free-last500.pt",
+        "sha256": "49d04c93efa48d9c8f013ec1347ec92ff1650638333781a8f512984164b105ba"
+      },
+      "initial_hash": "f1687c2dd920c96f67987c272b7e678540028cf80df12c1c37df5b965ba1b397",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120401,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120401-A_original-last500.pt",
+        "sha256": "23743dc68f7e67a2ab7d0d80bbf614d2da89209e0b824e6299f07e1622e7a43f"
+      },
+      "initial_hash": "e36676e2f2a3daf15960e821ca242df35ebd40dfe83a8d4f916d6bcac9acc6ff",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120401,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120401-C_pooled_bc_context_free-last500.pt",
+        "sha256": "4adbbd8ca69a113f81ffa4baa3340e2ecd5de856b32eabbe0412057db339128b"
+      },
+      "initial_hash": "4befe04d06d658f96e2b36a6d59a77267ca32600efaa9214f433a9e55768fbad",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120401,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120401-R_adam_reptile_context_free-last500.pt",
+        "sha256": "fbd517e6f572ec45944438e4540394e7140d7e1c8c41c2e89b757c006d6fa34a"
+      },
+      "initial_hash": "11d9bd13fd8c681084473a5cb9b734d96056c6b43bc13a972384671108e9643c",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120402,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120402-A_original-last500.pt",
+        "sha256": "65ab679d941c1a7009497ea41b6b0f12009c2808b5c0f88492ea5fbca30bcefd"
+      },
+      "initial_hash": "271b19fdd5eaadc1ce9034359e69f1f9e7ff57a6d479cb59b965f2cffb64e1d1",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120402,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120402-C_pooled_bc_context_free-last500.pt",
+        "sha256": "53a5fa613f09e7cce65d828928d961b41ccf565b29c02a79acc402bb802958d4"
+      },
+      "initial_hash": "ad91f35709b8751910d7a185fd2561621a9a6d440b31a6cd3ebe33533df3a7ba",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120402,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120402-R_adam_reptile_context_free-last500.pt",
+        "sha256": "e9b31f461c0b4d2a61610eccd7d98342528fa4a9fdf63c84ff4e4f881e93825f"
+      },
+      "initial_hash": "ef7168de1d84d02f93792f063608f3df8094baf8ee06422aa2445e9f75140345",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120403,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120403-A_original-last500.pt",
+        "sha256": "beba9a934155b3bdaa94468f0d2825e043308d88dd75f3776e878fdc353777eb"
+      },
+      "initial_hash": "407901058a84db7a3bce5e7bc5a3b9d5ecb694b9c75ef6df4700a5e31777def9",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120403,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120403-C_pooled_bc_context_free-last500.pt",
+        "sha256": "ee3fcaa113eb8ade3b395c404aca376f44c0e9f516a7d4c5ce61861ef6f79a0b"
+      },
+      "initial_hash": "dc2d1a780b657d0d8240e41b42298ff08ff4a351e138a73633341bd7c3dca80a",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    },
+    {
+      "probe": 9,
+      "seed": 2026120403,
+      "arm": "R_adam_reptile_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-heldout-20261206-v1/target-9-2026120403-R_adam_reptile_context_free-last500.pt",
+        "sha256": "65e96c848e35155a1842d7c4bdc960542c2a1245d15d36fe6f93022a0f062c61"
+      },
+      "initial_hash": "f1687c2dd920c96f67987c272b7e678540028cf80df12c1c37df5b965ba1b397",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "updates": 500
+    }
+  ],
+  "initial_bank": {
+    "task_id": 9,
+    "task_name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+    "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.pruned_init",
+    "size_bytes": 44335,
+    "sha256": "08b0ac928dcc524a66d963851a6a4eece9aeb782b38466006e403a70e3287867"
+  },
+  "original_ledger": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-heldout-20261206-v1-eval/eval/progress.json",
+    "sha256": "d768b705fabd69a8c47d7bb45b2c5e673e0a794251430c8a722195a6d64d56de"
+  },
+  "original_verified_native_steps": 95288,
+  "original_unmeasured_native_steps_max": 305,
+  "original_native_steps_max": 164700,
+  "current_and_recovery_native_steps_max": 136768,
+  "operation_caps": {
+    "historical_sha": 405,
+    "models": 7,
+    "checkpoint_sha": 7,
+    "checkpoint_load": 7,
+    "adapters": 7,
+    "weight_checks": 14,
+    "frozen_checks": 14,
+    "resets": 135,
+    "episodes": 135,
+    "archive_writes": 135,
+    "stabilization_steps": 675,
+    "native_steps": 41175,
+    "policy_forward": 40500,
+    "policy_actions": 40500,
+    "frozen_encoder": 81000,
+    "spatial_readout": 81000,
+    "observations": 40635,
+    "initial_reads": 1,
+    "numeric_rows": 20,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "runtime": {
+    "physical_gpu": 1,
+    "dtype": "float32",
+    "TF32": false,
+    "AMP": false,
+    "deterministic": true,
+    "torch_threads": 1,
+    "interop_threads": 1,
+    "feature_cache_limit_bytes": 7516192768,
+    "RSS_limit_bytes": 8589934592,
+    "CUDA_allocated_limit_bytes": 8589934592,
+    "training_and_cache_wall_seconds_max": 7200,
+    "closed_loop_wall_seconds_max": 4800,
+    "CUDA_VISIBLE_DEVICES": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+    "MUJOCO_EGL_DEVICE_ID": "0",
+    "MUJOCO_GL": "egl",
+    "GPU_UUID": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+    "idle_memory_MiB_max": 512,
+    "idle_utilization_percent_max": 5,
+    "compute_processes_allowed": 0,
+    "timing_status": "blank_GPU0_timing_and_historical_outer200_informed_safe_wall_cap"
+  },
+  "whitelist": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-eval-recovery-whitelist_v1.json",
+    "sha256": "7029a770dbddb1eec730f5e3b9fe00b0f06d989b7bb36f6ca71530c3a07af87f"
+  },
+  "dependencies": [
+    {
+      "path": "/data/zl202621/KECRL/AGENTS.md",
+      "sha256": "a53eb15d679a8e72f3fe74a189fe20e7265c31689d95048861db498dedebf197"
+    },
+    {
+      "path": "/data/zl202621/KECRL/PROJECT_BIBLE.md",
+      "sha256": "b0b0360da935f6d65147f188151bb4b527dd77b10e2a320a0f92f99fbc8ea880"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-pickplace-static-template_v3.json",
+      "sha256": "8173b313d52a1e323beb93adc34e189e99ff086ac343fd4825dfbfec34ba8f6d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-decision_v1.json",
+      "sha256": "ca66f60cded806f423fad25489b6a365cb45be6b34f66cae2bb48fb83f21d6c5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-eval-gpu1-binding_v2.json",
+      "sha256": "870b4a691d1b554d0403a667ff9e3f0a12b1da895f704c972b64aa28f1a7774b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-eval-gpu1-whitelist_v2.json",
+      "sha256": "10b16aad7f22c0e10576ebd75a108f58435381c2a817a24745014eda54d97930"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-eval-recovery-whitelist_v1.json",
+      "sha256": "7029a770dbddb1eec730f5e3b9fe00b0f06d989b7bb36f6ca71530c3a07af87f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-eval-whitelist_v1.json",
+      "sha256": "76652bba4fd8e52042e6fc41392a7582dab82c13efa68fc778dee47838fd5c29"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-freeze_v1.json",
+      "sha256": "38e7771381c98d0fcad053a41df5d771f51e497af6b665c61ee5d2920be5a220"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-science-whitelist_v1.json",
+      "sha256": "79fc8dde554fff89868c8719ad4857bc43e62b211a2ba11cd943d60694383990"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-science_v1.json",
+      "sha256": "c13757eaf09974d27138e898f23346f3c4defec26b7c7330a09540c54740c32f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-train-binding_v1.json",
+      "sha256": "48217682d852a7c6e5543670b21d06e0ffd8f1308bbd17c708a9715cd92acdc8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-train-gpu1-binding_v2.json",
+      "sha256": "68fc5ce6d95e1e5313525800fef05a5fad71b8c3ffc5d752b1dcebf4938696fd"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-train-gpu1-whitelist_v2.json",
+      "sha256": "838970cc05936998292bd3ec8287d7cc9e9b3583def44a826d7b1c9929fff92c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-heldout-train-whitelist_v1.json",
+      "sha256": "f2cc94bc5555363bfb90394c0154f7cecd9fdecdae397318f53d749cb984e1fc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-science-whitelist_v1.json",
+      "sha256": "07c8ec2a4e02ed978478607e08238e2271089174c9606fec88189400120f2f98"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-science_v1.json",
+      "sha256": "fc13c1afab42d727158e0ea83a7053fcd46fe1720d2cee8584996ed69056af44"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-validation-science-whitelist_v1.json",
+      "sha256": "59a50a0698740f86cf0f2a14e58924b3697eede0ac9e5dc5bc06d5bdece5f54b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-validation-science_v1.json",
+      "sha256": "fa54620b96a5ce43d3d742447624ab871a10c510782fed0c41b99c0c9bd668da"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-authorization_v1.json",
+      "sha256": "c40567af57a246a8042c6a98cb5e118c6a8b51d4324c457fd0c760a7eb45198e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-contract_v1.json",
+      "sha256": "2b5175cbd019773fa1aba429946af76eeb229c3cfa74f6a701b378dc6d5b466e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-lineage_v1.json",
+      "sha256": "e4f809cb120c49e81d7ed55b56117fd6d28d391589c4117aef4e6ec8614d31ec"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-evaluation_v1.json",
+      "sha256": "973fed300e52b0371013698b7ca72185c593661be84edba51e723a0a6dc770c1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-execution-contract_v1.json",
+      "sha256": "b45ed2dedc15fd3ce259632e8c53a03b7358bb3dd00aba42152a117d16698787"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-file-whitelist_v1.json",
+      "sha256": "d8f98c2e13aa6d246e5bfafd10f6a4df702fd9281d84f4497e1f7f5dd6413083"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-preparation-definition_v1.json",
+      "sha256": "a8f084eb876778310c3b5f97af05d0dddbfcf4d21779c10c0e64e174f6e24aae"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-science_v1.json",
+      "sha256": "e33c03a4cdf2f16966971edda020c48c64bc7a9e7f60e675d0a967b9ee7c1134"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-scientific-freeze_v1.json",
+      "sha256": "a7e2fa9444eb6b57d22cafc4c3f970a03203eebbe19df2668cc18e7c57ba76d1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-authorization_v1.json",
+      "sha256": "8ae5117ce66154582f6f20457bb1a1d39371d6237905b19300fbed149ab9e4db"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-binding_v1.json",
+      "sha256": "0152c25b196da69c1b2d5a004e89ce25f680b27e3196e343dce621a58481397e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero-v3-outer200-science_v1.json",
+      "sha256": "2c3035f659a32ac29a12b98ba22cee356528a63b8742a5adc0b297dd1d2b7a34"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero_spatial_bc_policy_candidate_v1.json",
+      "sha256": "f5e57c895e9249ef7a3361ebee2119bf06c6cbb48da01c31980b1eb0af8feb1b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero_spatial_dataset_manifest_v1.json",
+      "sha256": "866429693febf966a38b48e3b89faa54623acace5d3c50cd67c5c7978010eaf6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero_spatial_skill_family_candidate_v1.json",
+      "sha256": "52053991a34b977aa3c9e3d29e2f585e29dcac1c7fd4f817acfeb6445fac3580"
+    },
+    {
+      "path": "/data/zl202621/KECRL/configs/libero_spatial_transfer_split_candidate_v1.json",
+      "sha256": "6cdc8c3eeaa90886ad0e15f0f4ebbe260aa972b6e69b1f122e95f65ab63dd7d6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-adam-reptile-heldout-decision-2026-12-06.md",
+      "sha256": "e3824bc3464a5829e4a8a206e6970a4d9b0083354f3de2f497bfb72be5659850"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-adam-reptile-heldout-interruption-2026-12-06.md",
+      "sha256": "f0a1180f9cb0fecf6303ed5c90898377b1ba6db9e2fc30638d526ac178dd6c51"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-adam-reptile-heldout-recovery-2026-12-06.md",
+      "sha256": "bddb9930e2ed891c3bb1391cb0a6cc56154e9b9ae0558026879b2ff964101344"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-adam-reptile-plan-2026-12-03.md",
+      "sha256": "898800619dd6316ae3676c8ab908ad2c47fbeb8cb30423891eb3a143390d3324"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-adam-reptile-validation-plan-2026-12-05.md",
+      "sha256": "a4cece6e9617cab6e51d8987bfac172e268ee762c3694b7d25765242a78081c7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-evaluation-contract-2026-12-02.md",
+      "sha256": "59ef3e374a4746793a1d4ad65da59cf99508d046e33e5e5836aa7dd3e7671be6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-execution-contract-2026-12-02.md",
+      "sha256": "faec9383f845c17816623f35530ff2834936e78cfa9f8e6ca449c98749baba2a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-plan-2026-12-01.md",
+      "sha256": "2feb91ddce9de03739e637ae68a847ca6dc24eb643c8ebc7d4cbd3a8f1f480fb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/__init__.py",
+      "sha256": "976715d377d710412661a8b81a44a41726b4fffae23abf4a260cb030165eab74"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/analyze_libero_gripper_flip_pairs.py",
+      "sha256": "79681d8371418858b362a2c65aabfd69742f2c58147fe8feb90b81f043ed85a4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/analyze_libero_postgrasp_failure_records.py",
+      "sha256": "4c135b95c27b80e8eb0f612608dc8d0e32704eceed0ce7e6c9585d01978111d1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/analyze_libero_postgrasp_geometry.py",
+      "sha256": "f0a906af8ad9c969bef29e1c6caea4a12bc489f496e33149c2e437e1ed47c9ff"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/analyze_libero_source_internal_gripper_sign_margin_temporal.py",
+      "sha256": "d688c0d217fd578626897b75b0a14c777c94b77f8fda80bab989fb07248d618c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/analyze_libero_task4_task7_evidence_decomposition.py",
+      "sha256": "9bf4ff6b3d18345be1b7d9e3b50d887a7ca78c1f34e9c039c10ced283472a4a4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/analyze_libero_task7_v2_v3_crosscheck.py",
+      "sha256": "1d1117834e80863595077f89bb4321ab5e101765ca49fd9d4075f47224767b88"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_flip_replay.py",
+      "sha256": "c285d855a98ba3dd3aa4826a03dc94197d6e094ff708a83543d79fb36b3b4ebe"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_gripper_flip_pairs.py",
+      "sha256": "241b2f8614d992eb53702fa897e7ca866f5115ff85c566b7092444e704c1f78e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_pretrained_vision_control.py",
+      "sha256": "201d7c14797c0de8a00a5ce024e8d21569f869d96671ec7a7c69a758e06dcc47"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_adam_reptile.py",
+      "sha256": "ad819fdc2e3b42208cc4ff7f5a167af01b98b2d441fe449ee371bf2e8e69cb77"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_adam_reptile_eval.py",
+      "sha256": "4ffa03a30600426baddca3b003f427feffe2522ce51ea2fe4607a6c62f9b28a8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_adam_reptile_train_v2.py",
+      "sha256": "76367a4d10f5738e103e442f5d6a038fa00ac79bc6c35f82b2c3f15aea2c583e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_adam_reptile_validation.py",
+      "sha256": "8e9b6a30dc9c081ce480fe69d5adf4806d497afbde158514f75ae29af9ef1634"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_inner_horizon.py",
+      "sha256": "5f71b7259181dad7bf43eab1c55d1b586707029d1afd023d6d25dce4feca57b4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_inner_horizon_eval.py",
+      "sha256": "8cfc6c9567f7b574cd5026ebe28a63b1f2f20f215a103d9439b6e8e5bc55f199"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_source_abc.py",
+      "sha256": "f174a99f8719537ed4668e1a005b416817ba050a4a716bf8f305829747a3b819"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_source_abc_eval_recovery.py",
+      "sha256": "c4929f05bf3c5ac83be73608e29c95f9af9d1c8ccb89d9866db378e86e7630a6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/benchmark_libero_v3_adam_reptile_synthetic.py",
+      "sha256": "3dbaeff1e4440ab639b18ebc5bd988f12c544f9f46c74c06f888d28082e5919a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/benchmark_libero_v3_inner_horizon_synthetic.py",
+      "sha256": "5d1c374c1f0d7eac2350e57110b4b702af06e0170a1aa70094cec9f8df233212"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_adam_reptile.py",
+      "sha256": "613a32f01a41f6b35ba9f8beb4a36c1c13ab4019f49819c75dbe16b32faa506b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_adam_reptile_gpu_uuid_eval_v2.py",
+      "sha256": "681d6cae543fdc18a7c14789ea18306a16fd3babb6d69089c01de88487a7f755"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_adam_reptile_heldout.py",
+      "sha256": "9ba04f70057ca4377a9a2cc6ee60844205b197fb87d8622a5ac1d751741e2fd5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_adam_reptile_heldout_gpu1_v2.py",
+      "sha256": "7740b1f8cc48652b58515377712d662af2999bf96a065b9cf3fc22677b5c89eb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_adam_reptile_heldout_recovery.py",
+      "sha256": "ca1ae7fa4589ea1197b660e93d267630ef76b87c3d40e8ff5be2c769bcc084ec"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_adam_reptile_validation.py",
+      "sha256": "8676e8f75605be3c9a128c2d1127c7443abab9678be50f7a6cee56b5d9d0ab0b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_inner_horizon.py",
+      "sha256": "56550638cb4597b1283d8a45dc2deb39a96d3881768ac8a04182878c260b0fe2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_inner_horizon_eval.py",
+      "sha256": "f99af4cd22af5dd0e942b798dd4fd824afa9466a4a60b0cfa7799979adb120b6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_source_abc.py",
+      "sha256": "0e0cd29748e198dc50aad7506d49d4d6661fd73edd6c8392d6fe1482b1423588"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_action_chunk_execution_v5.py",
+      "sha256": "87d91f0aefb073cec8710c757c8c7d22f3f010b60e67bf4fec28c64def32e2c2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_action_component_audit_execution.py",
+      "sha256": "30309aa9abb3ca8775f656fabb820b3f88805cf44e3c12fa0a9d88cbb128d7e0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_component3_direction_neighbors.py",
+      "sha256": "6a092cf40fcd684cd98ebff2084e8e24c9e2a31e5ca9f34827004d53372103f6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_eef_xyz_control_protocol.py",
+      "sha256": "999bde1f8e705b703e3a2173c0cb8110b44cb4e4d0a60dca4259f3b9f558a30f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_flip_replay_protocol.py",
+      "sha256": "34e1b30371c46e6130f7fc3745ea2dcdc4d5f65e3837ebcb5fcc617876afba07"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_formal_execution.py",
+      "sha256": "b73dfc9a939bb2e5203e70e0b0d6ffac3d3d9a3d11cdf944a0667e6d09f82cc8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_formal_rollout.py",
+      "sha256": "b8d2e6e40390c303ec7bf91067fdd1476dc76a3f8edcb25903bf3c38498b7151"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_formal_training.py",
+      "sha256": "be843ba7c747719fdb930d3914f9fa53ed9744d4e213bbe5580d4d8454f1a7e2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_formal_transfer_protocol_v2.py",
+      "sha256": "6cdb9e51eeb419353cd52d4782a4393981b1d33ed319c6785a5b4444a9f96ee9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_gripper_approach_video_protocol.py",
+      "sha256": "520e8f8a6c312af0714333be900db0804e9c2243bc15bfd2249f755f1635b48f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_gripper_confirmation_protocol_v2.py",
+      "sha256": "578943bb5006164457904bc10bd4906d17e13f7f2268a17600d07d8e47cf56a7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_gripper_flip_pair_protocol.py",
+      "sha256": "b0f913682058515b6a8562132572b12ee4b7cf72f9d58c30ec1fcbee8c4b35ca"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_inner_horizon_metadata_v1.py",
+      "sha256": "0d501d0ed935a6d9f80aa0490e97d62f92c7eec7b2cad941d33a6a15a7e3b522"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_phase_history_neighbors.py",
+      "sha256": "6b2766eb86a1ab95e88b21188b1405e124644d308a9dd21123b8f38132ed56eb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_postgrasp_determinism_protocol.py",
+      "sha256": "48fea72a7bae4b5976f1706a5dd8cf3146afc053a5369bdce317c06ec3ef064f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_postgrasp_geometry_protocol.py",
+      "sha256": "26f77e6bda1d3805a59814731bafc09dc6202acc984fb607d10a9e86f8e1fdeb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_postgrasp_geometry_protocol_v2.py",
+      "sha256": "3f818cfd97188c47d1cbf11b7dbad8c8bc90d4e95db29b21f8d1c2c10280e1c7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_postgrasp_temporal_protocol.py",
+      "sha256": "84f3583f20f803c5af282273f874127209d7cd2e1a423212089fe7fed5e722ad"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_process_watchdog_v2.py",
+      "sha256": "4dbf1db468fa41e6c173978e83f770946abb4f5d51039c96282263332150a96f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_random_shift_execution_v7.py",
+      "sha256": "71201bdb78ae9fe6a61aeafe665d7e7b0a288accbfaee54c399f2e471676e7ae"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_random_shift_gpu0_evaluation_v7.py",
+      "sha256": "b074bdcfb55fc21674a436d9d4d168bbce2bdc922cd2268f4b1ea7fdaa8eb309"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_random_shift_prefix_execution_v7r2.py",
+      "sha256": "70c901ffdb1b72d7fbeac5e89356a5b851c6aec6806696adb79c26391e113933"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_random_shift_prefix_gate_v7r2.py",
+      "sha256": "e4786acb99fa537eaf60ab1f0f2730665dd757fa0c7cc7c1c823d5709c2aa22d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_reset_reproducibility_protocol.py",
+      "sha256": "5e5789eac046bfb578f16f97ef581b10d7b3a944a85af70688f13af123995646"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_restricted_vision_paired_trace_protocol.py",
+      "sha256": "7aa41e4ba6b8d454219c921286d9e1072ec7084f1c8fd602a06a64c6c8c349ef"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_sequential_replay_protocol.py",
+      "sha256": "fa88c533183cf7619e22dba489cb68a6ffb2b5e1e54fad2d56c7bc7666d03d7d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_source_expert_component3_observability_access.py",
+      "sha256": "52cb41c66971e4a18b692e928a5bcc0e5cc540f806266131818cd30e50018566"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_source_expert_component3_observability_protocol.py",
+      "sha256": "7fa13fda1f17ac3e2916aad6e4fd21926960c301d3c3ea82a05722a15891c665"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_source_expert_late_translation_protocol.py",
+      "sha256": "7c82df697db37d09e54175a588e07d75da4209a0ed210d4c9517ebb2b4e6f9c6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_spatial_readout_execution_v3.py",
+      "sha256": "80360a44d3b03a6858f28f96fea39785ff0f6d7fc1e461977ec513a30bc3d691"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_task7_action_chunk_protocol_v5.py",
+      "sha256": "a6918352129cc83938882da59fe1a9014ac99a42e4cd6630c2efa81886c97a75"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_task7_action_component_audit_protocol.py",
+      "sha256": "70e0b80c1be884f6e97491a4039a3f956de49f947efccbbe0240637bd00e5fba"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_task7_random_shift_protocol_v7.py",
+      "sha256": "782f098fe82db6688594687d475fb81a6e811bd6cc0379c9760f8a6bcf404d39"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_task7_seed07_geometry_protocol.py",
+      "sha256": "9756b76b45e670f1cd8b090e8783c6a106cfb616f4beb9e36786b346a5f173e0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_task7_spatial_readout_protocol_v3.py",
+      "sha256": "c5d4a3164593afd83296a4d519bde897b176fda429c9f33c7a083c8a8359fcc6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_task7_view_specific_readout_protocol_v4.py",
+      "sha256": "174775f80bf5577470e427d9a022a2564c4936633c018cf9a17c7c791839d684"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_task7_window_focus_protocol_v6.py",
+      "sha256": "9fc29a29f5d285a640cd96eab1bf2fb67676e58b1925bfa7238a8bab482182cc"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_execution.py",
+      "sha256": "8e2d79f422c418f81e1bb0e913cc201ca4234c8b6eb837234dcfdc15b952dda9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_freeze.py",
+      "sha256": "57e8f0e705b8096ea888486599d9739a4bb43bf35eb6dfb6659c23c76741e33e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_heldout_eval.py",
+      "sha256": "5b3a7f51cffe92c95ef895e54957c9009abff6dd25d2126d92a49961f7774b89"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_heldout_protocol.py",
+      "sha256": "b52708b07958f4eeaa3860cba4d8f73e35450d7e520bf361a76e668a26881f5e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_heldout_recovery.py",
+      "sha256": "85b9915406fd1c0effefd41087fdb85aad175477ad107f245d565cf95721b786"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_heldout_synthetic.py",
+      "sha256": "b156306cba232e490b46980bd4c925611e8f2216987ea60a9d2970a0f011e310"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_protocol.py",
+      "sha256": "57d008f8f97367a66cfca7290aef0f25eee30554c3c9f61d83b4f0dd34cd1e39"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_synthetic.py",
+      "sha256": "b5bd6bca4ffeeb2da8930c333ec3aad0a53fd461821b9de88ed4ac2c12e193a5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_validation_algorithm.py",
+      "sha256": "c5df10057c0a93a668485ed4cb38f935d78623033c5ddac59b7f6709b5442396"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_validation_eval.py",
+      "sha256": "ad74ae14b303bc695b8a98435e0570ebb2077f4545fb0ce878bf9d109064c362"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_validation_protocol.py",
+      "sha256": "0b471d86790ae6af08d483d0cd81a332965477d47b35cf244dbd646a9cae2dc3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_adam_reptile_validation_synthetic.py",
+      "sha256": "3e4d9a323e6dd75b3729b9f5392fccdbb578c866c190b8fd64d99cd4031c1d95"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_context_free_abc_execution.py",
+      "sha256": "3a8e637f4b77b80196d22838a41d152685a3441ba16ccd16d8bf715821b7bc58"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_context_free_abc_protocol.py",
+      "sha256": "94c7e342b774f860a0893c0946f5e9ea0d851ef2f55b4fe8763dda5894d951aa"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_evaluation.py",
+      "sha256": "5a4c09c6756f8c0d58dc9bfead8077950d0bae0dfd77149e78110f1e3cd726fa"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_execution.py",
+      "sha256": "cb60e9bfc0990fab828d791e6cb2c73423c4bdb065a20166a900630cc3fe010e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_freeze.py",
+      "sha256": "6e38bd97fbe3083832483bb2c9928e85c92b73af74fc31418cea9b30a058cc10"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_gpu1_evaluation_v2.py",
+      "sha256": "2b4f4b183e1fbc43aeb4dc62afb4b26f3fafe763f3bd4746a8d84e1379fb326a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_gpu_uuid_evaluation_v3.py",
+      "sha256": "75d2b195df39648ab1e64827f22e1f963c5edd5c8b5fb7792dfefce6176c143e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_protocol.py",
+      "sha256": "92391e7f189b86c45b0025cefe106ff2bb34b132daecfcff4b615d5a71cb4430"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_synthetic.py",
+      "sha256": "721c7652e70ef3452c4e2cce33ce849c15bcbd24dec2bd4f84c6053a5eeed924"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_source_abc_eval_recovery.py",
+      "sha256": "3eaf2a5af8cfc82a7448db7ca9883f541739f0551a82257d7590c9087292e4b9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_source_abc_execution.py",
+      "sha256": "80fca5ab45fdaa9c274b13cbb7dad90342cd120e4df3248c8192542ee731aed9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_source_abc_protocol.py",
+      "sha256": "d21028c6688599c25a4f437ef36537da986f164afd07fa8f2411cec115d63c43"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_source_abc_training_v2.py",
+      "sha256": "f74455a05f0559dae96a546a3797ddc32115f34e24d9c42a51488a83b2e8816a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_view_specific_readout_execution_v4.py",
+      "sha256": "8e13e7c44a0018a960fb3d360b814956770ea950ea0cc97679a0ea479e0e501b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_window_focus_execution_v6.py",
+      "sha256": "3623b57d497d2b850486d3e2ba47d44fdd3fc4c63382e172dff7905d984080e7"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_bc_causal_alignment_diagnostic.py",
+      "sha256": "780e26d1a50d452609fb24b2a7d4740351f4f044dadc03a286e8523bfbe22e22"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_bc_closed_loop_attribution.py",
+      "sha256": "767c738e7ab98501f21439f190fd8fc80c98a8c4ece6716476ddc4fa7e0b9557"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_cnn_only_phase_replication_diagnostic.py",
+      "sha256": "397c1f74a036f1235e8e37a9f45fadaa03eb1c8af51718442fa3e76148379bd0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_conditional_coverage_audit.py",
+      "sha256": "cf5cb2d78778e844dab153a8e23baa1aecc529a6a7f42525f037f8307fe9464e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_eye_hand_robustness_pilot.py",
+      "sha256": "8612dca05e5aa126fd844fe8ac9a37f02f994e6a166c52403df958fd48c57ee9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_formal_transfer.py",
+      "sha256": "49a5c18b9a0fb15e4efa4c7e6492183300491cb3a9136d005ebe0651d11fd193"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_phase_gripper_loss_diagnostic.py",
+      "sha256": "36ded1889ba96319a28e8ed36e0edf86bbadc96a06ac3d27ebc6ea87cd5dd77c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_postmaintenance_task7_A_rebuild.py",
+      "sha256": "e0263216f63123d141a72875b35caaf4f7fa5e3fbe55e1e4d084303f6207f832"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_pretrained_vision_control.py",
+      "sha256": "20cfe2459ba429de710a843114ec67e17d01ac1b4c1254e09b6664ecbe914a79"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_single_spi_bc_diagnostic.py",
+      "sha256": "6a12e576b8061f2cc95310b58501e69e5d2202b2d0b552639ad87e750fdcf0e3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_source_expert_component3_observability.py",
+      "sha256": "73adee8a1c9a278cb84cec3705d09ce93020f750607b9910a997d72b11938c2b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_source_expert_late_translation_readout.py",
+      "sha256": "f3c6b867a50066cf35b22e47e69d48132ee2298bd131b5ee0cfdfe5d03503406"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_source_internal_spt_spi_closed_loop_diagnostic.py",
+      "sha256": "cc55f097d331fde48573938fa0498925919807567ba5a5e0bf93a73fad8a6972"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_source_internal_spt_spi_diagnostic_v2.py",
+      "sha256": "540ad67acc81543d672b0e144cad7ad57db07e0c5cc60394042b78d7a0e0fbdf"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_source_meta_query_generalization_diagnostic.py",
+      "sha256": "995e7618949e290f9314b9898054ee1decb82892ef3f762c49d5c9d625320b4f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_stratified_error_diagnostic.py",
+      "sha256": "6db0465cc13255b01b1ba04ea10b43de6f9fdfa0be99e739568a802d1bc7352c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_task4_task7_full_policy_closed_loop_diagnostic.py",
+      "sha256": "430760b989d08c7a60ec2a8153bece07fe486c55582d95e903951653276bb004"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_task4_task7_stabilization_closed_loop.py",
+      "sha256": "fed40bd93ef152b00915b56d4317a332f0981fbef2a6f1b1b38f721de5255912"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_adam_reptile.py",
+      "sha256": "c57cb23246ec1869bd1ccc40acc71a625a49e7dd967973a6fb4eac73ff6c11d2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_adam_reptile_eval.py",
+      "sha256": "356be37407ce411549a49987290fa6e9cd26768827c7058e5d33fb31edc00305"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_adam_reptile_heldout.py",
+      "sha256": "5f93567f1f7fe85980a75c8200ab64a98a302f704f42c3c11088818f501e2d53"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_adam_reptile_validation.py",
+      "sha256": "fce4424ed47bde6f623956e1111a227305d12e8b0710240fefcb9e3a6a19cd23"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_inner_horizon.py",
+      "sha256": "6f1ad0b1cf516e214ab6eac09891d511ee291963541a4f4d83bfda3853712849"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_inner_horizon_eval.py",
+      "sha256": "7f006efb261ad0d0161de8f1e26c9965f705ea28d1b0d1ee3ea6387c9e947d04"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_source_abc.py",
+      "sha256": "e2b675cdf04693bad174c42c2608300fc5c840ed9410ddc58c9283f71b06d21b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_source_abc_eval_recovery.py",
+      "sha256": "1ae3f3b083ad3fbfc95a9c766e21166936fa5091a8bdd536fae677c800b877d0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/pyproject.toml",
+      "sha256": "36227784cab33ee932c6b2453df5496459c692b1365b38a4344adbc98e726cf0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/scripts/check_environment.py",
+      "sha256": "18cb0ad655f6397846eac44b6bd8536ba3605666eb6b07b2741ada2a1c22e993"
+    },
+    {
+      "path": "/data/zl202621/KECRL/scripts/storage_env.sh",
+      "sha256": "64300643a20d24ea3ff894cb98240e36acf6dea8f2fe42e55c790784d44b2e2a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/scripts/with_storage.sh",
+      "sha256": "0192e758cfcc28599c060377af02e38b6d8075db510417cdf88e2153080bfaf0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/__init__.py",
+      "sha256": "57f52c715042e5740ec82c5884c7be258f8cbe42b3e998d904f014597a3db33b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/__init__.py",
+      "sha256": "793c6b4225dfd0ef657755f86264a917b9fe6574550652c05ea995351c01150a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_adam_reptile_v1.py",
+      "sha256": "d1dccdc4dc445a91b6b05fc45cea3a832110c001653023c5de56b9c169924737"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml.py",
+      "sha256": "d428efc93e56caec7f917daeb3f9374cfbb60329949dad7300c3c46364341ac8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml_context_free_outer200.py",
+      "sha256": "9018f0207053751a82d597bd02579c6224619e0c58f788cd1ab23f4ce1d9eb1c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml_context_free_v3.py",
+      "sha256": "eb6353ab6a56cc62130037bc7a2655a8081d2fab7a929e482299b609ec2b447c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml_inner_horizon_v1.py",
+      "sha256": "c5d31c40c47f5b3b93c5b0ea17dbc1c8c1c20ae7a24b9992adfde7cbe2456d4a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml_v3.py",
+      "sha256": "05193fdc7205a2c3bbdeb3a02916d18238c93f2289fab1fef8936aee810d969a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_policy.py",
+      "sha256": "a3098a68b5ceab21495207856c9d94fd4a6d26c1668737625ecb7b5d46977735"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_cached_eef_policy.py",
+      "sha256": "e98b719b8618fd633b0e4302acb6ca819c3cc56b05aaea369960e9decdc34152"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_deterministic_pool.py",
+      "sha256": "ce0b21fde45ac780116b6e0fa084839cea00ad3910bd2bf93bf750173557545d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_frozen_resnet18_policy.py",
+      "sha256": "49f544b2f74dcea3ebda58b249a3204d49fb31b9870932c72e711a4e0dd05df9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_random_shift_v7.py",
+      "sha256": "70c4cb40f53b8e07aedd7f98503b177a4c9e345c795dcc9b8b72274a080b7359"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_spatial_readout_policy_v3.py",
+      "sha256": "5a74d15edd900f1ebad7ea64173ec7c2f487115b847a2f76c2b7af5d25a76887"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_window_focus_sampling_v6.py",
+      "sha256": "08f3137845329c015bc0ba5b0fe431aafa9f6e9ba74547bbfdb25281c1f48903"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_windowed_resnet18_policy.py",
+      "sha256": "042c74888dba9af2a469c9216919812b4ee6bfd9f6ef8839690d1d05890fd05f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/continual_learning/__init__.py",
+      "sha256": "b18ef80ae691bb3d0b8b5c56608e46f948262c721c70745b5b2e30a9880fd7d9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/continual_learning/contracts.py",
+      "sha256": "2b42d518b7a70cb5956d851f3790691208f6a45523533a2f8c23089aa3180d16"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/environments/__init__.py",
+      "sha256": "53c64b55e6503ee519dbdccd5157d8d760c157704e0aaf996c9f6b52a5e9a2ab"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/environments/crafter_adapter.py",
+      "sha256": "f91423e5ba35062d797babae736c67c1526bb19aae73be103807d89d25330b78"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/environments/libero_adapter.py",
+      "sha256": "8dfa22a1e19b049d78c8e6ae05494291242cbde8a21194e0fbb321662d56512c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/environments/libero_causal_t1_dataset.py",
+      "sha256": "e0d3a5c38cbaad96015b427e40584fffc524f465ede88325b0ce91139bfa6dff"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/environments/libero_dataset.py",
+      "sha256": "a35ce74905655a1e1f3f0ffb597329eb486e000a5f9dee925d8231885a7f7599"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/environments/libero_initial_state_reader.py",
+      "sha256": "8640743007c0484d9ee01200787b5b40302b983a08923ed1654b90237905ce85"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/environments/simulated.py",
+      "sha256": "f8934813b840ee081df38464e2e7c876f0dff70409a4a55b75c459bb9d8f2eab"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/knowledge/__init__.py",
+      "sha256": "ac4499db6dc7c2a55313d74ad299ac659c07ad43cd20ecab745bed6c5c2ab0a8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/knowledge/contracts.py",
+      "sha256": "50eff2b9893a380a009bb5cfdf496043975b36109706a9ed74a806aa98da81cb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/knowledge/evolution.py",
+      "sha256": "c54a345bc5e66b8a34f464e5556b54f3df11e683247c99127056709c67cb244e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/skills/__init__.py",
+      "sha256": "b3ed4df6d02e38910b9a45569046c3afae23b55c417238e754f1dabc5015c315"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/skills/contracts.py",
+      "sha256": "5ff8665d91bf82b1319da95eb81ac8f5235a5ab8da9a77f93e7dcf82601d0af1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/skills/evolution.py",
+      "sha256": "34e1f76aff41948792369758de7445876cbf9e502f55c7b611e94f06c19b2b3e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/skills/libero_pick_place_spt.py",
+      "sha256": "23f6a46ece0fccfb55337d107ac1566e2192a4e05858b68514eb566316376200"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/skills/libero_pick_place_spt_context_free_v3.py",
+      "sha256": "ee11bea46a1f41a6e87d7423149f6a6495beff38566804cfccc9740d52b851ff"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/skills/libero_pick_place_spt_v3.py",
+      "sha256": "688470b93bcb365185531c5b0ab5c55968ee52bc4d4f3667b8582c119455d5e8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/src/skills/models.py",
+      "sha256": "c2c294292722f62fe8818a261e1541f74d401a266ccb50434c3db9af308c6a62"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_initial_state_reader.py",
+      "sha256": "8eef6a564c7696301875af6181646259881214017858fc444945a2ea22c012e1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_process_watchdog_v2.py",
+      "sha256": "0f5c2f79c253a938fc11230b490fa09172e8e97b681113eb6cb2f44788174ed0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_adam_reptile.py",
+      "sha256": "0d3c5cd565539725e1f07d1c88b444253be3b75293272f9a8dbdd395d0327c06"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_adam_reptile_heldout.py",
+      "sha256": "1eada8c2346a3f4daa5354e35515bdb772210aac61128db116546b9461a7049c"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_adam_reptile_heldout_recovery.py",
+      "sha256": "5e5832ad9ae8a6fd9622e8cc07ccad21c3972ea46c3a35602374d5a85392d364"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_adam_reptile_validation.py",
+      "sha256": "73ebda49e73a9e328338f4db3e89b2b74d02c062378147192725b3cbc4c7445d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon.py",
+      "sha256": "5bb44b9191b166156c9ec5bb444278f3eb4d96a957d9258dd106b8def36180ea"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon_benchmark.py",
+      "sha256": "6d7dfa4681e311ae32baf281748d4a9551ab94cdff2632d0a7c3c088d4b41dad"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon_evaluation.py",
+      "sha256": "4bd6bbdd7f337541fa5b9442ebb80cab600b7686108bb27a39d4a6ddf1b241ac"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon_execution.py",
+      "sha256": "06dc307216548be354842f102c734e8396bbf6dd8532be00943634d0e8be3ae9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_source_abc_eval_recovery.py",
+      "sha256": "32df18605c15a50ed19e9a2b99b2e0d15d994ea523439e2cd5b3ce042b3ef400"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_source_abc_execution.py",
+      "sha256": "d81f7719e8b4c6eb0c478f5b8a48e5385683b7f4b97b450c783444dc269d1e6b"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-adam-reptile-heldout-20261206-v1/eval-gpu1-recovery-v1/tests.xml",
+      "sha256": "481be6ac3b811d373790de722faff081784d9bbfe14685ad6bb212b378e005f3"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-adam-reptile-heldout-20261206-v1/eval-gpu1-recovery-v1/synthetic-audit.json",
+      "sha256": "170822d2f553078a743a281886323919c01c0afdaf319c2945e149cec0c5b532"
+    }
+  ],
+  "qualification_authorized": false,
+  "retest_authorized": false,
+  "no_automatic_retry": true
+}

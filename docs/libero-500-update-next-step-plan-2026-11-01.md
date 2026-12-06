@@ -455,3 +455,5 @@ task 4 两个选中案例为 seed `20261023` / state `9`、seed `20261024` / sta
 后续执行进度：上述梯度诊断已完成。v1 的 14 个已完成窗口与后续数值门槛失败单独保留，同窗口两精度审计后另冻结 v2，用原门槛完成 2,670 个主窗口、6 个重复窗口与 11,454 次反向；全过程 optimizer/环境更新为 0。六个共享整体中位数均为正，30%–43% 局部负向与 task 7 投影层负向另列。16 个输入 pin、890 个 source 摘要、六份原始梯度及全部分层经独立复核，相关测试 134 项通过；下一项按原规则转向 H2 设计，不搜索局部权重或选择 checkpoint。结果、数值修订与完整成本见[梯度诊断](libero-task4-task7-gradient-interference-diagnostic-2026-11-01.md)。
 
 后续执行进度（2026-11-02）：H2、饱和、时序、覆盖、source t0 与夹爪反馈输入检查完成，条件训练均未获完整依据。实际模型前向和部分读出预算、三份独立审计、导出失败的保留与缓存恢复及 532 项 CPU 回归见[晨间报告](libero-overnight-diagnostic-progress-2026-11-02.md)。未新增训练或环境交互，未改变 500-update baseline；下一项先分离稳定化/参照时相的混杂，不提前启动 qualification 或主实验。
+
+**LIBERO 终局盲测与归档（2026-12-06）。** held-out task5、task8、task9 的 540 条闭环均通过独立审计。A、C′、R 分别为 52/180、63/180、73/180。R 相对 C′ 净增 10/180，相对 A 净增 21/180。原 validation 继续门仍未通过。 [终局报告](libero-v3-adam-reptile-heldout-results-2026-12-06.md) [三阶段机器归档索引](evidence/libero-v3-formal-archive-index-2026-12-06.json)

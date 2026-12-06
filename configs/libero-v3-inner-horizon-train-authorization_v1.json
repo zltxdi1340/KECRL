@@ -1,0 +1,19 @@
+{
+  "authority": "Current user: K1/K5 scientific freeze, execution adaptation and training binding",
+  "preparation_only": true,
+  "real_training_started": false,
+  "real_launch_requires_next_explicit_command": true,
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-science_v1.json",
+    "sha256": "e33c03a4cdf2f16966971edda020c48c64bc7a9e7f60e675d0a967b9ee7c1134"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-execution-contract_v1.json",
+    "sha256": "b45ed2dedc15fd3ce259632e8c53a03b7358bb3dd00aba42152a117d16698787"
+  },
+  "probe_query_allowed": false,
+  "initial_bank_allowed": false,
+  "environment_allowed": false,
+  "validation_allowed": false,
+  "heldout_allowed": false
+}

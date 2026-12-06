@@ -1,0 +1,403 @@
+{
+  "static_template": {
+    "path": "/data/zl202621/KECRL/configs/libero-pickplace-static-template_v3.json",
+    "sha256": "8173b313d52a1e323beb93adc34e189e99ff086ac343fd4825dfbfec34ba8f6d"
+  },
+  "policy": {
+    "cnn_channels": [
+      32,
+      64,
+      128
+    ],
+    "spatial_pool_size": 4,
+    "visual_embedding_dim": 128,
+    "fusion_dim": 256,
+    "recurrent_hidden_dim": 256,
+    "action_dimension": 7,
+    "memory_mode": "cnn_only"
+  },
+  "architecture": {
+    "frozen_backbone": "public_pretrained_ResNet18_all_convolutions_and_BN",
+    "backbone_output": [
+      512,
+      4,
+      4
+    ],
+    "cameras": [
+      "agentview_rgb",
+      "eye_in_hand_rgb"
+    ],
+    "image_shape": [
+      128,
+      128,
+      3
+    ],
+    "shared_backbone_and_readout": true,
+    "readout": {
+      "conv1x1": [
+        512,
+        256
+      ],
+      "bias": false,
+      "spatial_softmax_grid": [
+        4,
+        4
+      ],
+      "temperature": 1.0,
+      "trainable_temperature": false,
+      "coordinate_mlp": [
+        512,
+        1408,
+        128
+      ],
+      "hidden_activation": "ReLU",
+      "final_activation": "identity"
+    },
+    "fusion_input_dimension": 268,
+    "joint_dimensions": 7,
+    "gripper_dimensions": 2,
+    "xyz_mode": "internal_zero_3_no_EEF_input",
+    "fusion_dimension": 256,
+    "frame_mlp_dimension": 256,
+    "action_dimension": 7,
+    "action_bounds": [
+      -1,
+      1
+    ],
+    "recurrent_history": false,
+    "trainable_policy_parameters": 1499144,
+    "total_policy_parameters": 12675656
+  },
+  "context": {
+    "generator": "G_omega(z)=omega",
+    "generator_input_dimension": 0,
+    "trainable_context_parameters": 0,
+    "SPI_context_dimension": 11,
+    "SPI_context_role": "preserved_metadata_never_used_to_form_weights",
+    "access_control_task_id": true,
+    "task_id_one_hot": false
+  },
+  "adaptation": {
+    "adaptation_optimizer": "Adam",
+    "updates_per_final_policy": 500,
+    "learning_rate": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "gradient_clip_norm": 1,
+    "batch_size": 8,
+    "sequence_length": 10,
+    "stride": 10,
+    "loss": "unchanged_uniform_masked_7D_MSE",
+    "alignment": "obs[t-1]->action[t], t>=1",
+    "sampling": "uniform_causal_windows",
+    "augmentation": false,
+    "action_prediction_horizon": 1,
+    "actions_executed_per_forward": 1,
+    "endpoint": "last500",
+    "checkpoint_selection": false
+  },
+  "fields": [
+    "obs/agentview_rgb",
+    "obs/eye_in_hand_rgb",
+    "obs/joint_states",
+    "obs/gripper_states",
+    "actions"
+  ],
+  "data_root": "/data/zl202621/KECRL/third_party/LIBERO/datasets",
+  "versions": {
+    "torch": "2.4.1+cu124",
+    "torchvision": "0.19.1+cu124",
+    "numpy": "1.22.4",
+    "h5py": "3.11.0",
+    "robosuite": "1.4.0",
+    "mujoco": "3.2.3"
+  },
+  "libero_revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "public_weight_pin_declared_not_rehashed": {
+    "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "size_bytes": 46830571,
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+  },
+  "closed_loop": {
+    "initial_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "episode_horizon": 300,
+    "stabilization_steps": 5,
+    "environment_seed": 20261022,
+    "reset_pairing": "all_four_arms_exact_RGB_and_public_state",
+    "original_initial_bank_namespace": true,
+    "demonstration_initial_index_pairing": false,
+    "historical_results_mixed": false
+  },
+  "support_demonstrations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "kind": "adam_reptile_validation_task2_task6",
+  "status": "frozen_definition_requires_execution_binding",
+  "version": 1,
+  "source_gate": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-20261203-v1-eval/eval/completion.json",
+    "sha256": "ae3db067be04d030841a294fff8b0cc5fa7ad09a1f61649893c642aaf6bbe8a8"
+  },
+  "parent": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-science_v1.json",
+    "sha256": "fc13c1afab42d727158e0ea83a7053fcd46fe1720d2cee8584996ed69056af44"
+  },
+  "source_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-20261203-v1-eval/eval/independent-audit.json",
+    "sha256": "2dba5dc42c16096034f4472896401bdaffc3c0f35088c4aaa41815084c8efc65"
+  },
+  "source_tasks": [
+    0,
+    1,
+    3,
+    4,
+    7
+  ],
+  "validation_tasks": [
+    2,
+    6
+  ],
+  "heldout_tasks": [
+    5,
+    8,
+    9
+  ],
+  "arms": [
+    "A_original",
+    "C_pooled_bc_context_free",
+    "R_adam_reptile_context_free",
+    "W_warm_adam_reptile_context_free"
+  ],
+  "seeds": [
+    2026120401,
+    2026120402,
+    2026120403
+  ],
+  "primary_candidate": "R_adam_reptile_context_free",
+  "parallel_warm_candidate": "W_warm_adam_reptile_context_free",
+  "source_adam": {
+    "lr": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0
+  },
+  "inner_steps": 20,
+  "pull_beta": 0.25,
+  "outer_updates": 200,
+  "warm_prefix": 140,
+  "batch_size": 8,
+  "source_rng_offsets": [
+    1000003,
+    2000003
+  ],
+  "target_rng": "seed + task*10000 + 777",
+  "source_query_indices": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "validation_support_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "validation_support_manifest_role": "adaptation_support",
+  "validation_query_allowed": false,
+  "validation_container_whole_sha_allowed": false,
+  "validation_initial_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "heldout_allowed": false,
+  "qualification_allowed": false,
+  "target_steps": 500,
+  "target_checkpoint": "last500",
+  "source_barrier": "all nine source last200 fsync and SHA receipts before any validation support load",
+  "continuation": {
+    "net_min": 6,
+    "per_seed_min": 0,
+    "strict_seed_wins_min": 2,
+    "per_task_min": -3,
+    "comparisons": [
+      "A_original",
+      "C_pooled_bc_context_free"
+    ],
+    "candidates": [
+      "R_adam_reptile_context_free",
+      "W_warm_adam_reptile_context_free"
+    ],
+    "heldout_auto_unlock": false
+  },
+  "budgets": {
+    "source_outer": 1800,
+    "source_bc_outer": 1020,
+    "source_reptile_outer": 780,
+    "source_inner": 78000,
+    "source_backward": 88200,
+    "source_forward": 88200,
+    "source_gradients_by_arm": {
+      "A_original": 0,
+      "C_pooled_bc_context_free": 6000,
+      "R_adam_reptile_context_free": 60000,
+      "W_warm_adam_reptile_context_free": 22200
+    },
+    "target_updates": 12000,
+    "target_forward": 12000,
+    "target_backward": 12000,
+    "spatial_readout": 200400,
+    "source_checkpoints": 9,
+    "target_checkpoints": 24,
+    "warm_prefix_matches": 420,
+    "episodes": 480,
+    "native_steps_max": 146400,
+    "validation_query_reads": 0,
+    "heldout_reads": 0,
+    "qualification_reads": 0,
+    "heldout_hashes": 0
+  },
+  "runtime": {
+    "physical_gpu": 0,
+    "dtype": "float32",
+    "TF32": false,
+    "AMP": false,
+    "deterministic": true,
+    "torch_threads": 1,
+    "interop_threads": 1,
+    "feature_cache_limit_bytes": 7516192768,
+    "RSS_limit_bytes": 8589934592,
+    "CUDA_allocated_limit_bytes": 8589934592,
+    "training_and_cache_wall_seconds_max": 7200,
+    "closed_loop_wall_seconds_max": 4800,
+    "CUDA_VISIBLE_DEVICES": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "MUJOCO_EGL_DEVICE_ID": "1",
+    "MUJOCO_GL": "egl",
+    "GPU_UUID": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "idle_memory_MiB_max": 512,
+    "idle_utilization_percent_max": 5,
+    "compute_processes_allowed": 0,
+    "timing_status": "blank_GPU0_timing_and_historical_outer200_informed_safe_wall_cap"
+  },
+  "output": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-validation-20261205-v1",
+  "checkpoints": "/data/zl202621/KECRL/checkpoints/libero-v3-adam-reptile-validation-20261205-v1"
+}

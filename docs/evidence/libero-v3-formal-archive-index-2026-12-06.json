@@ -1,0 +1,119 @@
+{
+  "schema_version": "libero_v3_formal_archive_index_v1",
+  "archive_date": "2026-12-06",
+  "path_base": "repository_root",
+  "state": "closed_audited_record",
+  "archive_policy": "explicit immutable allowlist; additions require a new versioned index",
+  "verification": {
+    "method": "SHA256 of explicit archived Markdown and JSON metadata, with audit/completion and binding cross-checks",
+    "model_weight_reads": 0,
+    "rgb_reads": 0,
+    "new_environment_steps": 0
+  },
+  "stages": {
+    "source": {
+      "artifact_pins": {
+        "results": {
+          "path": "docs/libero-v3-adam-reptile-results-2026-12-03.md",
+          "sha256": "0be8d0ea68b1b0a05aec9a2e1a8b51fcf3bc885e7351f0c36486395efd8aa64c"
+        },
+        "training_independent_audit": {
+          "path": "results/libero-v3-adam-reptile-20261203-v1/train/independent-audit.json",
+          "sha256": "9e0ea6f162f7d01d1a8fdb345dcde2d39bf544a4a3763594b14b748dcbb508c0"
+        },
+        "evaluation_independent_audit": {
+          "path": "results/libero-v3-adam-reptile-20261203-v1-eval/eval/independent-audit.json",
+          "sha256": "2dba5dc42c16096034f4472896401bdaffc3c0f35088c4aaa41815084c8efc65"
+        },
+        "evaluation_completion": {
+          "path": "results/libero-v3-adam-reptile-20261203-v1-eval/eval/completion.json",
+          "sha256": "ae3db067be04d030841a294fff8b0cc5fa7ad09a1f61649893c642aaf6bbe8a8"
+        }
+      },
+      "episodes": 480,
+      "audit_checks": 14702,
+      "successes": {
+        "A_original": 32,
+        "C_pooled_bc_context_free": 34,
+        "R_adam_reptile_context_free": 59,
+        "W_warm_adam_reptile_context_free": 54
+      },
+      "denominator_per_arm": 120,
+      "original_continuation_passed": true
+    },
+    "validation": {
+      "artifact_pins": {
+        "results": {
+          "path": "docs/libero-v3-adam-reptile-validation-results-2026-12-05.md",
+          "sha256": "b063792c9ad03357571517ac7b83f502e05e982a8af79b13f7500744a5a66293"
+        },
+        "training_independent_audit": {
+          "path": "results/libero-v3-adam-reptile-validation-20261205-v1/train/independent-audit.json",
+          "sha256": "4b7927bc703c078af9e6f80be322016b02f931e28479c2b5aa01ff3496b2eb92"
+        },
+        "evaluation_independent_audit": {
+          "path": "results/libero-v3-adam-reptile-validation-20261205-v1-eval/eval/independent-audit.json",
+          "sha256": "1c5cca4200d7cb4644e9f71dbcde71a393c3e093d6d594681e69a250aa382f44"
+        },
+        "evaluation_completion": {
+          "path": "results/libero-v3-adam-reptile-validation-20261205-v1-eval/eval/completion.json",
+          "sha256": "14548283f161729cdcf2ea2e798e38f30d859de5f6e88569fdd5059b2ea5ba68"
+        }
+      },
+      "episodes": 480,
+      "audit_checks": 14576,
+      "successes": {
+        "A_original": 61,
+        "C_pooled_bc_context_free": 71,
+        "R_adam_reptile_context_free": 96,
+        "W_warm_adam_reptile_context_free": 77
+      },
+      "denominator_per_arm": 120,
+      "original_continuation_passed": false
+    },
+    "held_out": {
+      "artifact_pins": {
+        "decision": {
+          "path": "docs/libero-v3-adam-reptile-heldout-decision-2026-12-06.md",
+          "sha256": "e3824bc3464a5829e4a8a206e6970a4d9b0083354f3de2f497bfb72be5659850"
+        },
+        "interruption": {
+          "path": "docs/libero-v3-adam-reptile-heldout-interruption-2026-12-06.md",
+          "sha256": "f0a1180f9cb0fecf6303ed5c90898377b1ba6db9e2fc30638d526ac178dd6c51"
+        },
+        "recovery": {
+          "path": "docs/libero-v3-adam-reptile-heldout-recovery-2026-12-06.md",
+          "sha256": "bddb9930e2ed891c3bb1391cb0a6cc56154e9b9ae0558026879b2ff964101344"
+        },
+        "results": {
+          "path": "docs/libero-v3-adam-reptile-heldout-results-2026-12-06.md",
+          "sha256": "64babb635adcb0a507ff1d58707251944d5fb300be087581102cb483a91bdf9b"
+        },
+        "training_independent_audit": {
+          "path": "results/libero-v3-adam-reptile-heldout-20261206-v1/train/independent-audit.json",
+          "sha256": "5a04ad9cc6238115765b0f4e592dbf0e397bc73c6489ff103895e8c40e77d381"
+        },
+        "evaluation_independent_audit": {
+          "path": "results/libero-v3-adam-reptile-heldout-20261206-v1-eval-recovery-v1/eval/independent-audit.json",
+          "sha256": "efedbfe4537341a10522994114b3a7902be997eb65fd3d0f06e3f63012976c30"
+        },
+        "evaluation_completion": {
+          "path": "results/libero-v3-adam-reptile-heldout-20261206-v1-eval-recovery-v1/eval/completion.json",
+          "sha256": "d8fda8bdbca9ba5d5bcd5f214dfef00ba8e86efaf04a65e3f8aa74131677d2a8"
+        }
+      },
+      "episodes": 540,
+      "audit_checks": 8245,
+      "successes": {
+        "A_original": 52,
+        "C_pooled_bc_context_free": 63,
+        "R_adam_reptile_context_free": 73
+      },
+      "denominator_per_arm": 180,
+      "original_validation_continuation_passed": false,
+      "execution_role": "one_time_post_validation_held_out",
+      "historical_episodes": 405,
+      "recovered_episodes": 135
+    }
+  }
+}

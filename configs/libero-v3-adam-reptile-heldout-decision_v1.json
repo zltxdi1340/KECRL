@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "status": "explicit_post_validation_terminal_exception",
+  "authorized_local_date": "2026-12-06",
+  "validation_completion": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-validation-20261205-v1-eval/eval/completion.json",
+    "sha256": "14548283f161729cdcf2ea2e798e38f30d859de5f6e88569fdd5059b2ea5ba68"
+  },
+  "validation_independent_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-validation-20261205-v1-eval/eval/independent-audit.json",
+    "sha256": "1c5cca4200d7cb4644e9f71dbcde71a393c3e093d6d594681e69a250aa382f44"
+  },
+  "original_validation_passed": false,
+  "original_validation_gate": {
+    "R_vs_C_seed_2026120402": -2
+  },
+  "candidate": "R_adam_reptile_context_free",
+  "comparators": [
+    "C_pooled_bc_context_free",
+    "A_original"
+  ],
+  "seeds": [
+    2026120401,
+    2026120402,
+    2026120403
+  ],
+  "tasks": [
+    5,
+    8,
+    9
+  ],
+  "initial_rows": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "authorization": "user approved one frozen held-out comparison after observing validation",
+  "include_all_outcomes": true,
+  "method_changes_allowed": false,
+  "seed_extension": false,
+  "qualification_authorized": false,
+  "retest_allowed": false,
+  "parameter_or_checkpoint_selection_allowed": false
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "stage": "cpu_training_audit_only",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-train-binding_v1.json",
+    "sha256": "d5fd25183313b7e3839501d30e74fb0695c41f8fd6a3c751f61bf69c4f6b162c"
+  },
+  "process": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-20261203-v1/train/process.json",
+    "sha256": "c44d0de3fe7c09a16a99417f746f9362c5d1aba355c253cd635771439897007f"
+  },
+  "training": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-adam-reptile-20261203-v1/train/training.json",
+    "sha256": "a67ce25e5f6763a52d9d8b0aae76c2a1134e6e11438e8a58b6368b9dda0a857f"
+  },
+  "prior_audit_console": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-adam-reptile-20261203-v1/train-real/audit.log",
+    "sha256": "647de28b5dd3720227d7386da595d869aa63b3373af005d474e3bb21908aa276"
+  },
+  "prior_stop": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-adam-reptile-20261203-v1/train-real/stopped.json",
+    "sha256": "23bd0abfbe2a92872215e61a10bdbcb960cfba409d8c12477c8e19f1c24a5cf2"
+  },
+  "executable": {
+    "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_adam_reptile_train_v2.py",
+    "sha256": "76367a4d10f5738e103e442f5d6a038fa00ac79bc6c35f82b2c3f15aea2c583e"
+  },
+  "correction": "verify enriched public declaration by path and SHA, and verify size separately",
+  "training_restarted": false,
+  "native_steps": 0,
+  "later_partitions_authorized": false
+}
