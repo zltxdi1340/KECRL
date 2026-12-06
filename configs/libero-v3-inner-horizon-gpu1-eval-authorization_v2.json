@@ -1,0 +1,16 @@
+{
+  "user_approved": true,
+  "instruction": "请检查 GPU1 空闲与 UUID 后，启动本轮 480 条完整闭环评估与独立 CPU 审计。",
+  "parent_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-binding_v1.json",
+    "sha256": "923549cc8f47d894fdb924bf4a7adde1b6070baf3dc823b96168384bb7ffee00"
+  },
+  "physical_gpu": 1,
+  "GPU_UUID": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+  "CUDA_VISIBLE_DEVICES": "1",
+  "logical_CUDA_device": "cuda:0",
+  "MUJOCO_EGL_DEVICE_ID": "0",
+  "scope": "source task0/task1 initial0..19; exact480; zero training and HDF5",
+  "no_automatic_retry": true,
+  "no_automatic_sealed_partition_unlock": true
+}

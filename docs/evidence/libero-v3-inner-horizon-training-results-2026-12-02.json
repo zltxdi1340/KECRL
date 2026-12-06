@@ -1,0 +1,300 @@
+{
+  "status": "complete_independently_audited_inner_horizon_training",
+  "date": "2026-12-02",
+  "at_UTC": "2026-12-02T03:34:55.655021+00:00",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-binding_v1.json",
+    "sha256": "0152c25b196da69c1b2d5a004e89ce25f680b27e3196e343dce621a58481397e"
+  },
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-science_v1.json",
+    "sha256": "e33c03a4cdf2f16966971edda020c48c64bc7a9e7f60e675d0a967b9ee7c1134"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-scientific-freeze_v1.json",
+    "sha256": "a7e2fa9444eb6b57d22cafc4c3f970a03203eebbe19df2668cc18e7c57ba76d1"
+  },
+  "preflight": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-training-preflight-20261202-v1/preflight.json",
+    "sha256": "e0670f6776c17a3f48677377aebe0132545dd73c325de3d4830c737b736b7c8f"
+  },
+  "pipeline": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-training-20261202-v1/pipeline.json",
+    "sha256": "460d44cb289544c90d81b78972e4892c79569e49084acb040d5b9e49d83838f6"
+  },
+  "completion": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/completion.json",
+    "sha256": "05e0d146a02eef6e82d17b1e3d3320f297de7207d92639f908412ba10d3e7790"
+  },
+  "training": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/training.json",
+    "sha256": "9ea13e09beee7db68da7f65c54b3bf4b4da3c9afd4e3aaef19d7b4041f63b4bc"
+  },
+  "process": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/process.json",
+    "sha256": "1237c32fed591e56f34b66be18986033d1085f7da41938fea7de6d87a53998ac"
+  },
+  "independent_audit": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/independent-audit.json",
+    "sha256": "ae447401866387fdc50f5e617d6c97d3ed78545830150e1c536592bdabd31d97"
+  },
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-training-results-2026-12-02.md",
+    "sha256": "a6f5aafb33bd0cc93f4f5cabd2733b765b8842f99b6d069f8a89783a8f4e0c2c"
+  },
+  "report_script": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-training-preflight-20261202-v1/record_completed_training.py",
+    "sha256": "84e47c734367acc774834a27c58a6b988e63aa1547168afb409daf712515f0d1"
+  },
+  "actual_operations": {
+    "generator_instances": 24,
+    "cache_models": 2,
+    "initial_tensor_sets": 6,
+    "source_outer": 3600,
+    "source_data_gradients": 48000,
+    "identity_pullbacks": 14400,
+    "source_inner": 28800,
+    "target_updates": 12000,
+    "target_backward": 12000,
+    "source_forward": 48000,
+    "target_forward": 12000,
+    "query_forward": 0,
+    "spatial_readout": 120000,
+    "cache_encoder": 1504,
+    "cache_image_rows": 119280,
+    "window_cache": 18,
+    "dataset_items": 5964,
+    "hdf5_opens": 36,
+    "hdf5_slices": 29820,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 18,
+    "target_checkpoints": 24,
+    "source_gradient_coordinates": 71958912000,
+    "identity_coordinates": 21587673600,
+    "source_inner_coordinates": 43175347200,
+    "source_outer_coordinates": 5396918400,
+    "target_update_coordinates": 17989728000,
+    "frozen_checks": 36070,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0,
+    "telemetry_tasks": 14400,
+    "telemetry_updates": 3600,
+    "telemetry_inner_support": 33600,
+    "telemetry_norms": 24000,
+    "telemetry_norm_coordinates": 35979456000,
+    "telemetry_support_clips": 28800,
+    "telemetry_outer_clips": 3600
+  },
+  "per_arm": {
+    "B1_fomaml_context_free": {
+      "source_updates": 1200,
+      "source_data_gradients": 9600,
+      "temporary_SGD": 4800
+    },
+    "B5_fomaml_context_free": {
+      "source_updates": 1200,
+      "source_data_gradients": 28800,
+      "temporary_SGD": 24000
+    },
+    "C_pooled_bc_context_free": {
+      "source_updates": 1200,
+      "source_data_gradients": 9600,
+      "temporary_SGD": 0
+    }
+  },
+  "checkpoints": [
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120101-B1_fomaml_context_free-last200.pt",
+      "sha256": "245b80dfa04a097d9657f6d355142b945a3872c75486130a8d5f7bcc44cb338e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120101-B5_fomaml_context_free-last200.pt",
+      "sha256": "8eb852a1c2f846f2e6a39d9879dea13324e18112fa2af7d3c237cbe918ea77e8"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120101-C_pooled_bc_context_free-last200.pt",
+      "sha256": "53018d735554ef6335824dbbc334be17018174e16ff5fda6e0e35d9014dc39d1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120102-B1_fomaml_context_free-last200.pt",
+      "sha256": "26914e99596f676b26cf2a3584b9b0a894e87376ff8a2c531e35bae637bdd943"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120102-B5_fomaml_context_free-last200.pt",
+      "sha256": "ee923ccc555befbebf01c177511ec285b6c2c183fd07f06e3e354b998cf11abb"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120102-C_pooled_bc_context_free-last200.pt",
+      "sha256": "ae9260f68ae5d009c99aa2682cc678c068f1e77cb8fb29353484506b4812d546"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120103-B1_fomaml_context_free-last200.pt",
+      "sha256": "2111153a421d77319f0c2742e026cd281e40afbf2e3ef258c5d8522f727ad403"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120103-B5_fomaml_context_free-last200.pt",
+      "sha256": "33cd30b3586c39955604a726a90335cf74ee32cf685c1de45270265b1647b74a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-0-2026120103-C_pooled_bc_context_free-last200.pt",
+      "sha256": "225ed794aac4fe8b571af49aea146408744d27acd39a1a1f08757600f5474951"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120101-B1_fomaml_context_free-last200.pt",
+      "sha256": "f4b8dad72d0bc55e0571aacdcf96186f12903d396dd4f3f585d7be1974665f7d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120101-B5_fomaml_context_free-last200.pt",
+      "sha256": "6a3047304fe8acecf6f89194e888fee69e8ec08f959e3c8310e27a96363aaefe"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120101-C_pooled_bc_context_free-last200.pt",
+      "sha256": "7bb2244e6ff16dc239bef5d5dfa669f1f03298acbbf848f6bcca279a86bd8038"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120102-B1_fomaml_context_free-last200.pt",
+      "sha256": "09fc169ebeb663ea51451c5f3d8434c27d474466f1be458fb4e700608af78b27"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120102-B5_fomaml_context_free-last200.pt",
+      "sha256": "be76719101fe3d9c49a443fcff4f8d7dafe2aa9ba3fbf72cc6d735242638959b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120102-C_pooled_bc_context_free-last200.pt",
+      "sha256": "b1f28144c15a47f8cd3ee611b01935cd07326934b38807f501f7bc3a76e32504"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120103-B1_fomaml_context_free-last200.pt",
+      "sha256": "5b32cc81962d3b74a00d78f56ce284c139613511ee34a6764de2151876898f38"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120103-B5_fomaml_context_free-last200.pt",
+      "sha256": "7f22fc1ceedda7463cb31e1601dc6a445f6e31ace1986aa18def9fde5e53b637"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/source-1-2026120103-C_pooled_bc_context_free-last200.pt",
+      "sha256": "85bf2105053686af26047a157ce6cee084342282b753564989879e750d18dc12"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-A_original-last500.pt",
+      "sha256": "3172411b18cce82cd4d4826e7a2593a44c731cc0108382c53923f3fdbd13b1fe"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-B1_fomaml_context_free-last500.pt",
+      "sha256": "40ba8688b716bb7c1794cb5a9174bc1df870f8bd5f8e2fce3fe57c81c515259f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-B5_fomaml_context_free-last500.pt",
+      "sha256": "d37b4c8b1ec32360f09159e04fec9d8db7aa2978206f5cde65b887e65a931ece"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-C_pooled_bc_context_free-last500.pt",
+      "sha256": "aa1cf80c040067f02adcdd69852a22e6ce087642b3c2e70576e35fc13d7a2b84"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-A_original-last500.pt",
+      "sha256": "8343b10949ca41c4eec777383d97141d741b9af828acea3622c6354d1f13c2b1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-B1_fomaml_context_free-last500.pt",
+      "sha256": "9388103ce7c689670c5575f1f3335bc9083487571d849b4c8a221625f8b37477"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-B5_fomaml_context_free-last500.pt",
+      "sha256": "f2d3eb182416e22e50609c412fcd0f15cfe4a4660d4c423b42ef71edfedc264e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-C_pooled_bc_context_free-last500.pt",
+      "sha256": "391a1d250da218f5d7b36eb28c6319b75e0f4fc528a4a3a9a94685435b3a8e61"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-A_original-last500.pt",
+      "sha256": "0938fecb54a92c382c537de88d0c37d6597989843b44f7ec453ce524a4191a06"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-B1_fomaml_context_free-last500.pt",
+      "sha256": "757d1cd806d7fd0b07d47b87cf9a8e7fe35323e4f7a9df81c8a9236d0f74a663"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-B5_fomaml_context_free-last500.pt",
+      "sha256": "b85a24c1e6b9c586d92526617d0c9195b96987ba3e9ff68321aa725e53d90fb0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-C_pooled_bc_context_free-last500.pt",
+      "sha256": "ecc1585c745981647155c65ca983a22537abb2a4f71b8d838da1dcc79cce66c6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-A_original-last500.pt",
+      "sha256": "57c65c014c8525862d91c9b041d351adefaadaf3e9e169d1670e28c35e61b83b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-B1_fomaml_context_free-last500.pt",
+      "sha256": "66602e53581962d907e1e1fb2fed01e9e27f0a590cca2cc7624075f6f158da0d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-B5_fomaml_context_free-last500.pt",
+      "sha256": "55e2c879e2b844a8ab0183802a403926d0179624668fbae75a2bab357b41b7e4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-C_pooled_bc_context_free-last500.pt",
+      "sha256": "652b5f6963b98efc1667327f85bd9a569f02dd31df7a33508b8340baa5d72336"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-A_original-last500.pt",
+      "sha256": "f090bd610506af359ab64df7198f373be1e5abd9ee351c7df3fe3a25405c8e48"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-B1_fomaml_context_free-last500.pt",
+      "sha256": "43f955bd1e4d28dbbee87471a1925f95a7f552b8000bfacf281a84180dbaf519"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-B5_fomaml_context_free-last500.pt",
+      "sha256": "d8598d4ab0723065ba83215747270d90b1d0af8364617af14a00cff3d4e00c1d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-C_pooled_bc_context_free-last500.pt",
+      "sha256": "e8ef36e495f742a1d5fabbe0e288974349e0e7cabc3d3dbc44fca86561645914"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-A_original-last500.pt",
+      "sha256": "a6705b39aeabaa9a66a5558d17214caf303c348dfef837a68c1316c474dd4b44"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-B1_fomaml_context_free-last500.pt",
+      "sha256": "0b20f3cbf0258a24b08ef86eb325db521813078f909a00a5f3ef4831a12d7c71"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-B5_fomaml_context_free-last500.pt",
+      "sha256": "e310e9b4875157f2b890d267d9330112fc2e8c15d319bfb89b901db457c7fa6e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-C_pooled_bc_context_free-last500.pt",
+      "sha256": "a1de0c6af961208f872d56cd70f2a4f6a725e8124e353cea5ee65f7ae2248de0"
+    }
+  ],
+  "initializations_verified": 24,
+  "independent_checks": 776212,
+  "training_seconds": 3409.295219825006,
+  "audit_seconds": 13.049570986993785,
+  "source_endpoints": 18,
+  "target_endpoints": 24,
+  "policy_parameters": 1499144,
+  "context_generator_parameters": 0,
+  "probe_query_role_reads": 0,
+  "initial_reads": 0,
+  "native_steps": 0,
+  "validation_reads": 0,
+  "heldout_reads": 0,
+  "qualification_reads": 0,
+  "reserved_final_reads": 0,
+  "retry": false,
+  "evaluation_executed": false,
+  "evaluation_bound": false,
+  "active_SPT_updated": false,
+  "Knowledge_updated": false,
+  "Module_registered": false,
+  "closed_loop_benefit_claimed": false
+}

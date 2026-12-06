@@ -1,0 +1,21 @@
+{
+  "protocol_id": "crafter_knowledge_formal_development_v1",
+  "role": "development",
+  "parameter_updates": 0,
+  "device": "cpu",
+  "threads": 1,
+  "root_seeds": [2026120211, 2026120212, 2026120213, 2026120214, 2026120215],
+  "formal_scientific_freeze": false,
+  "initialization_payload_access": false,
+  "confirmation_payload_access": false,
+  "final_downstream_payload_access": false,
+  "probe_limits": {"construct": 64, "reset": 64, "controlled_rebuild": 64, "env_step": 1280, "clone": 1280, "probe": 64},
+  "task_limits": {"construct": 45, "reset": 45, "controlled_rebuild": 45, "env_step": 585, "clone": 0, "probe": 0},
+  "wall_seconds_cap": 600,
+  "navigation_step_deadlines_including_initial_noop": [9, 13, 17],
+  "probe_init_calibration_contexts": 13,
+  "diagnostic_endpoint": "paired wood1-view minus wood2-view success and wood2 minus wood1 steps consumed with failures right-censored at deadline",
+  "diagnostic_acceptance": "all probes have role-specific physical verdicts, blind success below ceiling, both success and measured delay vary across deadline/layout strata",
+  "formal_power_inputs": {"two_sided_alpha": 0.05, "target_power": 0.8, "minimum_relevant_coverage_difference": 0.2, "bounded_root_difference_variance_upper": 1.0},
+  "retry_allowed": false
+}

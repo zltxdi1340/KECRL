@@ -1,0 +1,1022 @@
+{
+  "schema_version": "crafter_formal_archive_index_v3",
+  "status": "crafter_formal_audit_and_score_complete",
+  "local_date": "2026-12-05",
+  "n_root_streams": 30,
+  "shard_counts": [
+    8,
+    8,
+    7,
+    7
+  ],
+  "scientific_unit": "root_stream_paired_four_arms",
+  "artifact_pins": {
+    "analysis": {
+      "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_analysis_v2.json",
+      "sha256": "03a8d770acd06c62fac13244ab32e8084e64e92bc0f2833475ceeccfe7c23fc4"
+    },
+    "final_seal": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final-seal.json",
+      "sha256": "ad45ab0f5f0339d7642138ddbf0ecf164808b070bd82000bb5542eeacf19141a"
+    },
+    "interruption": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/final-stage-interruption-v2.json",
+      "sha256": "99eaeb40c7e6d108c3b233e527d0b30d737a388cd13525659422b542c0ffa607"
+    },
+    "knowledge_seal": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge-seal.json",
+      "sha256": "c906c72b90f1847d431021c404dc892618861ae3043d5afb01c6f012d7b86003"
+    },
+    "manifest_commitments": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/manifests/commitments.json",
+      "sha256": "2ccac34db264d281012b2f25b80c8a60ed1a41cf0d338598c7a3c38d4c44f9a9"
+    },
+    "original_execution_binding": {
+      "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_execution_binding_v2.json",
+      "sha256": "643c544b3fa27e4d6dc0fbeac89992f168d34e9e1e86b3b08d2ea8db942742ae"
+    },
+    "recovery_binding": {
+      "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_final_recovery_binding_v3.json",
+      "sha256": "1bbc1efc524f8000e744c886661a37a1725bdc14508f2c6551cfccc19dae541b"
+    },
+    "recovery_completion": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/recovery-completion.json",
+      "sha256": "a692aef59b0af90ada6b255685ac139695ac2eaaf969575f3f8b47dd3993b199"
+    },
+    "recovery_started": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/recovery-started.json",
+      "sha256": "4ffe4c058b004d8e619a0ce16fa65ff963fdb8334bc758f98f64aafdd97b57fb"
+    },
+    "score_permit": {
+      "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_score_permit_v3.json",
+      "sha256": "562fc2f0eb9b0d4969ccfce4b48b10a2fe538aa5d21efb4fc07be42a26c46a7f"
+    },
+    "scorer": {
+      "path": "/data/zl202621/KECRL/experiments/audit_and_score_crafter_formal_v2.py",
+      "sha256": "215cf2f4df1950785971e7cb872899bf4bb0ebd87ff86be5c8cbd0b2c8b2af8d"
+    },
+    "source_closure": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-synthetic-20261203/source-closure.json",
+      "sha256": "ec9364f3321cde84f2c09b8f3e2d15b8688fc39e682c95d426c5c6df346fdbdb"
+    },
+    "score_stage_registry": {
+      "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_score_stage_registry_v3.json",
+      "sha256": "d898a5d4b185061550129492c63224b46d37a019e2eb5c94828b682a0f7c869e"
+    },
+    "independent_score_report": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/independent-score-recovery-v3.json",
+      "sha256": "384f154af2bc5cb98f146cb60b4ce7d392312dc26ef204d4125b011cc043bd7d"
+    },
+    "independent_knowledge_audit": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/knowledge-stage-audit-v2.json",
+      "sha256": "4c1faa867edbba70d4c6714eab86591899fcebcecd43ce55c7f30d3e3f993e57"
+    },
+    "knowledge_stage_inventory": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/knowledge-stage-artifact-inventory-v2.json",
+      "sha256": "d4b70c5a2cea76255844d02ad79337bd320d963415eaea949cefccd170ce0c13"
+    },
+    "score_launch": {
+      "path": "/data/zl202621/KECRL/logs/crafter-knowledge-formal-score-run-20261205-v3/launch.json",
+      "sha256": "23f312a43c7f51ad1c543baa32b8be81839a5ce4a443ee3eb2acb50e5131e216"
+    },
+    "score_completion": {
+      "path": "/data/zl202621/KECRL/logs/crafter-knowledge-formal-score-run-20261205-v3/completion.json",
+      "sha256": "30c2d7f525a3b6e563d1261035e59e4bb39583a476822bf16f226f1ce856eaaf"
+    },
+    "score_stdout": {
+      "path": "/data/zl202621/KECRL/logs/crafter-knowledge-formal-score-run-20261205-v3/score.log",
+      "sha256": "1ea2362e269eba751bdc6b5b7f67462c256a3bb98e4adada4d2bfd7a4091d4ff"
+    }
+  },
+  "scientific_root_archives": {
+    "knowledge": [
+      {
+        "root_seed": 2026120301,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120301/receipt.json",
+          "sha256": "37094675abd7935e81bc542a00065d768b14a95671c29299f4ab5875a0d30f9c"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120301/index.json",
+          "sha256": "a3ac061cea987de0c445156dc2315c7f848440ad8c1e51903d2a7a03611400e4"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120302,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120302/receipt.json",
+          "sha256": "9ffef969a5c8df326d6dce8acc90c546f0d79ea7d259226d9ebe9f8993ec7fb8"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120302/index.json",
+          "sha256": "dfe58af64701c5f2265d89bc66c698993615dc5ede80dc6083a234a2f8739a73"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120303,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120303/receipt.json",
+          "sha256": "2a20b2b1aebd6d974281d2ad80170c21d65c293d517688f573d2587eefcaf962"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120303/index.json",
+          "sha256": "3c211d0794310a010b05f20902722e2204f38c4a9c3c31ee42b21786d494968e"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120304,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120304/receipt.json",
+          "sha256": "21087465067fa52cfd7ad1a45b4fa23d4f0ff029b25f2ed66b28c8c08cd724d3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120304/index.json",
+          "sha256": "1401d8b9e235036a6cfcfe5d1ae2fe97290bc4380eed85cae636e3dfa527da8a"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120305,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120305/receipt.json",
+          "sha256": "5f5c4f9d5df06f9033e2f42cc9bc062f326f4433ccd0156af7f648b53fd5309a"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120305/index.json",
+          "sha256": "b0559842de7b3b906467a3416f25b293540f53e2fcd9311ce3687a67b976052d"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120306,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120306/receipt.json",
+          "sha256": "35cda7cbd811ff75602a471e0ddb6b6f3737e22456a2e56eeb426b2059f17963"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120306/index.json",
+          "sha256": "a5c7133108cf103d5b2222a24034c9b4b7bd90647c224fee3ece093444118225"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120307,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120307/receipt.json",
+          "sha256": "375fce8fe01f34cbe1b530e91e18d0fffc8f353ab902484f6a13a158bd61b56d"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120307/index.json",
+          "sha256": "57556ae8376a1b82e23d86c36c559a9e23b9fb6ea5f918297a32b0fc82187c89"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120308,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120308/receipt.json",
+          "sha256": "6612ba3e3aadd3a53fc86dcfd9a27ea0aec438d693d2d5383c5fd91acbe64e1a"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120308/index.json",
+          "sha256": "53679b28d989daa3c644d9750858b6337b07fe489e8081decadcfe57bd841bfd"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120309,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120309/receipt.json",
+          "sha256": "9aeda4a674d8b3cf5270b805f287010acba5d46d183ca9472223b1c023515d27"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120309/index.json",
+          "sha256": "bb5630b7db3cdc371201cfe7c0ab28fd0b08e12320a2fd8f5c389d26f9c1b9b1"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120310,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120310/receipt.json",
+          "sha256": "83a644a58e26d001a45330aa0a28462abfa4fb143033f2fe4ebfc904d0cc5b7c"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120310/index.json",
+          "sha256": "3080e8d55ffecba7c0f832a280b64ca76790fa6bf7dbabf58d883198eb498b3f"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120311,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120311/receipt.json",
+          "sha256": "971d87972942f69f0c185cbb5485179fa5f1eafe370b7aea6291710ffb76e47f"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120311/index.json",
+          "sha256": "d2c4fee5505fd2b5d8b735e79697fcfa350b8f5f0580f26cf17f466e8ed0d9b2"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120312,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120312/receipt.json",
+          "sha256": "d7e28c5757adde19c8fe8ec8e3e5172eecef210e9d5173d1e5fffdac4450b1cd"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120312/index.json",
+          "sha256": "1a380055f7df6345a8d8232d61fd1c0897e4d060a5e950e0ee60743aac529bc8"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120313,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120313/receipt.json",
+          "sha256": "d3b1166eb63aadc48a3e5049d929836158465260bcad6572a55e398e0385070e"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120313/index.json",
+          "sha256": "67f4a35f7c6ee7aee50d62371f272029cddcad2b8a2a555ac2e3375d3f53b8cb"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120314,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120314/receipt.json",
+          "sha256": "3fc4dbeb476838a39e1b36100b5617ff173f665f930e5795134b98aebc887d4d"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120314/index.json",
+          "sha256": "f6865eff559fecfd6cbf4b3acdd414da0ebc2223892a96929c8698d2f976b8fa"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120315,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120315/receipt.json",
+          "sha256": "c715defdcf754fe84b4c2282862b5626992e6652dc060091f3ae54ceea8aa731"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120315/index.json",
+          "sha256": "ebe038c457b0961c1fb88df68f2021be7eedd1f1c7fe1dbf0bf083f6ef14da80"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120316,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120316/receipt.json",
+          "sha256": "99fe441d59e821b3781f830f7bae4f870e5d05781a794b8565f7dd23940d7e33"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120316/index.json",
+          "sha256": "29572addde4ab5ccb0ec4c883275d42093c169ff610a098059ebaa71b4549e19"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120317,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120317/receipt.json",
+          "sha256": "c08241f04324d812b13329c1482489cf8235bcc31e36684e4dd58b5210f026d6"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120317/index.json",
+          "sha256": "df3159d417345bd73a4dc7e4cf74a7fa8e3e3f799f2e359f55974829a90c77fa"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120318,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120318/receipt.json",
+          "sha256": "3cdc0b5f213f3f536d132ccaca3961c2cf3cd59e7b28f045c26457603f6c0612"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120318/index.json",
+          "sha256": "b0f7bd7ef8fbef8228868061d60054d392cefa869d170acf11e6fc0479b54b0a"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120319,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120319/receipt.json",
+          "sha256": "609b1ff9fdbb3a1f68087a84511c2cf3789d4092ef4a09a8b87612c800d10b7b"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120319/index.json",
+          "sha256": "ee91e75e341f31e790a95f31f84678e848fee95a415c82b31d6a6d1a0abc7418"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120320,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120320/receipt.json",
+          "sha256": "e7ba32d2c03f3edf4ada6136fe84047c9c76aaafbd88239370fb60ab990361f3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120320/index.json",
+          "sha256": "9e13b764213fbde8e832cb4d1a97df3f24d198ed4d2adaeb699b1d25e0625e6d"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120321,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120321/receipt.json",
+          "sha256": "17209a8be19d4533cb6ffec67d851c483da71e436c75b96df029b6afedbacbb1"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120321/index.json",
+          "sha256": "3a3bd1a4d1b331132e7830c1622143ec961b3519a290175aecd1a3911681fa94"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120322,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120322/receipt.json",
+          "sha256": "a4ad2db399e927dc85d2e1002fd16073065a3c6f3b61b661714081be364f1fec"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120322/index.json",
+          "sha256": "5ed671ed3c6aead886f862eafe6bdffdca7189b8b2d4054f888f69ac01fea7ac"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120323,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120323/receipt.json",
+          "sha256": "372f747347563b502ba23d2e6c71c385a3abf8a70c39bef9a143e0e4f08ba8ad"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120323/index.json",
+          "sha256": "e9923fc7af0c928f4098f0a9af54b027d8c4409ccda4366de6265cd2668544bb"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120324,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120324/receipt.json",
+          "sha256": "16a94eef6ce8891b9d2ba8ee07e10ccb4c0d8f18e0a2608d2410b3b42516d9e7"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120324/index.json",
+          "sha256": "531ef36d04cd4d37ee2f23844331ec24475e351784e38d343336417d25344454"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120325,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120325/receipt.json",
+          "sha256": "e150d68b45d4a8ce92bb4d479c49cd5793a6e1c2cfe555acde6e1b2ade59d55d"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120325/index.json",
+          "sha256": "6db3b94405f19e2cec00eedb451d86d55a909ebade193199c03fd5a3eb70f18f"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120326,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120326/receipt.json",
+          "sha256": "2303992ddb8c45d1474ffadb790660ca5d6586d4a943c3d88bad6e2900a3237a"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120326/index.json",
+          "sha256": "afba36f79f660cf38fb23d93b4ce3bdba444fe44246d3db66af721fd1c82432c"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120327,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120327/receipt.json",
+          "sha256": "25ddc63287d0d3bdac40800fe77c4b464b7e4eabf3ef8901b9f82018fbe6c061"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120327/index.json",
+          "sha256": "239ea346e9488ce25e678387c090b2ac0388ac2da20b4204efcf7dea381ffee5"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120328,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120328/receipt.json",
+          "sha256": "4d97397d45e048505397a689be3eb97306877664b1498aaf5e893e416a101d2b"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120328/index.json",
+          "sha256": "cca000c156329135ff920cca04f8121bedde4d16414351202d250e3b1f67f2f4"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120329,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120329/receipt.json",
+          "sha256": "f1c31a655512b1b7465a7769e273d3f71ce020c1c3cfd87440c4e23762350c33"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120329/index.json",
+          "sha256": "d7ad2a3b9463da6519c1e858943473a93846b5352f86f4d3b7dae774b71fadb6"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120330,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120330/receipt.json",
+          "sha256": "0036afd62c3032f6122450527bb2cfd36770520071d2c1088cfed1bd110bac59"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/knowledge/2026120330/index.json",
+          "sha256": "0c06e4cb0d314c7260947a19b77e7cab18a1bc3f66795c496fe89a45b505d237"
+        },
+        "index_entries": 3625,
+        "status": "sealed"
+      }
+    ],
+    "final": [
+      {
+        "root_seed": 2026120301,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120301/receipt.json",
+          "sha256": "5cd24bb5f610aac6a8c8f21bf77cbc2b646f1110ff3d0e6d0ad1c444eea72d35"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120301/index.json",
+          "sha256": "7dca06646fb754b063aa6afb1def55d83b870c1b56850bee86470b5a9a0a952f"
+        },
+        "index_entries": 706,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120302,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120302/receipt.json",
+          "sha256": "802a493c4200cfdc8d7f7e105e94e3cc5b2b8cf3c16d4e3ca8da852e3765228d"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120302/index.json",
+          "sha256": "4789b94db3d01cc903057550420b34bc229d759caefdfb318d9240cdfab4a8e5"
+        },
+        "index_entries": 696,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120303,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120303/receipt.json",
+          "sha256": "0b4dd17720eb3996cc970121ec697e492a70b4566cd9231afa8d9733bd1e7e31"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120303/index.json",
+          "sha256": "d03be3e9c5627871d59332b318669f9273e3b487669b04db52fa3b7f815d3930"
+        },
+        "index_entries": 700,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120304,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120304/receipt.json",
+          "sha256": "ada18d9c76446f904aeb40d8b62122fca65f37ce4ebc5a9125d46d20854236b8"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120304/index.json",
+          "sha256": "2c8d80a2e130eee8bb07456d93b570e9f2d0474a3f288f02fda42b3fdc0f2529"
+        },
+        "index_entries": 698,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120305,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120305/receipt.json",
+          "sha256": "d2a70411c7c00a15ab16fdde4f84ca379c5b6d8c270834a9e4b8b4261e6284e3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120305/index.json",
+          "sha256": "fa4adbf6aec4fe4e1ca5ffbdf37f0cbdc2e83d20df6f490ca7ad3b45cd513e09"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120306,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120306/receipt.json",
+          "sha256": "3c998ee3a129956774b61100ea1e4a35c8e2cb8ec3cae893b5f81312af2068e3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120306/index.json",
+          "sha256": "44f2a2a1b757e780fedc5d3cad26515d9025856b6cc88977593078f5bbf3621a"
+        },
+        "index_entries": 694,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120307,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120307/receipt.json",
+          "sha256": "4ff5db9aad42026e1d5fd32c5707d9fabf60849ad5c939e493957a0eeeab95f1"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120307/index.json",
+          "sha256": "d66e658dc869f01ddf564fe994d05c78cfd6d449399fff24c82f00f1d3b806ae"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120308,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120308/receipt.json",
+          "sha256": "1cb87624396b468194abe0e025383d241f1feb6625032606061fbd6ff5d0986e"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120308/index.json",
+          "sha256": "47092052021bc2c3ee9fc152b004ba376ea1eeb3aee4d352308b4fc20a7b1c1e"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120309,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120309/receipt.json",
+          "sha256": "7f13a7b16ed3691f983dd92cc1ba2c3a487b575acaf03809926e1a143f44ce3c"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120309/index.json",
+          "sha256": "3b994263c32d41b4e432a994bc0e996e5b3a68443a9a2dc2b8f5f9c90e0db542"
+        },
+        "index_entries": 706,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120310,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120310/receipt.json",
+          "sha256": "0c821b064db5c46991074c3ff32d18917574c06ea321b51d14b46a2f6007e487"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120310/index.json",
+          "sha256": "f95dd5dd8153ab2cb18146d33142e3f8ea536c664e935f093038bd1f158d7d3a"
+        },
+        "index_entries": 696,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120311,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120311/receipt.json",
+          "sha256": "0bab6b35bf9fd663479337043d8c2453951bd557c02d46879acdd5aa80c172df"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120311/index.json",
+          "sha256": "e826ff8da5123a5f08b102933a2fdd1031cee88c3d3128f1aca65a202f209d12"
+        },
+        "index_entries": 700,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120312,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120312/receipt.json",
+          "sha256": "5c00d1b52cf15e1c32a3f923d14b9c13db5525f46fd47641c5d41d090da63ab4"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120312/index.json",
+          "sha256": "7c82e652e100974d5537b608b6269f8a37ed00c61cecd38451b379fd2cf3d2f2"
+        },
+        "index_entries": 698,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120313,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120313/receipt.json",
+          "sha256": "38c80c8ad64e1adcf35dcda538127172d0cb4b650872134713bef3b4110449e2"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120313/index.json",
+          "sha256": "cd46c472324eb0bb2702954b3bcdcd7b6341eb13a3783d57436fcb3eb29ac2d3"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120314,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120314/receipt.json",
+          "sha256": "a24c2d21d539013098b75daad3d5c6e6d5d44c0065e0bbb730f14318bf695a69"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120314/index.json",
+          "sha256": "08207b0aba39bd8adf8a05e77d77b198af266a362709f10737a3ccc30fd82197"
+        },
+        "index_entries": 694,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120315,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120315/receipt.json",
+          "sha256": "370078621606698a94484c6d010c618c103d3309beb2f350ce21118c0778dddf"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120315/index.json",
+          "sha256": "08bca7f9979ef6bed4d54a85188021ec108eef40fb91f2729196154728b6da5b"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120316,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120316/receipt.json",
+          "sha256": "4355b78001beb832005e4ea8315c71e1b534e06cf68e2f5bf0cd060e0b473fdc"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120316/index.json",
+          "sha256": "2aa0d302c47f53c564cd5fc08c18b19b8d9697ac8267c423715329dc04cd636e"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120317,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120317/receipt.json",
+          "sha256": "767e39571ce942d71e245fcf8be90bec90758d88d0169ed657e2dd89d14821e3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120317/index.json",
+          "sha256": "818913d3e120e2f585434c36a399316a02d66884d4d68fc1b46a6b004e3fedeb"
+        },
+        "index_entries": 706,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120318,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120318/receipt.json",
+          "sha256": "7aeb650f0504ec0b9596e0b1135ae350fa5bdd5794e54a43fdbd4dd445af7ff5"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120318/index.json",
+          "sha256": "92c7d01837e8fe9ec11e1c31097f52c486c9ad2a120f8a434dffdcd28f503280"
+        },
+        "index_entries": 696,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120319,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120319/receipt.json",
+          "sha256": "9e9ff6de7e11c8be28c12b64b54277653178ee2b068c24f42e3fe10fe9c361d3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120319/index.json",
+          "sha256": "78a2cb6bcaba70780e2bb0f55603885570de5cc055fd5d407cf4c2ae5b592a80"
+        },
+        "index_entries": 700,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120320,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120320/receipt.json",
+          "sha256": "a5e131c498adec5411a92d6386aa8cbb7f27cc6e549cab5f48c2085a4cbad05f"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120320/index.json",
+          "sha256": "78b1442072eb630ab706dafae65e31412183a6c3f60c2d14f06fd435740bbbd7"
+        },
+        "index_entries": 698,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120321,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120321/receipt.json",
+          "sha256": "49286bc9ed1bffc5c515a973a4aa41129938a66a9da7c7af7ca7c095632483a3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120321/index.json",
+          "sha256": "ff4af354aeca7243f4ff6b2138a608c1b31acd02eea3dc4ec29e49c578711b58"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120322,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120322/receipt.json",
+          "sha256": "a0a23ca21b8726bc994881899fa61da4ceafbfe91ba153457bfa4dafeafc9e16"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120322/index.json",
+          "sha256": "436179ebb1f75d075823a135dbb6617e1ce4f5c95071520857a30770d574598a"
+        },
+        "index_entries": 694,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120323,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120323/receipt.json",
+          "sha256": "de4c6e2805e98d6d6bb076e471b208c26b574615f7c7d2ca0504417e77be2558"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120323/index.json",
+          "sha256": "f95298bb986ef4db5ad2a1246db0ad12198a801f821ba2f4841dde9f03aa4ae7"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120324,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120324/receipt.json",
+          "sha256": "cf92c5e47acc43d0de7388bcf09094027ca7d2086cacf8cb8d549dc5d2a2c69e"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120324/index.json",
+          "sha256": "5d8d03eea1e19aaa724c4b55bf4f0d9903c049162b4727ab09a7d1d0f3176c0d"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120325,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120325/receipt.json",
+          "sha256": "ca22550389d6c22095b35bd3612d6626c79ca06551208f017b35b9c9b9a8797e"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120325/index.json",
+          "sha256": "b9e72da6cb2c4f6d93363a05943b286ee5e18648f50e734ac38b6a6175308afa"
+        },
+        "index_entries": 706,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120326,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120326/receipt.json",
+          "sha256": "0f9b7d4f3904f480f7a719d0e54e38b643b83b583d4ae0dd1b64deb7965dbbb6"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120326/index.json",
+          "sha256": "f307d9ba6e0ded6bc5cfdd6a6bd337f6984be7043cf1ba9af986345f1bec9858"
+        },
+        "index_entries": 696,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120327,
+        "shard": 2,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120327/receipt.json",
+          "sha256": "17d041905591e22f1643944591e615fdae4f358c802b322b007b1f877c0dadee"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120327/index.json",
+          "sha256": "d8e7671927547dee705a5ba3ca966991f1ea6e10e6f9d14e0dd0eb33a6f82095"
+        },
+        "index_entries": 700,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120328,
+        "shard": 3,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120328/receipt.json",
+          "sha256": "d1b63aeb5be0ff13624fcc84b26e040e982a41ad636b147bf534b14cd70632f3"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120328/index.json",
+          "sha256": "6fef053139f42065006e3f7114c5ccc0a57e4efe1c267a3ec0964dc09fcd58fa"
+        },
+        "index_entries": 698,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120329,
+        "shard": 0,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120329/receipt.json",
+          "sha256": "e17a079ce73a62270abfe9617ba508cde0c82828d8a447629b7f151d3cdc9502"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120329/index.json",
+          "sha256": "fb5b59ea9e625ba28a3774d7b07a387fa671f2bf95244ae533f695f0f6757d2f"
+        },
+        "index_entries": 702,
+        "status": "sealed"
+      },
+      {
+        "root_seed": 2026120330,
+        "shard": 1,
+        "receipt": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120330/receipt.json",
+          "sha256": "81104db8cd94b74ce7153a33da59bfa7bc746fbf5cea51d7294112e78961078f"
+        },
+        "artifact_index": {
+          "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run-recovery-v3/final/2026120330/index.json",
+          "sha256": "e4f3dc2d05ccf44bb5c6a48ad07f7d23f360cd77ed3e2cd8a8e1b6eecd2d41f3"
+        },
+        "index_entries": 694,
+        "status": "sealed"
+      }
+    ]
+  },
+  "interrupted_archive": {
+    "root_directory": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/run/final",
+    "index": {
+      "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-v2-native-20261203/final-stage-interruption-v2.json",
+      "sha256": "99eaeb40c7e6d108c3b233e527d0b30d737a388cd13525659422b542c0ffa607"
+    },
+    "verified_files": 240,
+    "included_in_scoring": false
+  },
+  "geometric_preflight_replay_sha256": "d4e4bbc62133b69b00000271db5dda48a31cca27f4b7c862c1f4a2ab4d52dc61",
+  "cost_ledgers": {
+    "knowledge": {
+      "clone": 79560,
+      "construct": 8970,
+      "controlled_rebuild": 8970,
+      "env_step": 93600,
+      "internal_construct_world_reset": 8970,
+      "internal_controlled_rebuild_world_reset": 8970,
+      "internal_reset_world_reset": 8970,
+      "probe": 4290,
+      "reset": 8970
+    },
+    "final": {
+      "construct": 1800,
+      "controlled_rebuild": 1800,
+      "env_step": 20696,
+      "internal_construct_world_reset": 1800,
+      "internal_controlled_rebuild_world_reset": 1800,
+      "internal_reset_world_reset": 1800,
+      "reset": 1800
+    },
+    "scientific": {
+      "clone": 79560,
+      "construct": 10770,
+      "controlled_rebuild": 10770,
+      "env_step": 114296,
+      "internal_construct_world_reset": 10770,
+      "internal_controlled_rebuild_world_reset": 10770,
+      "internal_reset_world_reset": 10770,
+      "probe": 4290,
+      "reset": 10770
+    },
+    "interrupted_attempts": {
+      "construct": 28,
+      "controlled_rebuild": 28,
+      "env_step": 227,
+      "reset": 28
+    },
+    "interrupted_confirmed": {
+      "construct": 28,
+      "controlled_rebuild": 28,
+      "env_step": 225,
+      "reset": 28
+    },
+    "final_operational": {
+      "construct": 1828,
+      "controlled_rebuild": 1828,
+      "env_step": 20923,
+      "reset": 1828
+    },
+    "operational": {
+      "clone": 79560,
+      "construct": 10798,
+      "controlled_rebuild": 10798,
+      "env_step": 114523,
+      "internal_construct_world_reset": 10798,
+      "internal_controlled_rebuild_world_reset": 10798,
+      "internal_reset_world_reset": 10798,
+      "probe": 4290,
+      "reset": 10798
+    }
+  },
+  "scoring": {
+    "started_utc": "2026-12-05T09:29:56.652459+00:00",
+    "completed_utc": "2026-12-05T09:35:26.116701+00:00",
+    "audit_wall_seconds": 329.2116429779999,
+    "process_wall_seconds": 329.4646052709977,
+    "audit_wall_seconds_cap": 1800,
+    "device": "cpu",
+    "threads": 1,
+    "native_env_constructions": 0,
+    "native_env_steps": 0,
+    "parameter_updates": 0,
+    "model_or_api_calls": 0
+  }
+}

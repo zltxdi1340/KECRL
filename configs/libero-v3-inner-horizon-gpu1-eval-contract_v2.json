@@ -1,0 +1,196 @@
+{
+  "kind": "inner_horizon480_gpu1_revision",
+  "version": 2,
+  "parent_evaluation_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-binding_v1.json",
+    "sha256": "923549cc8f47d894fdb924bf4a7adde1b6070baf3dc823b96168384bb7ffee00"
+  },
+  "parent_config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-evaluation_v1.json",
+    "sha256": "973fed300e52b0371013698b7ca72185c593661be84edba51e723a0a6dc770c1"
+  },
+  "lineage": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-lineage_v1.json",
+    "sha256": "e4f809cb120c49e81d7ed55b56117fd6d28d391589c4117aef4e6ec8614d31ec"
+  },
+  "target_checkpoints": [
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-A_original-last500.pt",
+      "sha256": "3172411b18cce82cd4d4826e7a2593a44c731cc0108382c53923f3fdbd13b1fe"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-B1_fomaml_context_free-last500.pt",
+      "sha256": "40ba8688b716bb7c1794cb5a9174bc1df870f8bd5f8e2fce3fe57c81c515259f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-B5_fomaml_context_free-last500.pt",
+      "sha256": "d37b4c8b1ec32360f09159e04fec9d8db7aa2978206f5cde65b887e65a931ece"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-C_pooled_bc_context_free-last500.pt",
+      "sha256": "aa1cf80c040067f02adcdd69852a22e6ce087642b3c2e70576e35fc13d7a2b84"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-A_original-last500.pt",
+      "sha256": "8343b10949ca41c4eec777383d97141d741b9af828acea3622c6354d1f13c2b1"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-B1_fomaml_context_free-last500.pt",
+      "sha256": "9388103ce7c689670c5575f1f3335bc9083487571d849b4c8a221625f8b37477"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-B5_fomaml_context_free-last500.pt",
+      "sha256": "f2d3eb182416e22e50609c412fcd0f15cfe4a4660d4c423b42ef71edfedc264e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-C_pooled_bc_context_free-last500.pt",
+      "sha256": "391a1d250da218f5d7b36eb28c6319b75e0f4fc528a4a3a9a94685435b3a8e61"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-A_original-last500.pt",
+      "sha256": "0938fecb54a92c382c537de88d0c37d6597989843b44f7ec453ce524a4191a06"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-B1_fomaml_context_free-last500.pt",
+      "sha256": "757d1cd806d7fd0b07d47b87cf9a8e7fe35323e4f7a9df81c8a9236d0f74a663"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-B5_fomaml_context_free-last500.pt",
+      "sha256": "b85a24c1e6b9c586d92526617d0c9195b96987ba3e9ff68321aa725e53d90fb0"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-C_pooled_bc_context_free-last500.pt",
+      "sha256": "ecc1585c745981647155c65ca983a22537abb2a4f71b8d838da1dcc79cce66c6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-A_original-last500.pt",
+      "sha256": "57c65c014c8525862d91c9b041d351adefaadaf3e9e169d1670e28c35e61b83b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-B1_fomaml_context_free-last500.pt",
+      "sha256": "66602e53581962d907e1e1fb2fed01e9e27f0a590cca2cc7624075f6f158da0d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-B5_fomaml_context_free-last500.pt",
+      "sha256": "55e2c879e2b844a8ab0183802a403926d0179624668fbae75a2bab357b41b7e4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-C_pooled_bc_context_free-last500.pt",
+      "sha256": "652b5f6963b98efc1667327f85bd9a569f02dd31df7a33508b8340baa5d72336"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-A_original-last500.pt",
+      "sha256": "f090bd610506af359ab64df7198f373be1e5abd9ee351c7df3fe3a25405c8e48"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-B1_fomaml_context_free-last500.pt",
+      "sha256": "43f955bd1e4d28dbbee87471a1925f95a7f552b8000bfacf281a84180dbaf519"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-B5_fomaml_context_free-last500.pt",
+      "sha256": "d8598d4ab0723065ba83215747270d90b1d0af8364617af14a00cff3d4e00c1d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-C_pooled_bc_context_free-last500.pt",
+      "sha256": "e8ef36e495f742a1d5fabbe0e288974349e0e7cabc3d3dbc44fca86561645914"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-A_original-last500.pt",
+      "sha256": "a6705b39aeabaa9a66a5558d17214caf303c348dfef837a68c1316c474dd4b44"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-B1_fomaml_context_free-last500.pt",
+      "sha256": "0b20f3cbf0258a24b08ef86eb325db521813078f909a00a5f3ef4831a12d7c71"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-B5_fomaml_context_free-last500.pt",
+      "sha256": "e310e9b4875157f2b890d267d9330112fc2e8c15d319bfb89b901db457c7fa6e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-C_pooled_bc_context_free-last500.pt",
+      "sha256": "a1de0c6af961208f872d56cd70f2a4f6a725e8124e353cea5ee65f7ae2248de0"
+    }
+  ],
+  "initial_banks": {
+    "0": {
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "size_bytes": 44271,
+      "sha256": "cbbc73792ce546c9bec181fd328a411d3183074840b282671dee481511381d0a"
+    },
+    "1": {
+      "task_id": 1,
+      "task_name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "size_bytes": 44207,
+      "sha256": "9b6927b6ef03460ab055141e1a1154ad85e5e290058d8ed3a8a314aff911f864"
+    }
+  },
+  "jobs": 480,
+  "native_steps_max": 146400,
+  "wall_seconds_max": 4800,
+  "CPU_audit_wall_seconds_max": 1800,
+  "only_changes": [
+    "version",
+    "output",
+    "runtime.physical_gpu",
+    "runtime.GPU_UUID",
+    "runtime.CUDA_VISIBLE_DEVICES",
+    "runtime.MUJOCO_EGL_DEVICE_ID"
+  ],
+  "physical_gpu": 1,
+  "GPU_UUID": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+  "logical_CUDA_device": "cuda:0",
+  "EGL_device_index": 0,
+  "renderer_identity_gate": "EGL_DEVICE_UUID_EXT must equal bound physical GPU UUID",
+  "model_selection": "all24_original_audited_last500",
+  "training_updates": 0,
+  "HDF5_reads": 0,
+  "original_initial_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "RGB_tolerance": 0,
+  "reset_tolerance": 0,
+  "no_automatic_retry": true,
+  "continuation": {
+    "candidate": "B5_fomaml_context_free",
+    "comparisons": [
+      "A_original",
+      "C_pooled_bc_context_free"
+    ],
+    "minimum_gain_successes_per_120": 6,
+    "per_seed_net_nonnegative": true,
+    "strict_winning_seeds_at_least": 2,
+    "per_probe_net_successes_minimum": -3,
+    "denominator_per_probe": 60,
+    "development_gate_only": true,
+    "active_SPT_acceptance": false,
+    "validation_auto_unlock": false,
+    "heldout_auto_unlock": false,
+    "horizon_comparison": "B5-B1 complete paired descriptive totals, per seed/probe and flips",
+    "horizon_comparison_controls_gate": false
+  },
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "qualification_unlocked": false
+}

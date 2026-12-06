@@ -1,0 +1,352 @@
+{
+  "status": "scientific_frozen_train_bound_research_not_started",
+  "date": "2026-12-02",
+  "verified_at_UTC": "2026-12-01T17:45:12.889657+00:00",
+  "formal_result": false,
+  "scientific_dependency_count": 123,
+  "training_dependency_count": 142,
+  "science": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-science_v1.json",
+    "sha256": "e33c03a4cdf2f16966971edda020c48c64bc7a9e7f60e675d0a967b9ee7c1134"
+  },
+  "scientific_freeze": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-scientific-freeze_v1.json",
+    "sha256": "a7e2fa9444eb6b57d22cafc4c3f970a03203eebbe19df2668cc18e7c57ba76d1"
+  },
+  "scientific_whitelist": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-file-whitelist_v1.json",
+    "sha256": "d8f98c2e13aa6d246e5bfafd10f6a4df702fd9281d84f4497e1f7f5dd6413083"
+  },
+  "train_whitelist": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-file-whitelist_v1.json",
+    "sha256": "eb98cb17cdb852df5620c00038c7adf68d1e363684b89721bec0b6996d2fe253"
+  },
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-binding_v1.json",
+    "sha256": "0152c25b196da69c1b2d5a004e89ce25f680b27e3196e343dce621a58481397e"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-execution-contract_v1.json",
+    "sha256": "b45ed2dedc15fd3ce259632e8c53a03b7358bb3dd00aba42152a117d16698787"
+  },
+  "authorization": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-authorization_v1.json",
+    "sha256": "8ae5117ce66154582f6f20457bb1a1d39371d6237905b19300fbed149ab9e4db"
+  },
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-freeze-and-execution-results-2026-12-02.md",
+    "sha256": "f22d5cd9480f0cc53c7b999fedb66a8cc568e7fbb68557c843df9c1c5137723b"
+  },
+  "validation": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-execution-20261202-v1/tests.xml",
+      "sha256": "02472f630a1effb194f97e6ebcfe0bde55015ad355f601e20eb7105f94af1087"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-execution-20261202-v1/tests.log",
+      "sha256": "bcfce0a3a4b55baed5ccfb1c24d92d1b64f984fb53301d575cceedc69ea10a67"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-execution-20261202-v1/verification.json",
+      "sha256": "f615f80e61ef962fc3bd541948020abdcf424c38d3335a22d87628aa99c44afe"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-execution-20261202-v1/human-audit.json",
+      "sha256": "c50104082920fe8b5f51706ea3ed2cc785ec8a6143ca4d087b0254fafa03f44a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-execution-20261202-v1/environment.log",
+      "sha256": "8540dc1c5682e269d5dfceed92867ccdbc3224563f6edf0131c8fb0ea1e5dfb5"
+    }
+  ],
+  "preparation_script": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-execution-20261202-v1/finalize_preparation.py",
+    "sha256": "53b8945b083a501124f943d2ff91d74f78f114066e0259689e2c4e86f4236f69"
+  },
+  "components": [
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_execution.py",
+      "sha256": "cb60e9bfc0990fab828d791e6cb2c73423c4bdb065a20166a900630cc3fe010e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_inner_horizon.py",
+      "sha256": "6f1ad0b1cf516e214ab6eac09891d511ee291963541a4f4d83bfda3853712849"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_inner_horizon.py",
+      "sha256": "5f71b7259181dad7bf43eab1c55d1b586707029d1afd023d6d25dce4feca57b4"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_inner_horizon.py",
+      "sha256": "56550638cb4597b1283d8a45dc2deb39a96d3881768ac8a04182878c260b0fe2"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_freeze.py",
+      "sha256": "6e38bd97fbe3083832483bb2c9928e85c92b73af74fc31418cea9b30a058cc10"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_process_watchdog_v2.py",
+      "sha256": "4dbf1db468fa41e6c173978e83f770946abb4f5d51039c96282263332150a96f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon_execution.py",
+      "sha256": "06dc307216548be354842f102c734e8396bbf6dd8532be00943634d0e8be3ae9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-execution-contract-2026-12-02.md",
+      "sha256": "faec9383f845c17816623f35530ff2834936e78cfa9f8e6ca449c98749baba2a"
+    }
+  ],
+  "tests_passed": 145,
+  "independent_checks": 764830,
+  "synthetic_policy_parameters": 1387,
+  "actual_synthetic_operations": {
+    "generator_instances": 24,
+    "cache_models": 2,
+    "initial_tensor_sets": 6,
+    "source_outer": 3600,
+    "source_data_gradients": 48000,
+    "identity_pullbacks": 14400,
+    "source_inner": 28800,
+    "target_updates": 12000,
+    "target_backward": 12000,
+    "source_forward": 48000,
+    "target_forward": 12000,
+    "query_forward": 0,
+    "spatial_readout": 120000,
+    "cache_encoder": 164,
+    "cache_image_rows": 12320,
+    "window_cache": 18,
+    "dataset_items": 616,
+    "hdf5_opens": 36,
+    "hdf5_slices": 3080,
+    "source_sha": 10,
+    "public_sha": 1,
+    "public_load": 1,
+    "source_checkpoints": 18,
+    "target_checkpoints": 24,
+    "source_gradient_coordinates": 66576000,
+    "identity_coordinates": 19972800,
+    "source_inner_coordinates": 39945600,
+    "source_outer_coordinates": 4993200,
+    "target_update_coordinates": 16644000,
+    "frozen_checks": 36070,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0,
+    "telemetry_tasks": 14400,
+    "telemetry_updates": 3600,
+    "telemetry_inner_support": 33600,
+    "telemetry_norms": 24000,
+    "telemetry_norm_coordinates": 33288000,
+    "telemetry_support_clips": 28800,
+    "telemetry_outer_clips": 3600
+  },
+  "update_journal_events": 31200,
+  "source_telemetry_events": 3600,
+  "research_payload_reads": 0,
+  "research_payload_SHA": 0,
+  "research_optimizer_updates": 0,
+  "native_steps": 0,
+  "research_training_started": false,
+  "research_GPU_preflight_performed": false,
+  "evaluation_bound": false,
+  "simulation_outcomes": 480,
+  "continue_gate": {
+    "passed": false,
+    "successes": {
+      "A_original": 0,
+      "B1_fomaml_context_free": 0,
+      "B5_fomaml_context_free": 0,
+      "C_pooled_bc_context_free": 0
+    },
+    "comparisons": {
+      "A_original": {
+        "control": "A_original",
+        "candidate_successes": 0,
+        "control_successes": 0,
+        "net": 0,
+        "per_seed": {
+          "2026120101": 0,
+          "2026120102": 0,
+          "2026120103": 0
+        },
+        "per_probe": {
+          "0": 0,
+          "1": 0
+        },
+        "wins": 0,
+        "losses": 0,
+        "both_success": 0,
+        "both_fail": 120,
+        "passed": false
+      },
+      "C_pooled_bc_context_free": {
+        "control": "C_pooled_bc_context_free",
+        "candidate_successes": 0,
+        "control_successes": 0,
+        "net": 0,
+        "per_seed": {
+          "2026120101": 0,
+          "2026120102": 0,
+          "2026120103": 0
+        },
+        "per_probe": {
+          "0": 0,
+          "1": 0
+        },
+        "wins": 0,
+        "losses": 0,
+        "both_success": 0,
+        "both_fail": 120,
+        "passed": false
+      }
+    },
+    "horizon_descriptive": {
+      "control": "B1_fomaml_context_free",
+      "candidate_successes": 0,
+      "control_successes": 0,
+      "net": 0,
+      "per_seed": {
+        "2026120101": 0,
+        "2026120102": 0,
+        "2026120103": 0
+      },
+      "per_probe": {
+        "0": 0,
+        "1": 0
+      },
+      "wins": 0,
+      "losses": 0,
+      "both_success": 0,
+      "both_fail": 120
+    },
+    "denominator_per_arm": 120,
+    "validation_authorized": false,
+    "heldout_authorized": false,
+    "qualification_authorized": false,
+    "active_SPT_updated": false,
+    "Knowledge_updated": false,
+    "historical_results_pooled": false
+  },
+  "fixture_stop_lineage": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-execution-20261202-v1/synthetic-budget-adjustment.json",
+    "sha256": "5c5a91147b1ad125dec598ae742026e9ffa256b5f3781f0e5697b981e14a6479"
+  },
+  "historical_tracked_scientific_files_unchanged": [
+    "AGENTS.md",
+    "PROJECT_BIBLE.md",
+    "configs/libero-pickplace-static-template_v3.json",
+    "configs/libero-v3-outer200-science_v1.json",
+    "configs/libero_spatial_bc_policy_candidate_v1.json",
+    "configs/libero_spatial_dataset_manifest_v1.json",
+    "configs/libero_spatial_skill_family_candidate_v1.json",
+    "configs/libero_spatial_transfer_split_candidate_v1.json",
+    "experiments/__init__.py",
+    "experiments/analyze_libero_gripper_flip_pairs.py",
+    "experiments/analyze_libero_postgrasp_failure_records.py",
+    "experiments/analyze_libero_postgrasp_geometry.py",
+    "experiments/analyze_libero_source_internal_gripper_sign_margin_temporal.py",
+    "experiments/analyze_libero_task4_task7_evidence_decomposition.py",
+    "experiments/analyze_libero_task7_v2_v3_crosscheck.py",
+    "experiments/audit_libero_pretrained_vision_control.py",
+    "experiments/libero_action_chunk_execution_v5.py",
+    "experiments/libero_action_component_audit_execution.py",
+    "experiments/libero_component3_direction_neighbors.py",
+    "experiments/libero_eef_xyz_control_protocol.py",
+    "experiments/libero_flip_replay_protocol.py",
+    "experiments/libero_formal_execution.py",
+    "experiments/libero_formal_rollout.py",
+    "experiments/libero_formal_training.py",
+    "experiments/libero_formal_transfer_protocol_v2.py",
+    "experiments/libero_gripper_approach_video_protocol.py",
+    "experiments/libero_gripper_confirmation_protocol_v2.py",
+    "experiments/libero_gripper_flip_pair_protocol.py",
+    "experiments/libero_phase_history_neighbors.py",
+    "experiments/libero_postgrasp_determinism_protocol.py",
+    "experiments/libero_postgrasp_geometry_protocol.py",
+    "experiments/libero_postgrasp_geometry_protocol_v2.py",
+    "experiments/libero_postgrasp_temporal_protocol.py",
+    "experiments/libero_random_shift_execution_v7.py",
+    "experiments/libero_random_shift_gpu0_evaluation_v7.py",
+    "experiments/libero_random_shift_prefix_execution_v7r2.py",
+    "experiments/libero_random_shift_prefix_gate_v7r2.py",
+    "experiments/libero_reset_reproducibility_protocol.py",
+    "experiments/libero_restricted_vision_paired_trace_protocol.py",
+    "experiments/libero_sequential_replay_protocol.py",
+    "experiments/libero_source_expert_component3_observability_access.py",
+    "experiments/libero_source_expert_component3_observability_protocol.py",
+    "experiments/libero_source_expert_late_translation_protocol.py",
+    "experiments/libero_spatial_readout_execution_v3.py",
+    "experiments/libero_task7_action_chunk_protocol_v5.py",
+    "experiments/libero_task7_action_component_audit_protocol.py",
+    "experiments/libero_task7_random_shift_protocol_v7.py",
+    "experiments/libero_task7_seed07_geometry_protocol.py",
+    "experiments/libero_task7_spatial_readout_protocol_v3.py",
+    "experiments/libero_task7_view_specific_readout_protocol_v4.py",
+    "experiments/libero_task7_window_focus_protocol_v6.py",
+    "experiments/libero_v3_source_abc_eval_recovery.py",
+    "experiments/libero_v3_source_abc_execution.py",
+    "experiments/libero_v3_source_abc_protocol.py",
+    "experiments/libero_v3_source_abc_training_v2.py",
+    "experiments/libero_view_specific_readout_execution_v4.py",
+    "experiments/libero_window_focus_execution_v6.py",
+    "experiments/run_libero_bc_causal_alignment_diagnostic.py",
+    "experiments/run_libero_bc_closed_loop_attribution.py",
+    "experiments/run_libero_cnn_only_phase_replication_diagnostic.py",
+    "experiments/run_libero_conditional_coverage_audit.py",
+    "experiments/run_libero_eye_hand_robustness_pilot.py",
+    "experiments/run_libero_formal_transfer.py",
+    "experiments/run_libero_phase_gripper_loss_diagnostic.py",
+    "experiments/run_libero_postmaintenance_task7_A_rebuild.py",
+    "experiments/run_libero_pretrained_vision_control.py",
+    "experiments/run_libero_single_spi_bc_diagnostic.py",
+    "experiments/run_libero_source_expert_component3_observability.py",
+    "experiments/run_libero_source_expert_late_translation_readout.py",
+    "experiments/run_libero_source_internal_spt_spi_closed_loop_diagnostic.py",
+    "experiments/run_libero_source_internal_spt_spi_diagnostic_v2.py",
+    "experiments/run_libero_source_meta_query_generalization_diagnostic.py",
+    "experiments/run_libero_stratified_error_diagnostic.py",
+    "experiments/run_libero_task4_task7_full_policy_closed_loop_diagnostic.py",
+    "experiments/run_libero_task4_task7_stabilization_closed_loop.py",
+    "pyproject.toml",
+    "scripts/check_environment.py",
+    "scripts/storage_env.sh",
+    "scripts/with_storage.sh",
+    "src/__init__.py",
+    "src/algorithms/__init__.py",
+    "src/algorithms/libero_bc_fomaml.py",
+    "src/algorithms/libero_bc_fomaml_context_free_outer200.py",
+    "src/algorithms/libero_bc_fomaml_context_free_v3.py",
+    "src/algorithms/libero_bc_fomaml_v3.py",
+    "src/algorithms/libero_bc_policy.py",
+    "src/algorithms/libero_cached_eef_policy.py",
+    "src/algorithms/libero_deterministic_pool.py",
+    "src/algorithms/libero_frozen_resnet18_policy.py",
+    "src/algorithms/libero_random_shift_v7.py",
+    "src/algorithms/libero_spatial_readout_policy_v3.py",
+    "src/algorithms/libero_window_focus_sampling_v6.py",
+    "src/algorithms/libero_windowed_resnet18_policy.py",
+    "src/continual_learning/__init__.py",
+    "src/continual_learning/contracts.py",
+    "src/environments/__init__.py",
+    "src/environments/crafter_adapter.py",
+    "src/environments/libero_adapter.py",
+    "src/environments/libero_causal_t1_dataset.py",
+    "src/environments/libero_dataset.py",
+    "src/environments/libero_initial_state_reader.py",
+    "src/environments/simulated.py",
+    "src/knowledge/__init__.py",
+    "src/knowledge/contracts.py",
+    "src/knowledge/evolution.py",
+    "src/skills/__init__.py",
+    "src/skills/contracts.py",
+    "src/skills/evolution.py",
+    "src/skills/libero_pick_place_spt.py",
+    "src/skills/libero_pick_place_spt_context_free_v3.py",
+    "src/skills/libero_pick_place_spt_v3.py",
+    "src/skills/models.py"
+  ],
+  "git_commit_or_push_performed": false,
+  "full_repository_pytest": false
+}

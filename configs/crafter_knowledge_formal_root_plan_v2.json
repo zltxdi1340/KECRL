@@ -1,0 +1,1033 @@
+{
+  "version": 2,
+  "kind": "prospective_seed_namespaces_not_scene_or_execution_manifests",
+  "independent_unit": "one independent four-arm agent root stream",
+  "roots": [
+    {
+      "root_seed": 2026120301,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120301:initialization",
+          "seed": 432007225,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120301:acquisition",
+          "seed": 1607938003,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120301:confirmation",
+          "seed": 1928697125,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120301:final_downstream",
+          "seed": 169075516,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120302,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120302:initialization",
+          "seed": 1829402280,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120302:acquisition",
+          "seed": 2241669,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120302:confirmation",
+          "seed": 922534922,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120302:final_downstream",
+          "seed": 2010406818,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120303,
+      "shard": 2,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120303:initialization",
+          "seed": 676594348,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120303:acquisition",
+          "seed": 68240352,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120303:confirmation",
+          "seed": 1056395470,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120303:final_downstream",
+          "seed": 2022143023,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120304,
+      "shard": 3,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120304:initialization",
+          "seed": 49488078,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120304:acquisition",
+          "seed": 1491873598,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120304:confirmation",
+          "seed": 24002531,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120304:final_downstream",
+          "seed": 510908621,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120305,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120305:initialization",
+          "seed": 575736880,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120305:acquisition",
+          "seed": 572507711,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120305:confirmation",
+          "seed": 360100603,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120305:final_downstream",
+          "seed": 528147674,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120306,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120306:initialization",
+          "seed": 1953843365,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120306:acquisition",
+          "seed": 293903355,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120306:confirmation",
+          "seed": 1687717962,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120306:final_downstream",
+          "seed": 263187091,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120307,
+      "shard": 2,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120307:initialization",
+          "seed": 810828,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120307:acquisition",
+          "seed": 520913007,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120307:confirmation",
+          "seed": 2145047136,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120307:final_downstream",
+          "seed": 1844813375,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120308,
+      "shard": 3,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120308:initialization",
+          "seed": 866884077,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120308:acquisition",
+          "seed": 1774029204,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120308:confirmation",
+          "seed": 1901090781,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120308:final_downstream",
+          "seed": 157774660,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120309,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120309:initialization",
+          "seed": 978541194,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120309:acquisition",
+          "seed": 802491284,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120309:confirmation",
+          "seed": 424208574,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120309:final_downstream",
+          "seed": 2095456266,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120310,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120310:initialization",
+          "seed": 2135324980,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120310:acquisition",
+          "seed": 950592928,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120310:confirmation",
+          "seed": 507876825,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120310:final_downstream",
+          "seed": 585912772,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120311,
+      "shard": 2,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120311:initialization",
+          "seed": 852441203,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120311:acquisition",
+          "seed": 1123821652,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120311:confirmation",
+          "seed": 1752674393,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120311:final_downstream",
+          "seed": 1983755993,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120312,
+      "shard": 3,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120312:initialization",
+          "seed": 1719925717,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120312:acquisition",
+          "seed": 1043356219,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120312:confirmation",
+          "seed": 71839163,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120312:final_downstream",
+          "seed": 1078806110,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120313,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120313:initialization",
+          "seed": 652804044,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120313:acquisition",
+          "seed": 644912337,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120313:confirmation",
+          "seed": 870079508,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120313:final_downstream",
+          "seed": 612561961,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120314,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120314:initialization",
+          "seed": 1247685619,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120314:acquisition",
+          "seed": 205249981,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120314:confirmation",
+          "seed": 695272787,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120314:final_downstream",
+          "seed": 997194600,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120315,
+      "shard": 2,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120315:initialization",
+          "seed": 1059765023,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120315:acquisition",
+          "seed": 1179971296,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120315:confirmation",
+          "seed": 1789151059,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120315:final_downstream",
+          "seed": 210964330,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120316,
+      "shard": 3,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120316:initialization",
+          "seed": 297491640,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120316:acquisition",
+          "seed": 581688585,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120316:confirmation",
+          "seed": 539301623,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120316:final_downstream",
+          "seed": 104549966,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120317,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120317:initialization",
+          "seed": 1928500887,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120317:acquisition",
+          "seed": 97332597,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120317:confirmation",
+          "seed": 32721881,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120317:final_downstream",
+          "seed": 2099751661,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120318,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120318:initialization",
+          "seed": 1772646172,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120318:acquisition",
+          "seed": 2102142413,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120318:confirmation",
+          "seed": 2004835577,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120318:final_downstream",
+          "seed": 1667636539,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120319,
+      "shard": 2,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120319:initialization",
+          "seed": 958147201,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120319:acquisition",
+          "seed": 654162540,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120319:confirmation",
+          "seed": 75631606,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120319:final_downstream",
+          "seed": 1061515785,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120320,
+      "shard": 3,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120320:initialization",
+          "seed": 1630451882,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120320:acquisition",
+          "seed": 1862772928,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120320:confirmation",
+          "seed": 297927979,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120320:final_downstream",
+          "seed": 961833579,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120321,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120321:initialization",
+          "seed": 497490311,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120321:acquisition",
+          "seed": 1299627457,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120321:confirmation",
+          "seed": 2074797287,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120321:final_downstream",
+          "seed": 1949340675,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120322,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120322:initialization",
+          "seed": 1269113178,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120322:acquisition",
+          "seed": 828300864,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120322:confirmation",
+          "seed": 835401768,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120322:final_downstream",
+          "seed": 1614044427,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120323,
+      "shard": 2,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120323:initialization",
+          "seed": 622389442,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120323:acquisition",
+          "seed": 346061622,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120323:confirmation",
+          "seed": 823578933,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120323:final_downstream",
+          "seed": 995549231,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120324,
+      "shard": 3,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120324:initialization",
+          "seed": 718306549,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120324:acquisition",
+          "seed": 1715221676,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120324:confirmation",
+          "seed": 2005986213,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120324:final_downstream",
+          "seed": 574883328,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120325,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120325:initialization",
+          "seed": 247991716,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120325:acquisition",
+          "seed": 857963453,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120325:confirmation",
+          "seed": 834760337,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120325:final_downstream",
+          "seed": 97245416,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120326,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120326:initialization",
+          "seed": 1162898584,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120326:acquisition",
+          "seed": 1140143363,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120326:confirmation",
+          "seed": 1400562655,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120326:final_downstream",
+          "seed": 366473108,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120327,
+      "shard": 2,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120327:initialization",
+          "seed": 2085496627,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120327:acquisition",
+          "seed": 1549778233,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120327:confirmation",
+          "seed": 1223731786,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120327:final_downstream",
+          "seed": 2046641659,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120328,
+      "shard": 3,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120328:initialization",
+          "seed": 1150307969,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120328:acquisition",
+          "seed": 929799590,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120328:confirmation",
+          "seed": 1718036768,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120328:final_downstream",
+          "seed": 301317660,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120329,
+      "shard": 0,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120329:initialization",
+          "seed": 1860854527,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120329:acquisition",
+          "seed": 279256176,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120329:confirmation",
+          "seed": 1208589002,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120329:final_downstream",
+          "seed": 875697843,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    },
+    {
+      "root_seed": 2026120330,
+      "shard": 1,
+      "roles": {
+        "initialization": {
+          "namespace": "crafter-knowledge-formal-v2:2026120330:initialization",
+          "seed": 760239035,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "acquisition": {
+          "namespace": "crafter-knowledge-formal-v2:2026120330:acquisition",
+          "seed": 1989161148,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "confirmation": {
+          "namespace": "crafter-knowledge-formal-v2:2026120330:confirmation",
+          "seed": 1904820991,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        },
+        "final_downstream": {
+          "namespace": "crafter-knowledge-formal-v2:2026120330:final_downstream",
+          "seed": 663351871,
+          "scenes_materialized": false,
+          "payload_access": false,
+          "realized_fingerprint": null
+        }
+      }
+    }
+  ],
+  "geometry_disjointness_status": "must verify realized fingerprints in future formal manifests; namespace uniqueness is insufficient",
+  "parent_draft": {
+    "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_protocol_v1.json",
+    "sha256": "d26dd9dd17de91a6c247a42fa61ab6001a52ddca8f73c273b338ec1e25b42a72"
+  },
+  "formal_payload_access": false
+}

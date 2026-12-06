@@ -1,0 +1,154 @@
+{
+  "status": "central_N30_decision_locked_full_formal_freeze_and_execution_pending",
+  "at_UTC": "2026-12-03T03:19:08.925583+00:00",
+  "original_draft": {
+    "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_protocol_v1.json",
+    "sha256": "d26dd9dd17de91a6c247a42fa61ab6001a52ddca8f73c273b338ec1e25b42a72"
+  },
+  "decision": {
+    "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_decision_v2.json",
+    "sha256": "54c8c0800c49850bfc92b4e3ae8f94ca0923c6e4e15a41c4bb4ea8924e5da9b2"
+  },
+  "root_plan": {
+    "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_root_plan_v2.json",
+    "sha256": "e44991f42b078cbd414b15cbd711d8719f5dc4c3ec43eb93e0039ff705e9ebe3"
+  },
+  "freeze": {
+    "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_decision_freeze_v2.json",
+    "sha256": "11f7cb051a82bacdf5f2fc4b261bb88b8dbfee49350d2613ae130423375c524b"
+  },
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/crafter-knowledge-formal-central-decision-2026-12-03.md",
+    "sha256": "6652e6f5bd1a910562cf0867acaada899fe96246cd893ce7f322807b60f0771c"
+  },
+  "dependencies": 45,
+  "synthetic_tests_passed": 21,
+  "full_pytest_repeated": false,
+  "budget": {
+    "roots": 30,
+    "groups_per_root": 4,
+    "probe_pairs_per_root": 143,
+    "explicit_resets_per_root": 359,
+    "common_K0_steps_per_root": 780,
+    "nonverification_scheduled_steps_per_arm": 429,
+    "verified_scheduled_steps_per_root": 2509,
+    "per_arm_common_hard_cap": 2509,
+    "env_steps_per_root": 4576,
+    "root_wall_seconds_cap": 1200,
+    "env_steps_total": 137280,
+    "explicit_resets_total": 10770,
+    "probe_pairs_total": 4290,
+    "clone_cap_total": 85800,
+    "common_K0_steps_total": 23400,
+    "acquisition_tasks_total": 4680,
+    "final_downstream_episodes_total": 1800,
+    "serial_expected_hours": 6.356804314817661,
+    "serial_wall_cap_hours": 10.0,
+    "four_shard_root_counts": [
+      8,
+      8,
+      7,
+      7
+    ],
+    "largest_shard_expected_hours": 1.6951478172847096,
+    "largest_shard_wall_cap_hours": 2.6666666666666665,
+    "audit_and_score_wall_time": "separate bound still required; not included in projected worker time"
+  },
+  "planning_sensitivity": [
+    {
+      "roots": 24,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "delta": 0.2,
+      "assumed_root_difference_sd": 1.0,
+      "power_delta20_at_sd1": 0.15558114152304622,
+      "standardized_difference_for80": 0.5971841002912109,
+      "delta_for80_at_sd1": 0.5971841002912109,
+      "sd_for80_at_delta20": 0.33490509861610845,
+      "sample_sd1_t_interval_half_width": 0.42226296650431666,
+      "assumption": "independent normally distributed root differences; sensitivity only, not formal guarantee"
+    },
+    {
+      "roots": 30,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "delta": 0.2,
+      "assumed_root_difference_sd": 1.0,
+      "power_delta20_at_sd1": 0.18518338712591942,
+      "standardized_difference_for80": 0.5292356151130174,
+      "delta_for80_at_sd1": 0.5292356151130174,
+      "sd_for80_at_delta20": 0.37790351648441184,
+      "sample_sd1_t_interval_half_width": 0.3734061367580999,
+      "assumption": "independent normally distributed root differences; sensitivity only, not formal guarantee"
+    },
+    {
+      "roots": 197,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "delta": 0.2,
+      "assumed_root_difference_sd": 1.0,
+      "power_delta20_at_sd1": 0.7976886061258623,
+      "standardized_difference_for80": 0.2005891089485595,
+      "delta_for80_at_sd1": 0.2005891089485595,
+      "sd_for80_at_delta20": 0.9970631060098554,
+      "sample_sd1_t_interval_half_width": 0.14050924420279134,
+      "assumption": "independent normally distributed root differences; sensitivity only, not formal guarantee"
+    }
+  ],
+  "development_audit": {
+    "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-preparation-v1-20261202/audit.json",
+    "sha256": "96df304499190b2d52a711bf968b92e4d062bda97ddec043a90bd38aa491002c"
+  },
+  "diagnostic_effect_is_formal_primary_effect": false,
+  "formal_primary_sample_count": 0,
+  "native_env_constructions_this_review": 0,
+  "native_env_steps_this_review": 0,
+  "formal_payload_reads_this_review": 0,
+  "formal_layouts_materialized": 0,
+  "parameter_updates": 0,
+  "model_or_api_calls": 0,
+  "formal_scientific_freeze": false,
+  "formal_execution_binding_issued": false,
+  "role_execution_access": {
+    "initialization": false,
+    "acquisition": false,
+    "confirmation": false,
+    "final_downstream": false
+  },
+  "verification": [
+    {
+      "path": "/data/zl202621/KECRL/logs/crafter-knowledge-formal-central-review-20261203-v2/tests.log",
+      "sha256": "53915de3a717174034637c80c59720ea9e780e2fca38a0e2f452aeef854166b9"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/crafter-knowledge-formal-central-review-20261203-v2/tests.xml",
+      "sha256": "892c7802e1836025f2f9597f60700bd2bf8c9acb929cbd29e87c588a8d99fc7d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/crafter-knowledge-formal-central-review-20261203-v2/verification.json",
+      "sha256": "65add21710a8e693453f8a2542cd2c60d13f0d37ccb0804f61cc7e02fb8ad189"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/crafter-knowledge-formal-central-review-20261203-v2/power-cost-sensitivity.json",
+      "sha256": "6671d3ae2e9e882b55d3629d18b26af637cf4918e082cdf7ba89f011ad471879"
+    }
+  ],
+  "required_before_formal_binding": [
+    "versioned native four-arm runner and independent mechanism/final scoring with all four roles implemented",
+    "explicit source dependency closure, runtime versions/assets and tests; preserve this decision and all historical SHA values",
+    "role scene manifests include seeds, worlds and realized layout/initial fingerprints; cross-role and development disjointness independently checked",
+    "K0 receipt shared byte-identically across the three knowledge arms; injected wrong prior retains distinct provenance",
+    "primary test formula and confidence interval, zero-variance/degenerate and incomplete-root rules fixed before payload access",
+    "confirmatory secondary family and multiplicity handling fixed; no selecting a successful test after inspecting formal results",
+    "global/arm/role counters and shared K0 charge once; no transfer of unused budget to outcome-guided extra probes",
+    "all acquisition and confirmation streams finish, knowledge snapshots and primary endpoints sealed, then separate final_downstream and scorer permits",
+    "synthetic full30-root four-arm flow, root and global maximum envelopes, fresh CPU audit and failure refusal",
+    "global immutable role manifest commitments and per-role permits precede access; no worker sees another root or a sealed future role",
+    "single explicit formal launch instruction after complete science and execution binding; no formal launch from this review freeze"
+  ],
+  "sources": [
+    "https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm",
+    "https://www.itl.nist.gov/div898/handbook/prc/section2/prc222.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3081994/"
+  ]
+}

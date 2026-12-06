@@ -1,0 +1,492 @@
+{
+  "status": "complete_audited_source480_gate_not_passed",
+  "reported_at_UTC": "2026-12-03T03:04:53.273515+00:00",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-gpu-uuid-eval-binding_v3.json",
+    "sha256": "fd3e4cb64fb9c3afa064ab61f11988e7b06d55506af508302f96f3efa1eaa3fe"
+  },
+  "dependencies": 178,
+  "sources": {
+    "evaluation": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/eval/evaluation.json",
+      "sha256": "4fa1c2b02f40af07f71d68f7a1e43e26912229b13841a6a3531d32ab945b9103"
+    },
+    "process": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/eval/process.json",
+      "sha256": "4abcf9e2f9dad1cf95b873dccf7f5ad63e7b14e3adf94ec4a87f8a04f14071ec"
+    },
+    "audit": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/eval/independent-audit.json",
+      "sha256": "fa9e880f8c06347fb97c453a6b4e3d9793d579386d015f14c2cea773666e9d64"
+    },
+    "completion": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/eval/completion.json",
+      "sha256": "6d537064f22a64923159ef5dc94cb63349e7f58d6825aebad75b75ad46515e8f"
+    },
+    "journal": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/eval/episodes.jsonl",
+      "sha256": "dfeba92d81042365969c78fb0b85adc80f2bc935ce7c2aa63fa737cd318ed3a2"
+    },
+    "progress": {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/eval/progress.json",
+      "sha256": "9841e778e4cdbb2b1e2bcb9b006cad39f146f8e8f81a11cbf149b52486e962ed"
+    },
+    "pipeline": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu-uuid-preparation-20261202-v3/run/pipeline.json",
+      "sha256": "ca8b2817c9224c8ca0fb8fe8eac1d0f0ab0fa88dbe9a951d43dcc471afc87ec7"
+    },
+    "user_restart_authorization": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu-uuid-preparation-20261202-v3/user-restart-authorization.json",
+      "sha256": "aa2ac49fd748689902b22528436531571aa634edc4df58a39f234d99ae5379f8"
+    }
+  },
+  "decision": {
+    "passed": false,
+    "successes": {
+      "A_original": 53,
+      "B1_fomaml_context_free": 33,
+      "B5_fomaml_context_free": 43,
+      "C_pooled_bc_context_free": 70
+    },
+    "comparisons": {
+      "A_original": {
+        "control": "A_original",
+        "candidate_successes": 43,
+        "control_successes": 53,
+        "net": -10,
+        "per_seed": {
+          "2026120101": -14,
+          "2026120102": -5,
+          "2026120103": 9
+        },
+        "per_probe": {
+          "0": -11,
+          "1": 1
+        },
+        "wins": 25,
+        "losses": 35,
+        "both_success": 18,
+        "both_fail": 42,
+        "passed": false
+      },
+      "C_pooled_bc_context_free": {
+        "control": "C_pooled_bc_context_free",
+        "candidate_successes": 43,
+        "control_successes": 70,
+        "net": -27,
+        "per_seed": {
+          "2026120101": 1,
+          "2026120102": -5,
+          "2026120103": -23
+        },
+        "per_probe": {
+          "0": -11,
+          "1": -16
+        },
+        "wins": 15,
+        "losses": 42,
+        "both_success": 28,
+        "both_fail": 35,
+        "passed": false
+      }
+    },
+    "horizon_descriptive": {
+      "control": "B1_fomaml_context_free",
+      "candidate_successes": 43,
+      "control_successes": 33,
+      "net": 10,
+      "per_seed": {
+        "2026120101": 0,
+        "2026120102": 10,
+        "2026120103": 0
+      },
+      "per_probe": {
+        "0": 3,
+        "1": 7
+      },
+      "wins": 21,
+      "losses": 11,
+      "both_success": 22,
+      "both_fail": 66
+    },
+    "denominator_per_arm": 120,
+    "validation_authorized": false,
+    "heldout_authorized": false,
+    "qualification_authorized": false,
+    "active_SPT_updated": false,
+    "Knowledge_updated": false,
+    "historical_results_pooled": false
+  },
+  "per_probe_successes": {
+    "0": {
+      "A_original": 32,
+      "B1_fomaml_context_free": 18,
+      "B5_fomaml_context_free": 21,
+      "C_pooled_bc_context_free": 32
+    },
+    "1": {
+      "A_original": 21,
+      "B1_fomaml_context_free": 15,
+      "B5_fomaml_context_free": 22,
+      "C_pooled_bc_context_free": 38
+    }
+  },
+  "per_seed_successes": {
+    "2026120101": {
+      "A_original": 27,
+      "B1_fomaml_context_free": 13,
+      "B5_fomaml_context_free": 13,
+      "C_pooled_bc_context_free": 12
+    },
+    "2026120102": {
+      "A_original": 21,
+      "B1_fomaml_context_free": 6,
+      "B5_fomaml_context_free": 16,
+      "C_pooled_bc_context_free": 21
+    },
+    "2026120103": {
+      "A_original": 5,
+      "B1_fomaml_context_free": 14,
+      "B5_fomaml_context_free": 14,
+      "C_pooled_bc_context_free": 37
+    }
+  },
+  "model_rows": [
+    {
+      "probe_task": 0,
+      "seed": 2026120101,
+      "arm": "A_original",
+      "episodes": 20,
+      "successes": 15,
+      "policy_steps": 3077,
+      "stabilization_steps": 100,
+      "native_steps": 3177
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120101,
+      "arm": "B1_fomaml_context_free",
+      "episodes": 20,
+      "successes": 10,
+      "policy_steps": 4057,
+      "stabilization_steps": 100,
+      "native_steps": 4157
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120101,
+      "arm": "B5_fomaml_context_free",
+      "episodes": 20,
+      "successes": 13,
+      "policy_steps": 3509,
+      "stabilization_steps": 100,
+      "native_steps": 3609
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120101,
+      "arm": "C_pooled_bc_context_free",
+      "episodes": 20,
+      "successes": 7,
+      "policy_steps": 4596,
+      "stabilization_steps": 100,
+      "native_steps": 4696
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120102,
+      "arm": "A_original",
+      "episodes": 20,
+      "successes": 12,
+      "policy_steps": 3606,
+      "stabilization_steps": 100,
+      "native_steps": 3706
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120102,
+      "arm": "B1_fomaml_context_free",
+      "episodes": 20,
+      "successes": 2,
+      "policy_steps": 5559,
+      "stabilization_steps": 100,
+      "native_steps": 5659
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120102,
+      "arm": "B5_fomaml_context_free",
+      "episodes": 20,
+      "successes": 2,
+      "policy_steps": 5566,
+      "stabilization_steps": 100,
+      "native_steps": 5666
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120102,
+      "arm": "C_pooled_bc_context_free",
+      "episodes": 20,
+      "successes": 7,
+      "policy_steps": 4706,
+      "stabilization_steps": 100,
+      "native_steps": 4806
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120103,
+      "arm": "A_original",
+      "episodes": 20,
+      "successes": 5,
+      "policy_steps": 5147,
+      "stabilization_steps": 100,
+      "native_steps": 5247
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120103,
+      "arm": "B1_fomaml_context_free",
+      "episodes": 20,
+      "successes": 6,
+      "policy_steps": 4763,
+      "stabilization_steps": 100,
+      "native_steps": 4863
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120103,
+      "arm": "B5_fomaml_context_free",
+      "episodes": 20,
+      "successes": 6,
+      "policy_steps": 5003,
+      "stabilization_steps": 100,
+      "native_steps": 5103
+    },
+    {
+      "probe_task": 0,
+      "seed": 2026120103,
+      "arm": "C_pooled_bc_context_free",
+      "episodes": 20,
+      "successes": 18,
+      "policy_steps": 2272,
+      "stabilization_steps": 100,
+      "native_steps": 2372
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120101,
+      "arm": "A_original",
+      "episodes": 20,
+      "successes": 12,
+      "policy_steps": 3906,
+      "stabilization_steps": 100,
+      "native_steps": 4006
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120101,
+      "arm": "B1_fomaml_context_free",
+      "episodes": 20,
+      "successes": 3,
+      "policy_steps": 5692,
+      "stabilization_steps": 100,
+      "native_steps": 5792
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120101,
+      "arm": "B5_fomaml_context_free",
+      "episodes": 20,
+      "successes": 0,
+      "policy_steps": 6000,
+      "stabilization_steps": 100,
+      "native_steps": 6100
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120101,
+      "arm": "C_pooled_bc_context_free",
+      "episodes": 20,
+      "successes": 5,
+      "policy_steps": 5459,
+      "stabilization_steps": 100,
+      "native_steps": 5559
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120102,
+      "arm": "A_original",
+      "episodes": 20,
+      "successes": 9,
+      "policy_steps": 4871,
+      "stabilization_steps": 100,
+      "native_steps": 4971
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120102,
+      "arm": "B1_fomaml_context_free",
+      "episodes": 20,
+      "successes": 4,
+      "policy_steps": 5453,
+      "stabilization_steps": 100,
+      "native_steps": 5553
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120102,
+      "arm": "B5_fomaml_context_free",
+      "episodes": 20,
+      "successes": 14,
+      "policy_steps": 4231,
+      "stabilization_steps": 100,
+      "native_steps": 4331
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120102,
+      "arm": "C_pooled_bc_context_free",
+      "episodes": 20,
+      "successes": 14,
+      "policy_steps": 3987,
+      "stabilization_steps": 100,
+      "native_steps": 4087
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120103,
+      "arm": "A_original",
+      "episodes": 20,
+      "successes": 0,
+      "policy_steps": 6000,
+      "stabilization_steps": 100,
+      "native_steps": 6100
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120103,
+      "arm": "B1_fomaml_context_free",
+      "episodes": 20,
+      "successes": 8,
+      "policy_steps": 5010,
+      "stabilization_steps": 100,
+      "native_steps": 5110
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120103,
+      "arm": "B5_fomaml_context_free",
+      "episodes": 20,
+      "successes": 8,
+      "policy_steps": 5038,
+      "stabilization_steps": 100,
+      "native_steps": 5138
+    },
+    {
+      "probe_task": 1,
+      "seed": 2026120103,
+      "arm": "C_pooled_bc_context_free",
+      "episodes": 20,
+      "successes": 19,
+      "policy_steps": 3117,
+      "stabilization_steps": 100,
+      "native_steps": 3217
+    }
+  ],
+  "actual_operations": {
+    "models": 24,
+    "checkpoint_sha": 24,
+    "checkpoint_load": 24,
+    "weight_checks": 48,
+    "frozen_checks": 48,
+    "adapters": 24,
+    "resets": 480,
+    "episodes": 480,
+    "archive_writes": 480,
+    "stabilization_steps": 2400,
+    "native_steps": 113025,
+    "policy_forward": 110625,
+    "policy_actions": 110625,
+    "frozen_encoder": 221250,
+    "spatial_readout": 221250,
+    "observations": 111105,
+    "initial_reads": 2,
+    "numeric_rows": 40,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "independent_checks": 14682,
+  "public_frames_checked": 111105,
+  "primary_wall_seconds": 2623.6425652150065,
+  "audit_wall_seconds": 51.29642352400697,
+  "primary_pid": 482476,
+  "independent_audit_pid": 525516,
+  "GPU": {
+    "gpu_rows_before_run": "0, GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe, NVIDIA GeForce RTX 4090, 1, 0\n1, GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff, NVIDIA GeForce RTX 4090, 1, 0\n",
+    "compute_processes_before_run": "",
+    "target_gpu": [
+      "1",
+      "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+      "NVIDIA GeForce RTX 4090",
+      "1",
+      "0"
+    ],
+    "logical_CUDA_device": "cuda:0",
+    "logical_CUDA_NVML_index": 1,
+    "EGL": {
+      "device_index": 0,
+      "GPU_UUID": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+      "query": "EGL_DEVICE_UUID_EXT"
+    },
+    "robosuite_import_preflight": true,
+    "runtime_environment": {
+      "CUDA_VISIBLE_DEVICES": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+      "MUJOCO_EGL_DEVICE_ID": "0",
+      "MUJOCO_GL": "egl"
+    }
+  },
+  "additional_analysis_model_forwards": 0,
+  "additional_analysis_gradients": 0,
+  "additional_analysis_updates": 0,
+  "additional_analysis_native_steps": 0,
+  "additional_analysis_payload_reads": 0,
+  "additional_analysis_payload_SHA": 0,
+  "raw_RGB_decodes": 0,
+  "paired_episodes": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/analysis/paired-source-episodes.csv",
+    "sha256": "c85edcc075d99bb646510c46fa1806a9e482fe8e2e547280f1100f2339c3ea5c"
+  },
+  "model_summary": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/analysis/model-evaluation-summary.csv",
+    "sha256": "23f03fdd62b20fe416a0b93029005616983f66329eb466790dd63066254dec76"
+  },
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "qualification_unlocked": false,
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-evaluation-results-2026-12-03.md",
+    "sha256": "73958821790942bfead67eacb56838c1cfa88e34cec3430f855ed654ba47b66b"
+  },
+  "summary": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu-uuid-eval-20261202-v3/analysis/summary.json",
+    "sha256": "0e7d10445abb01f258339dad7b009f05a5176454da64042044f01465c01f583b"
+  },
+  "result_kind": "source_leave_one_probe_mechanism_comparison_not_heldout",
+  "native_step_cap": 146400,
+  "evaluation_wall_seconds_cap": 4800,
+  "independent_audit_wall_seconds_cap": 1800,
+  "total_archives": 480,
+  "total_models": 24,
+  "all480_archives_verified_by_independent_process": true,
+  "runtime_code_modified_this_stage": false,
+  "pytest_repeated_this_stage": false,
+  "previous_preparation_tests": 110,
+  "previous_device_adaptation_tests": 42,
+  "active_SPT_updated": false,
+  "Knowledge_updated": false,
+  "Module_registered": false,
+  "no_additional_seeds": true
+}

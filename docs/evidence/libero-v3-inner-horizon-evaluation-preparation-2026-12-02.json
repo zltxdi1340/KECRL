@@ -1,0 +1,601 @@
+{
+  "status": "bound_inner_horizon480_eval_research_not_started",
+  "date": "2026-12-02",
+  "at_UTC": "2026-12-02T08:24:11.822821+00:00",
+  "binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-binding_v1.json",
+    "sha256": "923549cc8f47d894fdb924bf4a7adde1b6070baf3dc823b96168384bb7ffee00"
+  },
+  "config": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-evaluation_v1.json",
+    "sha256": "973fed300e52b0371013698b7ca72185c593661be84edba51e723a0a6dc770c1"
+  },
+  "lineage": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-lineage_v1.json",
+    "sha256": "e4f809cb120c49e81d7ed55b56117fd6d28d391589c4117aef4e6ec8614d31ec"
+  },
+  "contract": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-contract_v1.json",
+    "sha256": "2b5175cbd019773fa1aba429946af76eeb229c3cfa74f6a701b378dc6d5b466e"
+  },
+  "authorization": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-authorization_v1.json",
+    "sha256": "c40567af57a246a8042c6a98cb5e118c6a8b51d4324c457fd0c760a7eb45198e"
+  },
+  "whitelist": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-eval-file-whitelist_v1.json",
+    "sha256": "8d198e78d8b10759ddcd9c43f1e95cf4a5ed0ba3bb0bc9365df0c199dcdfbecc"
+  },
+  "dependency_count": 158,
+  "training_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-train-binding_v1.json",
+    "sha256": "0152c25b196da69c1b2d5a004e89ce25f680b27e3196e343dce621a58481397e"
+  },
+  "training_metadata": [
+    {
+      "path": "/data/zl202621/KECRL/docs/evidence/libero-v3-inner-horizon-training-results-2026-12-02.json",
+      "sha256": "54f6110889b8a221d69e656a49c09c788824a53671104b424616ac5191f8f62d"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/process.json",
+      "sha256": "1237c32fed591e56f34b66be18986033d1085f7da41938fea7de6d87a53998ac"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/independent-audit.json",
+      "sha256": "ae447401866387fdc50f5e617d6c97d3ed78545830150e1c536592bdabd31d97"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/completion.json",
+      "sha256": "05e0d146a02eef6e82d17b1e3d3320f297de7207d92639f908412ba10d3e7790"
+    },
+    {
+      "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-20261201-v1/train/training.json",
+      "sha256": "9ea13e09beee7db68da7f65c54b3bf4b4da3c9afd4e3aaef19d7b4041f63b4bc"
+    }
+  ],
+  "tests_passed": 110,
+  "full_repository_pytest": false,
+  "independent_checks": 11329,
+  "simulated_episodes": 480,
+  "simulated_native_calls": 146400,
+  "public_frames_checked": 144480,
+  "fake_policy_parameters": 7,
+  "fake_image_shape": [
+    2,
+    2,
+    3
+  ],
+  "real_checkpoint_content_reads": 0,
+  "real_checkpoint_SHA": 0,
+  "real_initial_container_reads": 0,
+  "real_initial_container_SHA": 0,
+  "real_HDF5_reads": 0,
+  "real_trajectory_reads": 0,
+  "real_model_forwards": 0,
+  "real_training_updates": 0,
+  "real_native_steps": 0,
+  "GPU_preflight_performed": false,
+  "metadata_policy": "authenticated identity/hash projection; numeric loss/gradient/batch values not decoded",
+  "validation": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-evaluation-preparation-20261202-v1/environment.log",
+      "sha256": "8540dc1c5682e269d5dfceed92867ccdbc3224563f6edf0131c8fb0ea1e5dfb5"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-evaluation-preparation-20261202-v1/human-audit.json",
+      "sha256": "25dab70337cf1ec6d9463860ad92de6847ad7be976d0170630a848a0a531412e"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-evaluation-preparation-20261202-v1/tests.log",
+      "sha256": "37b5a87360c1c666be7331c0e8f99ca82720335489aa17eacc893c5bed647810"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-evaluation-preparation-20261202-v1/tests.xml",
+      "sha256": "b3002bf34a4e5101146e023b8f6f21c174ad22919f5b6af771ccde1d7e73ba61"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-evaluation-preparation-20261202-v1/verification.json",
+      "sha256": "6286deb5c439ff926873dbf09c7556059d5fac001cb20ac389e795df21d6ce3a"
+    }
+  ],
+  "components": [
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_evaluation.py",
+      "sha256": "5a4c09c6756f8c0d58dc9bfead8077950d0bae0dfd77149e78110f1e3cd726fa"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_inner_horizon_metadata_v1.py",
+      "sha256": "0d501d0ed935a6d9f80aa0490e97d62f92c7eec7b2cad941d33a6a15a7e3b522"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/run_libero_v3_inner_horizon_eval.py",
+      "sha256": "7f006efb261ad0d0161de8f1e26c9965f705ea28d1b0d1ee3ea6387c9e947d04"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/audit_libero_v3_inner_horizon_eval.py",
+      "sha256": "8cfc6c9567f7b574cd5026ebe28a63b1f2f20f215a103d9439b6e8e5bc55f199"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/execute_libero_v3_inner_horizon_eval.py",
+      "sha256": "f99af4cd22af5dd0e942b798dd4fd824afa9466a4a60b0cfa7799979adb120b6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_process_watchdog_v2.py",
+      "sha256": "4dbf1db468fa41e6c173978e83f770946abb4f5d51039c96282263332150a96f"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon_evaluation.py",
+      "sha256": "4bd6bbdd7f337541fa5b9442ebb80cab600b7686108bb27a39d4a6ddf1b241ac"
+    },
+    {
+      "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-evaluation-contract-2026-12-02.md",
+      "sha256": "59ef3e374a4746793a1d4ad65da59cf99508d046e33e5e5836aa7dd3e7671be6"
+    }
+  ],
+  "source_targets": [
+    {
+      "probe": 0,
+      "seed": 2026120101,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-A_original-last500.pt",
+        "sha256": "3172411b18cce82cd4d4826e7a2593a44c731cc0108382c53923f3fdbd13b1fe"
+      },
+      "initial_hash": "478fa4001e12bc04dc63096bed874954aa7f3c18e13add3eb766f91b6a2645e9",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "558ab01ba91caf3361328e27a9aec7a4de5ec0c0e89617eec699cdd8d83473fb",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120101,
+      "arm": "B1_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-B1_fomaml_context_free-last500.pt",
+        "sha256": "40ba8688b716bb7c1794cb5a9174bc1df870f8bd5f8e2fce3fe57c81c515259f"
+      },
+      "initial_hash": "2f45545cff493b34e222adeee4562c8beee3251ef832631aca8697ae9832a0b2",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "558ab01ba91caf3361328e27a9aec7a4de5ec0c0e89617eec699cdd8d83473fb",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120101,
+      "arm": "B5_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-B5_fomaml_context_free-last500.pt",
+        "sha256": "d37b4c8b1ec32360f09159e04fec9d8db7aa2978206f5cde65b887e65a931ece"
+      },
+      "initial_hash": "2400bb5a86b52a4f041ea34df0ce7c66585d1b46845bbe1b2be410f4e043cb0d",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "558ab01ba91caf3361328e27a9aec7a4de5ec0c0e89617eec699cdd8d83473fb",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120101,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120101-C_pooled_bc_context_free-last500.pt",
+        "sha256": "aa1cf80c040067f02adcdd69852a22e6ce087642b3c2e70576e35fc13d7a2b84"
+      },
+      "initial_hash": "fde59ae977f7a0534fde4928ab0f53d4ff8cc032055e793c242e76e1c1112d20",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "558ab01ba91caf3361328e27a9aec7a4de5ec0c0e89617eec699cdd8d83473fb",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120102,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-A_original-last500.pt",
+        "sha256": "8343b10949ca41c4eec777383d97141d741b9af828acea3622c6354d1f13c2b1"
+      },
+      "initial_hash": "289902da5cf3a83beb7808aaa43b70dbb800a4079f621ac8f941378321e36a83",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "b41e575463adfeac729655f52da34b7e6eab58f89dfb5d0ad2f28114cf9084fd",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120102,
+      "arm": "B1_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-B1_fomaml_context_free-last500.pt",
+        "sha256": "9388103ce7c689670c5575f1f3335bc9083487571d849b4c8a221625f8b37477"
+      },
+      "initial_hash": "679e0b4be18c2b82fd5c1430970e89eac6e1ef92708d72bf16f336688d2f2c5a",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "b41e575463adfeac729655f52da34b7e6eab58f89dfb5d0ad2f28114cf9084fd",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120102,
+      "arm": "B5_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-B5_fomaml_context_free-last500.pt",
+        "sha256": "f2d3eb182416e22e50609c412fcd0f15cfe4a4660d4c423b42ef71edfedc264e"
+      },
+      "initial_hash": "f23bd3925155ca4aa6226df64441328466d8140b32406d4b5ec77f35b83ae8dc",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "b41e575463adfeac729655f52da34b7e6eab58f89dfb5d0ad2f28114cf9084fd",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120102,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120102-C_pooled_bc_context_free-last500.pt",
+        "sha256": "391a1d250da218f5d7b36eb28c6319b75e0f4fc528a4a3a9a94685435b3a8e61"
+      },
+      "initial_hash": "190b66417336034b61c564be82fda904f62683d60466c15764edae5546a9db8d",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "b41e575463adfeac729655f52da34b7e6eab58f89dfb5d0ad2f28114cf9084fd",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120103,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-A_original-last500.pt",
+        "sha256": "0938fecb54a92c382c537de88d0c37d6597989843b44f7ec453ce524a4191a06"
+      },
+      "initial_hash": "29a9a55764c2e8b879aa067446f932178af9de85e236c06aa4ed20357f9031d4",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "6a8a261b0486c8253c436b81c48e23c66f9182921d7c4e503bc24e6d4d2b630d",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120103,
+      "arm": "B1_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-B1_fomaml_context_free-last500.pt",
+        "sha256": "757d1cd806d7fd0b07d47b87cf9a8e7fe35323e4f7a9df81c8a9236d0f74a663"
+      },
+      "initial_hash": "4b3cc35482f088fe6a2252fe3ef18911037691a7576a8c4d4d1dd16d689ca801",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "6a8a261b0486c8253c436b81c48e23c66f9182921d7c4e503bc24e6d4d2b630d",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120103,
+      "arm": "B5_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-B5_fomaml_context_free-last500.pt",
+        "sha256": "b85a24c1e6b9c586d92526617d0c9195b96987ba3e9ff68321aa725e53d90fb0"
+      },
+      "initial_hash": "d804a0add88be254224f0e5dcf379a9a9c2fc50e4be7705b352070e5fcee4131",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "6a8a261b0486c8253c436b81c48e23c66f9182921d7c4e503bc24e6d4d2b630d",
+      "updates": 500
+    },
+    {
+      "probe": 0,
+      "seed": 2026120103,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-0-2026120103-C_pooled_bc_context_free-last500.pt",
+        "sha256": "ecc1585c745981647155c65ca983a22537abb2a4f71b8d838da1dcc79cce66c6"
+      },
+      "initial_hash": "bce0c3a6dd5e554691c3e4e10eeb7e9b8d510e955204d3b0ae7132e3962df8af",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "6a8a261b0486c8253c436b81c48e23c66f9182921d7c4e503bc24e6d4d2b630d",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120101,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-A_original-last500.pt",
+        "sha256": "57c65c014c8525862d91c9b041d351adefaadaf3e9e169d1670e28c35e61b83b"
+      },
+      "initial_hash": "478fa4001e12bc04dc63096bed874954aa7f3c18e13add3eb766f91b6a2645e9",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "f79d8f1ae5b18d451a284fbab79eaf32e6f33059fda7e6458cc2f622137c9b12",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120101,
+      "arm": "B1_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-B1_fomaml_context_free-last500.pt",
+        "sha256": "66602e53581962d907e1e1fb2fed01e9e27f0a590cca2cc7624075f6f158da0d"
+      },
+      "initial_hash": "6658ab66023a4276e3b4a7d9f9f5b40bd6b36bbddc2c65fecb3e5325aa5a7f7a",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "f79d8f1ae5b18d451a284fbab79eaf32e6f33059fda7e6458cc2f622137c9b12",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120101,
+      "arm": "B5_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-B5_fomaml_context_free-last500.pt",
+        "sha256": "55e2c879e2b844a8ab0183802a403926d0179624668fbae75a2bab357b41b7e4"
+      },
+      "initial_hash": "84439f89f11e6d115705482cd90e12f40cd1796e13fc976b3f63902c552b5522",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "f79d8f1ae5b18d451a284fbab79eaf32e6f33059fda7e6458cc2f622137c9b12",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120101,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120101-C_pooled_bc_context_free-last500.pt",
+        "sha256": "652b5f6963b98efc1667327f85bd9a569f02dd31df7a33508b8340baa5d72336"
+      },
+      "initial_hash": "1ee0b5d544437b698e2ebc9efa432544debc5b2d03229c336c14661ba7ea6945",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "f79d8f1ae5b18d451a284fbab79eaf32e6f33059fda7e6458cc2f622137c9b12",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120102,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-A_original-last500.pt",
+        "sha256": "f090bd610506af359ab64df7198f373be1e5abd9ee351c7df3fe3a25405c8e48"
+      },
+      "initial_hash": "289902da5cf3a83beb7808aaa43b70dbb800a4079f621ac8f941378321e36a83",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "12011494624670baeeed47a14854a0a9e6f0f5e11a3a948c0af321364c2a022a",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120102,
+      "arm": "B1_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-B1_fomaml_context_free-last500.pt",
+        "sha256": "43f955bd1e4d28dbbee87471a1925f95a7f552b8000bfacf281a84180dbaf519"
+      },
+      "initial_hash": "92e12f19e44b81e4c1d2f19efcc97b826a584d2da85a0ac26add8cfdcd922266",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "12011494624670baeeed47a14854a0a9e6f0f5e11a3a948c0af321364c2a022a",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120102,
+      "arm": "B5_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-B5_fomaml_context_free-last500.pt",
+        "sha256": "d8598d4ab0723065ba83215747270d90b1d0af8364617af14a00cff3d4e00c1d"
+      },
+      "initial_hash": "d7a4ae3445b7cdff011e661e1b21dbfd7913f83fa3ad9c67f97acf6db18f22ef",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "12011494624670baeeed47a14854a0a9e6f0f5e11a3a948c0af321364c2a022a",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120102,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120102-C_pooled_bc_context_free-last500.pt",
+        "sha256": "e8ef36e495f742a1d5fabbe0e288974349e0e7cabc3d3dbc44fca86561645914"
+      },
+      "initial_hash": "6e9ed2708ca8d28fcb165613f2b931b800003c0ce4125adf1f536dc916c7f82b",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "12011494624670baeeed47a14854a0a9e6f0f5e11a3a948c0af321364c2a022a",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120103,
+      "arm": "A_original",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-A_original-last500.pt",
+        "sha256": "a6705b39aeabaa9a66a5558d17214caf303c348dfef837a68c1316c474dd4b44"
+      },
+      "initial_hash": "29a9a55764c2e8b879aa067446f932178af9de85e236c06aa4ed20357f9031d4",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "385b6b3162c846a5224506e94ce059b7553d5db5e23599e255b538376fa22ffb",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120103,
+      "arm": "B1_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-B1_fomaml_context_free-last500.pt",
+        "sha256": "0b20f3cbf0258a24b08ef86eb325db521813078f909a00a5f3ef4831a12d7c71"
+      },
+      "initial_hash": "f26e3042a8293844845554ba4ace9e6078e03df06bae9fc8af309b3f2a17cc3e",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "385b6b3162c846a5224506e94ce059b7553d5db5e23599e255b538376fa22ffb",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120103,
+      "arm": "B5_fomaml_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-B5_fomaml_context_free-last500.pt",
+        "sha256": "e310e9b4875157f2b890d267d9330112fc2e8c15d319bfb89b901db457c7fa6e"
+      },
+      "initial_hash": "9a6ebabd6f108a66835b1e352320a4cf7f70fd209262c7de821cec5bd482c83a",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "385b6b3162c846a5224506e94ce059b7553d5db5e23599e255b538376fa22ffb",
+      "updates": 500
+    },
+    {
+      "probe": 1,
+      "seed": 2026120103,
+      "arm": "C_pooled_bc_context_free",
+      "checkpoint": {
+        "path": "/data/zl202621/KECRL/checkpoints/libero-v3-inner-horizon-20261201-v1/target-1-2026120103-C_pooled_bc_context_free-last500.pt",
+        "sha256": "a1de0c6af961208f872d56cd70f2a4f6a725e8124e353cea5ee65f7ae2248de0"
+      },
+      "initial_hash": "1eae6675837ad88e3a8ae880c892b0d9bc2cc809b6184bed3de5f61a0dfc26ca",
+      "frozen": "f6d36cce7c886c095459a9fa47a2a6d38de6b670e0cf07c39834e9b0c56d1570",
+      "batch_hash": "385b6b3162c846a5224506e94ce059b7553d5db5e23599e255b538376fa22ffb",
+      "updates": 500
+    }
+  ],
+  "source_initial_banks": {
+    "0": {
+      "task_id": 0,
+      "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "size_bytes": 44271,
+      "sha256": "cbbc73792ce546c9bec181fd328a411d3183074840b282671dee481511381d0a"
+    },
+    "1": {
+      "task_id": 1,
+      "task_name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "path": "/data/zl202621/KECRL/third_party/LIBERO/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "size_bytes": 44207,
+      "sha256": "9b6927b6ef03460ab055141e1a1154ad85e5e290058d8ed3a8a314aff911f864"
+    }
+  },
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-evaluation-preparation-results-2026-12-02.md",
+    "sha256": "302be58803bf055f7719243b90d3ae5adc80155308387eeee3d7b82a96fb9179"
+  },
+  "historical_tracked_dependencies_unchanged": [
+    "AGENTS.md",
+    "PROJECT_BIBLE.md",
+    "configs/libero-pickplace-static-template_v3.json",
+    "configs/libero-v3-outer200-science_v1.json",
+    "configs/libero_spatial_bc_policy_candidate_v1.json",
+    "configs/libero_spatial_dataset_manifest_v1.json",
+    "configs/libero_spatial_skill_family_candidate_v1.json",
+    "configs/libero_spatial_transfer_split_candidate_v1.json",
+    "experiments/__init__.py",
+    "experiments/analyze_libero_gripper_flip_pairs.py",
+    "experiments/analyze_libero_postgrasp_failure_records.py",
+    "experiments/analyze_libero_postgrasp_geometry.py",
+    "experiments/analyze_libero_source_internal_gripper_sign_margin_temporal.py",
+    "experiments/analyze_libero_task4_task7_evidence_decomposition.py",
+    "experiments/analyze_libero_task7_v2_v3_crosscheck.py",
+    "experiments/audit_libero_flip_replay.py",
+    "experiments/audit_libero_gripper_flip_pairs.py",
+    "experiments/audit_libero_pretrained_vision_control.py",
+    "experiments/audit_libero_v3_source_abc.py",
+    "experiments/audit_libero_v3_source_abc_eval_recovery.py",
+    "experiments/execute_libero_v3_source_abc.py",
+    "experiments/libero_action_chunk_execution_v5.py",
+    "experiments/libero_action_component_audit_execution.py",
+    "experiments/libero_component3_direction_neighbors.py",
+    "experiments/libero_eef_xyz_control_protocol.py",
+    "experiments/libero_flip_replay_protocol.py",
+    "experiments/libero_formal_execution.py",
+    "experiments/libero_formal_rollout.py",
+    "experiments/libero_formal_training.py",
+    "experiments/libero_formal_transfer_protocol_v2.py",
+    "experiments/libero_gripper_approach_video_protocol.py",
+    "experiments/libero_gripper_confirmation_protocol_v2.py",
+    "experiments/libero_gripper_flip_pair_protocol.py",
+    "experiments/libero_phase_history_neighbors.py",
+    "experiments/libero_postgrasp_determinism_protocol.py",
+    "experiments/libero_postgrasp_geometry_protocol.py",
+    "experiments/libero_postgrasp_geometry_protocol_v2.py",
+    "experiments/libero_postgrasp_temporal_protocol.py",
+    "experiments/libero_process_watchdog_v2.py",
+    "experiments/libero_random_shift_execution_v7.py",
+    "experiments/libero_random_shift_gpu0_evaluation_v7.py",
+    "experiments/libero_random_shift_prefix_execution_v7r2.py",
+    "experiments/libero_random_shift_prefix_gate_v7r2.py",
+    "experiments/libero_reset_reproducibility_protocol.py",
+    "experiments/libero_restricted_vision_paired_trace_protocol.py",
+    "experiments/libero_sequential_replay_protocol.py",
+    "experiments/libero_source_expert_component3_observability_access.py",
+    "experiments/libero_source_expert_component3_observability_protocol.py",
+    "experiments/libero_source_expert_late_translation_protocol.py",
+    "experiments/libero_spatial_readout_execution_v3.py",
+    "experiments/libero_task7_action_chunk_protocol_v5.py",
+    "experiments/libero_task7_action_component_audit_protocol.py",
+    "experiments/libero_task7_random_shift_protocol_v7.py",
+    "experiments/libero_task7_seed07_geometry_protocol.py",
+    "experiments/libero_task7_spatial_readout_protocol_v3.py",
+    "experiments/libero_task7_view_specific_readout_protocol_v4.py",
+    "experiments/libero_task7_window_focus_protocol_v6.py",
+    "experiments/libero_v3_context_free_abc_execution.py",
+    "experiments/libero_v3_context_free_abc_protocol.py",
+    "experiments/libero_v3_source_abc_eval_recovery.py",
+    "experiments/libero_v3_source_abc_execution.py",
+    "experiments/libero_v3_source_abc_protocol.py",
+    "experiments/libero_v3_source_abc_training_v2.py",
+    "experiments/libero_view_specific_readout_execution_v4.py",
+    "experiments/libero_window_focus_execution_v6.py",
+    "experiments/run_libero_bc_causal_alignment_diagnostic.py",
+    "experiments/run_libero_bc_closed_loop_attribution.py",
+    "experiments/run_libero_cnn_only_phase_replication_diagnostic.py",
+    "experiments/run_libero_conditional_coverage_audit.py",
+    "experiments/run_libero_eye_hand_robustness_pilot.py",
+    "experiments/run_libero_formal_transfer.py",
+    "experiments/run_libero_phase_gripper_loss_diagnostic.py",
+    "experiments/run_libero_postmaintenance_task7_A_rebuild.py",
+    "experiments/run_libero_pretrained_vision_control.py",
+    "experiments/run_libero_single_spi_bc_diagnostic.py",
+    "experiments/run_libero_source_expert_component3_observability.py",
+    "experiments/run_libero_source_expert_late_translation_readout.py",
+    "experiments/run_libero_source_internal_spt_spi_closed_loop_diagnostic.py",
+    "experiments/run_libero_source_internal_spt_spi_diagnostic_v2.py",
+    "experiments/run_libero_source_meta_query_generalization_diagnostic.py",
+    "experiments/run_libero_stratified_error_diagnostic.py",
+    "experiments/run_libero_task4_task7_full_policy_closed_loop_diagnostic.py",
+    "experiments/run_libero_task4_task7_stabilization_closed_loop.py",
+    "experiments/run_libero_v3_source_abc.py",
+    "experiments/run_libero_v3_source_abc_eval_recovery.py",
+    "pyproject.toml",
+    "scripts/check_environment.py",
+    "scripts/storage_env.sh",
+    "scripts/with_storage.sh",
+    "src/__init__.py",
+    "src/algorithms/__init__.py",
+    "src/algorithms/libero_bc_fomaml.py",
+    "src/algorithms/libero_bc_fomaml_context_free_outer200.py",
+    "src/algorithms/libero_bc_fomaml_context_free_v3.py",
+    "src/algorithms/libero_bc_fomaml_v3.py",
+    "src/algorithms/libero_bc_policy.py",
+    "src/algorithms/libero_cached_eef_policy.py",
+    "src/algorithms/libero_deterministic_pool.py",
+    "src/algorithms/libero_frozen_resnet18_policy.py",
+    "src/algorithms/libero_random_shift_v7.py",
+    "src/algorithms/libero_spatial_readout_policy_v3.py",
+    "src/algorithms/libero_window_focus_sampling_v6.py",
+    "src/algorithms/libero_windowed_resnet18_policy.py",
+    "src/continual_learning/__init__.py",
+    "src/continual_learning/contracts.py",
+    "src/environments/__init__.py",
+    "src/environments/crafter_adapter.py",
+    "src/environments/libero_adapter.py",
+    "src/environments/libero_causal_t1_dataset.py",
+    "src/environments/libero_dataset.py",
+    "src/environments/libero_initial_state_reader.py",
+    "src/environments/simulated.py",
+    "src/knowledge/__init__.py",
+    "src/knowledge/contracts.py",
+    "src/knowledge/evolution.py",
+    "src/skills/__init__.py",
+    "src/skills/contracts.py",
+    "src/skills/evolution.py",
+    "src/skills/libero_pick_place_spt.py",
+    "src/skills/libero_pick_place_spt_context_free_v3.py",
+    "src/skills/libero_pick_place_spt_v3.py",
+    "src/skills/models.py",
+    "tests/test_libero_initial_state_reader.py",
+    "tests/test_libero_process_watchdog_v2.py",
+    "tests/test_libero_v3_source_abc_eval_recovery.py",
+    "tests/test_libero_v3_source_abc_execution.py"
+  ],
+  "real_evaluation_started": false,
+  "real_execution_requires_explicit_command": true,
+  "later_partitions_unlocked": false,
+  "git_commit_or_push": false
+}

@@ -1,0 +1,91 @@
+{
+  "status": "technical_stop_0_of480_UUID_repair_bound_no_retry",
+  "at_UTC": "2026-12-02T13:35:33.344054+00:00",
+  "failed_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-gpu1-eval-binding_v2.json",
+    "sha256": "62209c8b67064ae68062e7d0655130c151ec78d346f6f0ca826ba4825d48e822"
+  },
+  "failed_output": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu1-eval-20261202-v2",
+  "stopped": {
+    "path": "/data/zl202621/KECRL/results/libero-v3-inner-horizon-gpu1-eval-20261202-v2/eval/stopped.json",
+    "sha256": "ed015db1bd1fa7a3ff544f022ab3616d9a0585fb5c45a4ab0170cf54cbcf8f76"
+  },
+  "supervisor_stop": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu1-evaluation-20261202-v2/run/stopped.json",
+    "sha256": "498c37f877f99ea32454920b1ef758191b7b88bfd49bb71daae27011849bf128"
+  },
+  "primary_console": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu1-evaluation-20261202-v2/run/primary.log",
+    "sha256": "2df33f2c0f6c6d5fbcb16f532d450d78a4caf1fb4f60475303c2b13a63dd72a7"
+  },
+  "actual_completed_operations": {
+    "models": 1,
+    "checkpoint_sha": 1,
+    "checkpoint_load": 1,
+    "weight_checks": 1,
+    "frozen_checks": 1,
+    "adapters": 0,
+    "resets": 0,
+    "episodes": 0,
+    "archive_writes": 0,
+    "stabilization_steps": 0,
+    "native_steps": 0,
+    "policy_forward": 0,
+    "policy_actions": 0,
+    "frozen_encoder": 0,
+    "spatial_readout": 0,
+    "observations": 0,
+    "initial_reads": 2,
+    "numeric_rows": 40,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "extra_render_calls": 0,
+    "sealed_role_reads": 0
+  },
+  "adapter_attempts": 1,
+  "driver_elapsed_not_available": true,
+  "stopped_ledger_elapsed_seconds": 1.029328141012229,
+  "completed_episodes": 0,
+  "continuation_gate": null,
+  "independent_480_audit_started": false,
+  "compatibility_probe": {
+    "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu1-evaluation-20261202-v2/compatibility-probe.json",
+    "sha256": "efde7313333bd2b879863d448fdc38390b4a21ecce701e10eeab013235168860"
+  },
+  "next_binding": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-gpu-uuid-eval-binding_v3.json",
+    "sha256": "fd3e4cb64fb9c3afa064ab61f11988e7b06d55506af508302f96f3efa1eaa3fe"
+  },
+  "next_dependency_count": 178,
+  "next_models": 24,
+  "next_episodes": 480,
+  "tests_passed": 42,
+  "full_repository_pytest": false,
+  "additional_repair_research_payload_reads": 0,
+  "additional_repair_research_payload_SHA": 0,
+  "additional_native_steps": 0,
+  "second_real_evaluation_started": false,
+  "next_real_run_requires_explicit_user_restart": true,
+  "validation_unlocked": false,
+  "heldout_unlocked": false,
+  "qualification_unlocked": false,
+  "report": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-evaluation-stop-and-repair-results-2026-12-02.md",
+    "sha256": "4912778a69bbf586e3aa0959bcd7f22765d9d28375cc7993323ce8e3dbbffb4c"
+  },
+  "validation": [
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu-uuid-preparation-20261202-v3/tests.log",
+      "sha256": "4aedab8f850c2cc87f3c142e55df845180e48a76b59cb6cce2a21999ad1675d6"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu-uuid-preparation-20261202-v3/tests.xml",
+      "sha256": "d1a4fe8165b478a3a6d4772a05d6b8cb410fcaa5ff578aad99655b91f976032b"
+    },
+    {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-gpu-uuid-preparation-20261202-v3/verification.json",
+      "sha256": "48f60a34b6d1068ed8faf12697ed8781ee25ce0db8265181e9dfe4c17a86087d"
+    }
+  ]
+}

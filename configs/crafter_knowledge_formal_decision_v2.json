@@ -1,0 +1,181 @@
+{
+  "version": 2,
+  "status": "central_scientific_parameters_locked_formal_execution_denied",
+  "original_draft": {
+    "path": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_protocol_v1.json",
+    "sha256": "d26dd9dd17de91a6c247a42fa61ab6001a52ddca8f73c273b338ec1e25b42a72"
+  },
+  "development_audit": {
+    "path": "/data/zl202621/KECRL/results/crafter-knowledge-formal-preparation-v1-20261202/audit.json",
+    "sha256": "96df304499190b2d52a711bf968b92e4d062bda97ddec043a90bd38aa491002c"
+  },
+  "root_count": 30,
+  "root_plan": "/data/zl202621/KECRL/configs/crafter_knowledge_formal_root_plan_v2.json",
+  "decision_basis": "fixed resource ceiling; not an effect-size-based replacement for the original197 power calculation",
+  "primary_endpoint": {
+    "endpoint": "在确认截止、终局评测前冻结每臂实际可用于正向规划的知识。独立评分每个槽含正确当前条目且无冲突错误条目，得分为正确槽数/3",
+    "comparison": "合法验证演化臂减无验证经验更新臂，经验组按同一独立机制正确性规则评分",
+    "independent_unit": "一个独立根种子的四臂配对 Agent 流，按根流计算一次差值",
+    "inference": "预设 N 的双侧配对均值差检验和 95% 区间，单一主对比。探索性结果和次要对比标注，确认性次要对比采用 Holm 校正",
+    "missing_or_budget_exhausted": "在预算上限缺失的候选计未决，仍保留分母。执行或角色故障按冻结规则停，记录物理成本和原因"
+  },
+  "primary_minimum_relevant_difference": 0.2,
+  "primary_alpha": 0.05,
+  "primary_unit": "root; three knowledge slots and15 final tasks are within-root measurements",
+  "scoring_fairness": "score content of actual planning views by the same independent mechanism rule; correct empirical entries count without requiring a verified confirmed label",
+  "power_claim_at_delta20_sd1_80_percent": false,
+  "diagnostic_effect_scope": {
+    "development_roots": 5,
+    "paired_scenes": 15,
+    "diagnostic_input_views": 3,
+    "correct_minus_wrong_success_percentage_points": 66.66666666666667,
+    "formal_primary_effect_estimated": false
+  },
+  "budget": {
+    "roots": 30,
+    "groups_per_root": 4,
+    "probe_pairs_per_root": 143,
+    "explicit_resets_per_root": 359,
+    "common_K0_steps_per_root": 780,
+    "nonverification_scheduled_steps_per_arm": 429,
+    "verified_scheduled_steps_per_root": 2509,
+    "per_arm_common_hard_cap": 2509,
+    "env_steps_per_root": 4576,
+    "root_wall_seconds_cap": 1200,
+    "env_steps_total": 137280,
+    "explicit_resets_total": 10770,
+    "probe_pairs_total": 4290,
+    "clone_cap_total": 85800,
+    "common_K0_steps_total": 23400,
+    "acquisition_tasks_total": 4680,
+    "final_downstream_episodes_total": 1800,
+    "serial_expected_hours": 6.356804314817661,
+    "serial_wall_cap_hours": 10.0,
+    "four_shard_root_counts": [
+      8,
+      8,
+      7,
+      7
+    ],
+    "largest_shard_expected_hours": 1.6951478172847096,
+    "largest_shard_wall_cap_hours": 2.6666666666666665,
+    "audit_and_score_wall_time": "separate bound still required; not included in projected worker time"
+  },
+  "planning_sensitivity": [
+    {
+      "roots": 24,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "delta": 0.2,
+      "assumed_root_difference_sd": 1.0,
+      "power_delta20_at_sd1": 0.15558114152304622,
+      "standardized_difference_for80": 0.5971841002912109,
+      "delta_for80_at_sd1": 0.5971841002912109,
+      "sd_for80_at_delta20": 0.33490509861610845,
+      "sample_sd1_t_interval_half_width": 0.42226296650431666,
+      "assumption": "independent normally distributed root differences; sensitivity only, not formal guarantee"
+    },
+    {
+      "roots": 30,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "delta": 0.2,
+      "assumed_root_difference_sd": 1.0,
+      "power_delta20_at_sd1": 0.18518338712591942,
+      "standardized_difference_for80": 0.5292356151130174,
+      "delta_for80_at_sd1": 0.5292356151130174,
+      "sd_for80_at_delta20": 0.37790351648441184,
+      "sample_sd1_t_interval_half_width": 0.3734061367580999,
+      "assumption": "independent normally distributed root differences; sensitivity only, not formal guarantee"
+    },
+    {
+      "roots": 197,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "delta": 0.2,
+      "assumed_root_difference_sd": 1.0,
+      "power_delta20_at_sd1": 0.7976886061258623,
+      "standardized_difference_for80": 0.2005891089485595,
+      "delta_for80_at_sd1": 0.2005891089485595,
+      "sd_for80_at_delta20": 0.9970631060098554,
+      "sample_sd1_t_interval_half_width": 0.14050924420279134,
+      "assumption": "independent normally distributed root differences; sensitivity only, not formal guarantee"
+    }
+  ],
+  "groups": [
+    "no_knowledge",
+    "static_initial",
+    "empirical_unverified",
+    "verified_evolution"
+  ],
+  "knowledge_contract": {
+    "known_correct_slot": "stone_pickaxe 的 wood≥1、stone≥1、table 邻近",
+    "initial_wrong_slot": "wood_pickaxe 的 wood≥2 起始要求",
+    "unknown_slot": "wood_sword",
+    "statistics": {
+      "n_min": 10,
+      "alpha_0": 1,
+      "beta_0": 1,
+      "confidence": 0.95,
+      "tau_confirm": 0.8,
+      "tau_reject": 0.2,
+      "interval_method": "clipped_normal_approximation_v1",
+      "first_pure_support_pass": 13
+    },
+    "required_claims": "每条关系需可达性、每个父条件的必要性和 start_role。保持条件若存在需新版本单独验证",
+    "temporal_role": "从同一初态进行对照、启动前单条件消融以及首次目标提交前单条件解除，结合公开阶段帧与合法性检查",
+    "correction": "在同范围下，旧阈值的必要性达到结构拒绝门，派生候选全命题已确认，然后记录 supersede 并更新检索视图",
+    "source_and_budget": "每个物理尝试独立记费再认证证据。同一基础世界对同一命题至多计一次有效观察。普通任务失败不构成反证"
+  },
+  "fixed_components": {
+    "learner_observation": "RGB64、公开库存、由 RGB 提取的 table 邻近性和共同公开目标/初始朝向简报",
+    "planner": "同一 DeterministicCrafterPlanner v2、CompositionPlannerV1 导航与固定平局规则",
+    "executor": "相同 PublicPrimitiveExecutor，0 参数更新",
+    "fallback": "每个公开合成子目标一次直接尝试，随后固定 noop、left、right、up、down 循环",
+    "independent_audit": "生产者持有阶段钩子与物理账本，独立评分器持有真值和原始轨迹。仅正式主、次终点封存后打分"
+  },
+  "scope": {
+    "mechanism": "Crafter 1.8.3 受控原子制作，从启动到首次目标库存写入，H=1",
+    "downstream": "独立受控原生合成链场景",
+    "generalization": "受控场景与冻结执行范围"
+  },
+  "roles": [
+    "initialization",
+    "acquisition",
+    "confirmation",
+    "final_downstream"
+  ],
+  "role_execution_access": {
+    "initialization": false,
+    "acquisition": false,
+    "confirmation": false,
+    "final_downstream": false
+  },
+  "scientific_decision_frozen": true,
+  "formal_scientific_freeze": false,
+  "execution_binding_complete": false,
+  "execution_allowed": false,
+  "formal_run_allowed": false,
+  "parameter_updates": 0,
+  "model_or_api_budget": 0,
+  "no_optional_stopping": true,
+  "no_significance_based_root_replacement": true,
+  "no_posthoc_N24_vs30_selection": true,
+  "missing_rule": "unresolved and budget-exhausted candidates retain the3-slot denominator; technical faults stop and retain costs, not replace roots silently",
+  "freeze_acceptance_requirements": [
+    "versioned native four-arm runner and independent mechanism/final scoring with all four roles implemented",
+    "explicit source dependency closure, runtime versions/assets and tests; preserve this decision and all historical SHA values",
+    "role scene manifests include seeds, worlds and realized layout/initial fingerprints; cross-role and development disjointness independently checked",
+    "K0 receipt shared byte-identically across the three knowledge arms; injected wrong prior retains distinct provenance",
+    "primary test formula and confidence interval, zero-variance/degenerate and incomplete-root rules fixed before payload access",
+    "confirmatory secondary family and multiplicity handling fixed; no selecting a successful test after inspecting formal results",
+    "global/arm/role counters and shared K0 charge once; no transfer of unused budget to outcome-guided extra probes",
+    "all acquisition and confirmation streams finish, knowledge snapshots and primary endpoints sealed, then separate final_downstream and scorer permits",
+    "synthetic full30-root four-arm flow, root and global maximum envelopes, fresh CPU audit and failure refusal",
+    "global immutable role manifest commitments and per-role permits precede access; no worker sees another root or a sealed future role",
+    "single explicit formal launch instruction after complete science and execution binding; no formal launch from this review freeze"
+  ],
+  "current_code_limit": "formal_scenes_v1 downstream generator accepts development only; current native runner is development-only",
+  "native_formal_env_steps_this_review": 0,
+  "formal_payload_reads_this_review": 0
+}

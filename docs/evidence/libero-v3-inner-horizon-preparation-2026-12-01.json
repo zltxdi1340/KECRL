@@ -1,0 +1,299 @@
+{
+  "status": "complete_protocol_implementation_and_zero_research_synthetic",
+  "date": "2026-12-01",
+  "formal_result": false,
+  "scientific_frozen": false,
+  "execution_bound": false,
+  "repo_head_at_preparation": "be058c29d8e0047da36120f609d75b24874119cb",
+  "definition": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-inner-horizon-science_v1.json",
+    "sha256": "a8f084eb876778310c3b5f97af05d0dddbfcf4d21779c10c0e64e174f6e24aae"
+  },
+  "component_pins": [
+    {
+      "path": "/data/zl202621/KECRL/src/algorithms/libero_bc_fomaml_inner_horizon_v1.py",
+      "sha256": "c5d31c40c47f5b3b93c5b0ea17dbc1c8c1c20ae7a24b9992adfde7cbe2456d4a"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_protocol.py",
+      "sha256": "92391e7f189b86c45b0025cefe106ff2bb34b132daecfcff4b615d5a71cb4430"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/libero_v3_inner_horizon_synthetic.py",
+      "sha256": "721c7652e70ef3452c4e2cce33ce849c15bcbd24dec2bd4f84c6053a5eeed924"
+    },
+    {
+      "path": "/data/zl202621/KECRL/experiments/benchmark_libero_v3_inner_horizon_synthetic.py",
+      "sha256": "5d1c374c1f0d7eac2350e57110b4b702af06e0170a1aa70094cec9f8df233212"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon.py",
+      "sha256": "5bb44b9191b166156c9ec5bb444278f3eb4d96a957d9258dd106b8def36180ea"
+    },
+    {
+      "path": "/data/zl202621/KECRL/tests/test_libero_v3_inner_horizon_benchmark.py",
+      "sha256": "6d7dfa4681e311ae32baf281748d4a9551ab94cdff2632d0a7c3c088d4b41dad"
+    }
+  ],
+  "protocol_document": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-plan-2026-12-01.md",
+    "sha256": "2feb91ddce9de03739e637ae68a847ca6dc24eb643c8ebc7d4cbd3a8f1f480fb"
+  },
+  "results_document": {
+    "path": "/data/zl202621/KECRL/docs/libero-v3-inner-horizon-synthetic-results-2026-12-01.md",
+    "sha256": "ddef266893cd01cfe07e69eaf1a961bccff50ced0c7c8183d94b1ce5b7876620"
+  },
+  "component_pins_are_not_a_scientific_dependency_closure": true,
+  "tests": {
+    "passed": 98,
+    "failed": 0,
+    "skipped": 0,
+    "initial_core_passed": 82,
+    "device_gate_passed": 12,
+    "junit": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/pytest-final.xml",
+      "sha256": "06db3bc7d0fbb9e74ccbf6824308cd3eb6f10cb628a2739ea69666e1307c7aa3"
+    },
+    "console": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/tests-final.log",
+      "sha256": "523aaace15aa2821c610d7e713cfe79919858127f6d04b9165e1718b9dbe1d86"
+    }
+  },
+  "synthetic": {
+    "parameters_executed": 1,
+    "planned_policy_parameters": 1499144,
+    "primary": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/synthetic-flow-final/synthetic-primary.json",
+      "sha256": "bff6339f1415849211d4eb29ed6cebe8c6aa1bb499fd0dc19d0e1a4fd8b160c1"
+    },
+    "audit": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/synthetic-flow-final/synthetic-audit.json",
+      "sha256": "19470972f54072617e03024582d8f858a6cf554e8fda8d2b2aec83f5bdce23d8"
+    },
+    "collection": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/synthetic-evidence-collection-final.json",
+      "sha256": "d5f3b488a9928ef18fb44bc00ee03bf05536afddc05765e1a3249965864d557b"
+    },
+    "independent_checks": 169392,
+    "independent_processes": true,
+    "actual_operation_counts": {
+      "disposable_source_sgd_updates": {
+        "attempted": 28800,
+        "completed": 28800
+      },
+      "identity_pullback_vectors": {
+        "attempted": 14400,
+        "completed": 14400
+      },
+      "mock_episodes": {
+        "attempted": 480,
+        "completed": 480
+      },
+      "mock_native_budget_charges": {
+        "attempted": 146400,
+        "completed": 146400
+      },
+      "source_data_gradient_calls": {
+        "attempted": 48000,
+        "completed": 48000
+      },
+      "source_forwards": {
+        "attempted": 48000,
+        "completed": 48000
+      },
+      "source_outer_optimizer_updates": {
+        "attempted": 3600,
+        "completed": 3600
+      },
+      "target_adaptation_updates": {
+        "attempted": 12000,
+        "completed": 12000
+      },
+      "target_backward_calls": {
+        "attempted": 12000,
+        "completed": 12000
+      },
+      "target_forwards": {
+        "attempted": 12000,
+        "completed": 12000
+      }
+    },
+    "mock_evaluation_episodes": 480,
+    "mock_native_step_budget_charges": 146400,
+    "model_forwards_in_audit": 0,
+    "autograd_calls_in_audit": 0,
+    "optimizer_steps_in_audit": 0
+  },
+  "timings": {
+    "cpu": {
+      "artifact": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/timing-cpu.json",
+        "sha256": "3f3d6364dd3b7deefb00346a8322ee0afff3c7786222f1981257389442027d2e"
+      },
+      "summary": {
+        "TF32": false,
+        "deterministic": true,
+        "device": "cpu",
+        "dtype": "float32",
+        "excluded_costs": [
+          "HDF5",
+          "real_cache_rebuild",
+          "checkpoint_IO",
+          "environment",
+          "independent_audit"
+        ],
+        "formal_result": false,
+        "frozen_state_unchanged": true,
+        "hardware": {
+          "device": "cpu",
+          "threads": 1
+        },
+        "parameters": 1499144,
+        "peak_CUDA_allocated_bytes": 0,
+        "projected_head_only_seconds": {
+          "source": 1648.3627265319228,
+          "target": 369.65956818312407,
+          "total": 2018.0222947150469
+        },
+        "projection_is_wall_cap": false,
+        "public_weight_loads": 0,
+        "real_native_steps": 0,
+        "real_policy_updates": 0,
+        "research_payload_SHA": 0,
+        "research_payload_reads": 0,
+        "source": {
+          "B1_fomaml_context_free": {
+            "mean_seconds": 0.29426073099602945,
+            "measured_seconds": [
+              0.29025729902787134,
+              0.29826416296418756
+            ],
+            "warmup_seconds": 0.342272641020827
+          },
+          "B5_fomaml_context_free": {
+            "mean_seconds": 0.7945263514702674,
+            "measured_seconds": [
+              0.7928753179730847,
+              0.79617738496745
+            ],
+            "warmup_seconds": 0.7929186240071431
+          },
+          "C_pooled_bc_context_free": {
+            "mean_seconds": 0.28484852297697216,
+            "measured_seconds": [
+              0.2846075569977984,
+              0.28508948895614594
+            ],
+            "warmup_seconds": 0.2887868359684944
+          }
+        },
+        "status": "complete_blank_v3_cached_feature_timing",
+        "synthetic_source_SGD": 72,
+        "synthetic_source_data_gradients": 120,
+        "synthetic_source_outer_updates": 9,
+        "synthetic_target_updates": 3,
+        "target": {
+          "measured_seconds": [
+            0.0309565489878878,
+            0.030653379042632878
+          ],
+          "warmup_seconds": 0.030914995993953198
+        }
+      }
+    },
+    "gpu0": {
+      "artifact": {
+        "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/timing-gpu0.json",
+        "sha256": "bc4f80eff8aeb94a006d52f150ada2dae42860d7b3266d9a31e50e84db5677de"
+      },
+      "summary": {
+        "TF32": false,
+        "deterministic": true,
+        "device": "cuda:0",
+        "dtype": "float32",
+        "excluded_costs": [
+          "HDF5",
+          "real_cache_rebuild",
+          "checkpoint_IO",
+          "environment",
+          "independent_audit"
+        ],
+        "formal_result": false,
+        "frozen_state_unchanged": true,
+        "hardware": {
+          "compute_processes": 0,
+          "idle_memory_MiB": 15,
+          "idle_utilization_percent": 0,
+          "physical_gpu": 0,
+          "uuid": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe"
+        },
+        "parameters": 1499144,
+        "peak_CUDA_allocated_bytes": 440640512,
+        "projected_head_only_seconds": {
+          "source": 279.03822537045926,
+          "target": 44.316738029010594,
+          "total": 323.35496339946985
+        },
+        "projection_is_wall_cap": false,
+        "public_weight_loads": 0,
+        "real_native_steps": 0,
+        "real_policy_updates": 0,
+        "research_payload_SHA": 0,
+        "research_payload_reads": 0,
+        "source": {
+          "B1_fomaml_context_free": {
+            "mean_seconds": 0.05793775248457678,
+            "measured_seconds": [
+              0.05809747497551143,
+              0.05777802999364212
+            ],
+            "warmup_seconds": 0.46192359703127295
+          },
+          "B5_fomaml_context_free": {
+            "mean_seconds": 0.11857877598959021,
+            "measured_seconds": [
+              0.11872531397966668,
+              0.11843223799951375
+            ],
+            "warmup_seconds": 0.12007758801337332
+          },
+          "C_pooled_bc_context_free": {
+            "mean_seconds": 0.056015326001215726,
+            "measured_seconds": [
+              0.05591212399303913,
+              0.05611852800939232
+            ],
+            "warmup_seconds": 0.056254024035297334
+          }
+        },
+        "status": "complete_blank_v3_cached_feature_timing",
+        "synthetic_source_SGD": 72,
+        "synthetic_source_data_gradients": 120,
+        "synthetic_source_outer_updates": 9,
+        "synthetic_target_updates": 3,
+        "target": {
+          "measured_seconds": [
+            0.0037189709837548435,
+            0.0036671520210802555
+          ],
+          "warmup_seconds": 0.010989946022164077
+        }
+      }
+    }
+  },
+  "environment": {
+    "artifact": {
+      "path": "/data/zl202621/KECRL/logs/libero-v3-inner-horizon-protocol-20261201-v1/environment-cpu.json",
+      "sha256": "8540dc1c5682e269d5dfceed92867ccdbc3224563f6edf0131c8fb0ea1e5dfb5"
+    },
+    "scope": "CPU check with CUDA hidden; GPU0 validated separately"
+  },
+  "research_payload_reads": 0,
+  "research_payload_SHA": 0,
+  "research_optimizer_updates": 0,
+  "research_native_steps": 0,
+  "research_evaluation_episodes": 0,
+  "historical_checkpoints_or_results_rewritten": false,
+  "real_training_authorized": false,
+  "next_stage": "coordinate stable dependency freeze; implement research execution guards and independent audits"
+}

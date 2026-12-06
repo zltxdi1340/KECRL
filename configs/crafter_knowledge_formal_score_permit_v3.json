@@ -1,0 +1,1 @@
+{"backend":"native","binding_sha256":"643c544b3fa27e4d6dc0fbeac89992f168d34e9e1e86b3b08d2ea8db942742ae","formal_launch":false,"purpose":"score","roles":["initialization","acquisition","confirmation","final_downstream"],"schema_version":"crafter_formal_manifests_v2","seal_sha256":"ad45ab0f5f0339d7642138ddbf0ecf164808b070bd82000bb5542eeacf19141a","shard":null}

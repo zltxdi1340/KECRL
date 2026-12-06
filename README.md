@@ -1,3 +1,23 @@
+**Crafter 正式知识演化实验已完成并纳入项目归档（2026-12-06）。** 30 个配对根流均通过独立只读审计。固定执行器下，验证演化与经验更新的正确知识槽分别为 90/90 和 60/90，每根差值均为 +33.33 个百分点。预注册零方差规则下，主终点的 p 值与 95% 区间均为空，次要确认性门控封闭。终局成功 450/450 对 130/450，作为观察性结果报告。正式评分覆盖 114,296 步，含中断成本的项目计费为 114,523/137,280 步。 [正式结果](docs/crafter-knowledge-formal-final-results-2026-12-05.md) [项目总归档](docs/archive/README.md)
+
+Crafter完整科学冻结与知识阶段许可已签发（2026-12-03）：[签发结果、SHA和专线交接](docs/crafter-knowledge-formal-grants-results-2026-12-03.md)。原119项闭包及12项凭证匹配，原189项回归证据保持；新增18项阶段审计测试和新CPU合成知识阶段重放通过。托管生成120份原生角色定义、3570场景，独立几何/初态/配对预检通过；原生构造/step均0。N30、8/8/7/7、137280 step与原统计规约保持。完整科学冻结和执行绑定、四份knowledge许可已落盘，仅准入initialization/acquisition/confirmation。补齐不读取终局、不计算效应的知识阶段独立审计；final/score许可未签发，正式worker尚未启动。下方保留历史。
+
+Crafter正式实验中央裁决锁定（2026-12-03）：[N30、功效复核、四角色冻结准入与专线执行清单](docs/crafter-knowledge-formal-central-decision-2026-12-03.md)。采用30个事前配对根流，137280 step，四CPU分片8/8/7/7；预计最慢1.70小时、硬上限2.67小时，另计审计评分。开发66.7个百分点来自5根流的预置诊断视图，不作为正式知识主效应；原SD=1/差异0.20下N30配对t模型功效约18.5%，不声称80%。21项合成测试、45项当前设计显式依赖完成中央裁决冻结，原草案SHA保持。完整正式科学/执行绑定尚未签发：四角色原生入口、真实场景隔离清单、统计边界及独立评分须先补齐；initialization/acquisition/confirmation/final_downstream均封存，正式载荷/环境step/模型更新0。下方保留历史。
+
+**LIBERO Adam-Reptile held-out 盲测已完成（2026-12-06）。** 540 条轨迹均通过独立审计。A、C′、R 分别成功 52/180、63/180、73/180。R 对 C′ 净增 10 条，对 A 净增 21 条。task8 相对 C′ 减少 1 条，seed 2026120401 相对两个基线均退化。原 validation 继续门仍未通过。 [终局报告](docs/libero-v3-adam-reptile-heldout-results-2026-12-06.md)
+
+LIBERO K1/K5四臂480条真实闭环与独立审计完成（2026-12-03整理）：[全部结果、原继续门与证据](docs/libero-v3-inner-horizon-evaluation-results-2026-12-03.md)。同批A/K1/K5/C′分别53/33/43/70（各120）；K5对A−10、对C′−27，继续门未通过；对K1+10仅为描述，逐seed增量0/+10/0。480条、113025物理步、14682项独立CPU核对及111105帧摘要通过，24模型前后签名保持；评估/审计墙钟2623.643/51.296秒。UUID-v3绑定178项依赖及凭证链保持，GPU1单次授权重启完成；旧中止现场保留。训练/HDF5/封存角色读取0，本轮停止，不追加预算或解封validation/held-out/资格，不更新活动SPT/Knowledge或注册Module。下方保留历史。
+
+LIBERO K1/K5四臂评估技术中止并完成设备映射修复（2026-12-02）：[准确计数、原因与新绑定](docs/libero-v3-inner-horizon-evaluation-stop-and-repair-results-2026-12-02.md)。GPU1-v2在首个环境构造时被robosuite导入检查拒止；已读2银行40行和首个A臂last500，reset/模型前向/物理步/更新均0，完成0/480，继续门未判定。原现场和绑定保留，无自动重试。CUDA UUID选择的零载荷导入预检通过，UUID-v3新绑定178项依赖、42项设备/适配测试通过；修复准备未追加真实载荷或环境step，第二次真实评估尚未启动，需明确重新启动。validation/held-out与原500/5/MSE/继续门保持。下方保留历史。
+
+LIBERO K1/K5四臂480条评估准备与绑定完成（2026-12-02）：[矩阵、包络与访问契约](docs/libero-v3-inner-horizon-evaluation-contract-2026-12-02.md)、[110项验证与执行绑定](docs/libero-v3-inner-horizon-evaluation-preparation-results-2026-12-02.md)。新480条/146400步配置，158项显式依赖含完整训练142项闭包，墙钟4800秒；完整人造包络与新CPU进程11329项核对、144480帧摘要通过。24份已审计last500与两银行仅复制声明，不读或重哈希真实载荷；物理步/训练/真实闭环0。下一步检查GPU0空闲及UUID后明确启动一次480条评估，原K5对A/C′继续门保持，K5−K1单列描述，后续分区封存。
+
+LIBERO K1/K5四臂真实训练与独立CPU审计完成（2026-12-02）：[实际预算、42份端点与证据](docs/libero-v3-inner-horizon-training-results-2026-12-02.md)。GPU0完成3600次source外更新、48000次数据梯度、28800次临时SGD、14400次恒等拉回和12000次目标适应，生成18份source last200与24份target last500；新CPU进程776212项核对通过，24份目标初始化逐字节对齐。训练/审计墙钟3409.295/13.050秒，折内probe query、初态和物理步0，无自动重试。尚无闭环结果或K5收益结论；下一步另建四臂480条source评估绑定，原继续门及后续分区封存保持。
+
+LIBERO K1/K5白名单科学冻结与四臂训练绑定完成（2026-12-02）：[方法、访问门与9000秒上限](docs/libero-v3-inner-horizon-execution-contract-2026-12-02.md)、[验证与绑定结果](docs/libero-v3-inner-horizon-freeze-and-execution-results-2026-12-02.md)。123项科学、142项训练依赖采用显式白名单，隔离并行新增文件；145项定向回归与764830项独立CPU核对通过。小网络完整执行3600 source＋12000 target更新并生成42份人造端点；研究载荷读取/SHA、真实更新与物理步均0。下一步按绑定先验GPU0空闲门，再单次真实训练和CPU审计；尚无480条评估绑定，后续分区继续封存。
+
+LIBERO K1/K5协议实现与合成验证完成（2026-12-01）：[算法、数据门与新预算](docs/libero-v3-inner-horizon-plan-2026-12-01.md)、[98项测试及独立人造审计](docs/libero-v3-inner-horizon-synthetic-results-2026-12-01.md)。同批四臂A/B1/B5/C，K5重用同一support batch、终端query一阶梯度；三新seed的空白v3容量与初始化配对通过。完整人造流程实际3600 source＋12000 target更新，经新CPU进程169392项解析核对；480项模拟评估未解锁后续数据。CPU/GPU0仅人造特征计时，未读取或哈希研究载荷，研究Policy更新/物理步0；尚未科学冻结或研究执行绑定。下一步协调代码稳定窗口，完成依赖冻结与研究执行层适配。
+
 三环境 ICML 投稿计划已修订（2026-12-01）：[完整排期、实验矩阵与通过条件](docs/kecrl-three-environment-icml-plan-2026-12-01.md)。Crafter 验证知识演化、LIBERO 验证技能演化、RoboCasa365 验证联合闭环；S-only 更新共享 SPT，四臂均可学习 Policy 并注册合格 Module。统一资源上限并报告实际消耗。LIBERO 同批保留 K=1/K=5 机制对照，计划为 24 个目标 Policy、480 条评估，具体预算待新协议冻结；历史 C′86/120 不作固定及格线。12/14 检查可行性，1/11 目标冻结数据；本次仅修订计划，未启动研究运行。
 
 三环境研究分工确认（2026-12-01，用户明确）：**Crafter 独立验证 Knowledge Evolution，LIBERO 验证 SPT/SPI Skill Evolution，RoboCasa365 验证 Knowledge–Skill 双演化闭环。** Crafter 研究 Agent 能否通过与环境交互、证据验证及知识修正，持续完善环境机制知识，不要求接入 SPT/SPI 或 Module 资格流程；RoboCasa365 承担联合消融、Module 资格与后续复用的系统证据。论文范围采用完整 KECRL，具体实验门槛与预算仍须事前冻结，详见[当前研究路线](docs/research-roadmap-2026-10-20.md)。不开展 Continual World；下方旧四环境路线保留为历史。原 LIBERO 未过门结论、固定 v3/500/5/原 MSE 及数据封存要求保持。
@@ -454,10 +474,8 @@ task 4 前缀复现已修复：补采需保留原环境的重置顺序，原生�
 
 ## Crafter historical status
 
-The Crafter work remains a diagnostic and Knowledge Evolution line; no wood Module has passed its complete qualification contract. Read the [archive index](docs/archive/README.md) before interpreting historical reports. Raw RGB traces, features, checkpoints and repeated run directories remain on the experiment host rather than in the source archive.
+Wood Module qualification remains incomplete in the historical Crafter diagnostics. Raw RGB traces, features, checkpoints and repeated run directories remain on the experiment host. [Archive index](docs/archive/README.md)
 
 The previous Crafter SPT/SPI transfer pilots, PPO calibration, RGB audits and failure-attribution reports are historical calibration and remain available under `docs/archive/crafter/`. They do not qualify a natural Crafter Module or validate full KECRL.
-
-**LIBERO Adam-Reptile held-out 盲测已完成（2026-12-06）。** 540 条轨迹均通过独立审计。A、C′、R 分别成功 52/180、63/180、73/180。R 对 C′ 净增 10 条，对 A 净增 21 条。task8 相对 C′ 减少 1 条，seed 2026120401 相对两个基线均退化。原 validation 继续门仍未通过。 [终局报告](docs/libero-v3-adam-reptile-heldout-results-2026-12-06.md)
 
 **LIBERO 三阶段归档（2026-12-06）。** source、validation 与上述 held-out 结果的审计及完成回执已固定。 [机器归档索引](docs/evidence/libero-v3-formal-archive-index-2026-12-06.json)

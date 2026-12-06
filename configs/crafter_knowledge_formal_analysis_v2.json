@@ -1,0 +1,23 @@
+{
+  "schema_version": "crafter_formal_analysis_v2",
+  "fixed_n": 30,
+  "root_unit": "同一根种子的四臂配对 Agent 流",
+  "alpha_two_sided": 0.05,
+  "minimum_relevant_difference": 0.20,
+  "interval_level": 0.95,
+  "primary": {"metric": "active_correct_slots_over_3", "positive": "verified_evolution", "negative": "empirical_unverified"},
+  "secondary_family": [
+    {"id": "S1_coverage_vs_static", "metric": "active_correct_slots_over_3", "positive": "verified_evolution", "negative": "static_initial"},
+    {"id": "S2_final_success_vs_empirical", "metric": "final_success_over_15", "positive": "verified_evolution", "negative": "empirical_unverified"},
+    {"id": "S3_final_savings_vs_empirical", "metric": "deadline_charged_steps_over_195", "positive": "empirical_unverified", "negative": "verified_evolution"}
+  ],
+  "primary_test": "对 30 个根流固定配对差值计算样本方差、t=mean/(s/sqrt(30))、df=29 双侧 p 和 mean±t(.975,29)*s/sqrt(30)。区间不裁剪",
+  "zero_variance": "完整但零方差时保留点估计，p、t、95% 区间记 null，禁止显著声明或切换检验。相同非零差值也按此规则",
+  "unresolved_scientific": "合法但未决、预算到期、缺少候选保留三个槽位分母。空槽计零。正常终局失败按冻结截止步数计入 S3",
+  "technical_missing": "保留全部 30 根流身份、进度、故障与已执行成本。该对比缺失任何根流时推断不可用，报告已观测均值及缺失差值取 [-1,1] 的全 30 根识别界。确认前故障不开放该根终局，终局故障不抹去已封存知识主终点",
+  "secondary_adjustment": "固定三个双侧比较用 Holm，缺失或退化的 p 按 1 进入校正。只有主终点通过双侧检验且相应 Holm p≤0.05 才允许确认性次要推断",
+  "no_optional_stopping": true,
+  "audit_wall_seconds_cap": 1800,
+  "parameter_updates": 0,
+  "formal_run_allowed": false
+}

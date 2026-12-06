@@ -1,0 +1,299 @@
+{
+  "protocol_id": "crafter_knowledge_formal_protocol_v1",
+  "draft_revision": "1.1",
+  "date": "2026-12-02",
+  "status": "draft_not_frozen",
+  "execution_allowed": false,
+  "formal_run_allowed": false,
+  "formal_scientific_freeze": false,
+  "initialization_payload_access": false,
+  "confirmation_payload_access": false,
+  "final_downstream_payload_access": false,
+  "parameter_updates": 0,
+  "device": "cpu",
+  "threads": 1,
+  "model_or_api_budget": 0,
+  "scope": {
+    "mechanism": "Crafter 1.8.3 受控原子制作，从启动到首次目标库存写入，H=1",
+    "downstream": "独立受控原生合成链场景",
+    "generalization": "受控场景与冻结执行范围"
+  },
+  "evidence": {
+    "v7_source": "/data/zl202621/KECRL/results/crafter-knowledge-variance-v7-20261202",
+    "v7_index_sha256": "39aa4f98121fd54d4dec390c57fdd102173a362fb654b71432a36adaa88f6aea",
+    "v7_draft_copy": "results/crafter-knowledge-formal-preparation-v1-20261202/formal-draft-before-v1.json",
+    "v7_draft_sha256": "9acac3849f6ce9bedd01475798276f0188ab40e6c004c0b5ada4ce55b90ead55",
+    "development_v1_source": "results/crafter-knowledge-formal-development-v1-20261202",
+    "development_v1_index_sha256": "3689dc438590f13360460d037347ad7745b4ee2598656506ec151d79e9ac0427",
+    "development_v1_audit": "results/crafter-knowledge-formal-preparation-v1-20261202/audit.json",
+    "development_v1_audit_sha256": "96df304499190b2d52a711bf968b92e4d062bda97ddec043a90bd38aa491002c",
+    "development_v1_preflight": "results/crafter-knowledge-formal-preparation-v1-20261202/preflight.json"
+  },
+  "groups": [
+    "no_knowledge",
+    "static_initial",
+    "empirical_unverified",
+    "verified_evolution"
+  ],
+  "knowledge_views": {
+    "no_knowledge": "共同公开目标与固定回退，知识视图为空",
+    "static_initial": "原样保留共同 K0",
+    "empirical_unverified": "共同 K0 与依公开成功提出的候选，按最小观测成功阈值和固定 ID 选择",
+    "verified_evolution": "共同 K0 的正确证据经原生恢复，收集合法证据，使用 current confirmed，并投影 supersede 谱系",
+    "shared_K0": "后 3 组均接收同一经初始化取证的正确条目及显式注入的 wood≥2 错误候选。注入条目作为共同实验规划先验，独立标记，原生计数为零，直到合法修正"
+  },
+  "fixed_components": {
+    "learner_observation": "RGB64、公开库存、由 RGB 提取的 table 邻近性和共同公开目标/初始朝向简报",
+    "planner": "同一 DeterministicCrafterPlanner v2、CompositionPlannerV1 导航与固定平局规则",
+    "executor": "相同 PublicPrimitiveExecutor，0 参数更新",
+    "fallback": "每个公开合成子目标一次直接尝试，随后固定 noop、left、right、up、down 循环",
+    "independent_audit": "生产者持有阶段钩子与物理账本，独立评分器持有真值和原始轨迹。仅正式主、次终点封存后打分"
+  },
+  "knowledge_contract": {
+    "known_correct_slot": "stone_pickaxe 的 wood≥1、stone≥1、table 邻近",
+    "initial_wrong_slot": "wood_pickaxe 的 wood≥2 起始要求",
+    "unknown_slot": "wood_sword",
+    "statistics": {
+      "n_min": 10,
+      "alpha_0": 1,
+      "beta_0": 1,
+      "confidence": 0.95,
+      "tau_confirm": 0.8,
+      "tau_reject": 0.2,
+      "interval_method": "clipped_normal_approximation_v1",
+      "first_pure_support_pass": 13
+    },
+    "required_claims": "每条关系需可达性、每个父条件的必要性和 start_role。保持条件若存在需新版本单独验证",
+    "temporal_role": "从同一初态进行对照、启动前单条件消融以及首次目标提交前单条件解除，结合公开阶段帧与合法性检查",
+    "correction": "在同范围下，旧阈值的必要性达到结构拒绝门，派生候选全命题已确认，然后记录 supersede 并更新检索视图",
+    "source_and_budget": "每个物理尝试独立记费再认证证据。同一基础世界对同一命题至多计一次有效观察。普通任务失败不构成反证"
+  },
+  "data_roles": {
+    "development": {
+      "status": "complete",
+      "admissible_for_confirmation": false
+    },
+    "initialization": {
+      "status": "manifest_and_permit_pending",
+      "core_role": "acquisition",
+      "pairs_per_root": 39,
+      "sampling": "13 个独立基础场景，每个正确 stone_pickaxe 条件一对探针",
+      "producer": "experiments/crafter_knowledge_formal_producer_v1.py::execute_initialization"
+    },
+    "acquisition": {
+      "status": "formal_manifest_pending",
+      "opportunities_per_arm_per_root": 39,
+      "max_steps_per_task_including_noop": 6,
+      "role_boundary": "只从普通公开交互提出候选，知识确认使用另外的冻结清单"
+    },
+    "confirmation": {
+      "status": "sealed_not_materialized",
+      "core_role": "confirmation",
+      "max_probe_pairs_per_root": 104,
+      "reserved_pairs_by_slot": {
+        "discover_sword": 26,
+        "verify_derived_pickaxe": 26,
+        "counter_wrong_wood2": 13,
+        "maintain_stone_pickaxe": 39
+      },
+      "role_boundary": "独立清单绑定并获得确认执行授权后才读取。没有可用候选或合法证据的槽位记未决"
+    },
+    "final_downstream": {
+      "status": "sealed_not_materialized",
+      "episodes_per_arm_per_root": 15,
+      "step_budgets_including_initial_noop": [
+        9,
+        13,
+        17
+      ],
+      "episodes_per_budget": 5,
+      "objective": "原生木镐、使用木镐采石、石镐合成链，四臂从相同初态运行",
+      "role_boundary": "提交冻结知识快照后由独立评测器运行。全程保持知识固定"
+    },
+    "strict_disjointness": [
+      "数据分区之间独立种子、base world 和布局/初态指纹。开发证据的标签不可提升",
+      "四臂同一根流内配对且核对各分区距离、朝向及合法可达性分布",
+      "冻结评测场景须从独立分区生成并审核，开发布局只供设计和预算验证"
+    ]
+  },
+  "primary_endpoint_candidate": {
+    "endpoint": "在确认截止、终局评测前冻结每臂实际可用于正向规划的知识。独立评分每个槽含正确当前条目且无冲突错误条目，得分为正确槽数/3",
+    "comparison": "合法验证演化臂减无验证经验更新臂，经验组按同一独立机制正确性规则评分",
+    "independent_unit": "一个独立根种子的四臂配对 Agent 流，按根流计算一次差值",
+    "inference": "预设 N 的双侧配对均值差检验和 95% 区间，单一主对比。探索性结果和次要对比标注，确认性次要对比采用 Holm 校正",
+    "missing_or_budget_exhausted": "在预算上限缺失的候选计未决，仍保留分母。执行或角色故障按冻结规则停，记录物理成本和原因"
+  },
+  "metrics": {
+    "confirmed_coverage": "correct confirmed schema slots / 3 per root",
+    "confirmed_precision": "correct confirmed / all confirmed; 0/0 is null",
+    "correction": "wrong experimental slots replaced by correctly confirmed mechanisms / wrong slots",
+    "costs": "once per actual task/probe attempt; reset, step, clone, wall and repair costs separate",
+    "downstream": "按根流配对的终局成功率、共同截止点内的已耗步数和双成功配对的完成步数差",
+    "false_change": "legally confirmed correct initial items changed/retracted / legally confirmed correct initial items; 0/0 null",
+    "false_confirmation": "false candidates confirmed / false candidates; record prior/new origins separately",
+    "unresolved": "unresolved required atomic claims / registered claims",
+    "active_correct_coverage": "每根流每组当前用于规划的正确且无冲突机制槽/3，独立评分",
+    "scope": "知识槽与原子命题单列。跨条件重复报告根流数；空分母报告 null"
+  },
+  "development_measurements": {
+    "independent_roots": 5,
+    "paired_multistep_scenes": 15,
+    "native_env_steps": 1698,
+    "explicit_resets": 109,
+    "wall_seconds": 182.69387531100074,
+    "probe_counts": {
+      "clone": 1200,
+      "construct": 64,
+      "controlled_rebuild": 64,
+      "env_step": 1200,
+      "probe": 64,
+      "reset": 64
+    },
+    "task_counts": {
+      "construct": 45,
+      "controlled_rebuild": 45,
+      "env_step": 498,
+      "reset": 45
+    },
+    "physical_outcomes": {
+      "FOUND": 5,
+      "PROVEN_UNREACHABLE": 59
+    },
+    "K0_calibration": {
+      "contexts": 13,
+      "pairs": 39,
+      "env_steps": 780
+    },
+    "task_success_by_diagnostic_view": {
+      "public_fallback": {
+        "denominator": 15,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "wood1_view": {
+        "denominator": 15,
+        "numerator": 15,
+        "value": 1.0
+      },
+      "wood2_view": {
+        "denominator": 15,
+        "numerator": 5,
+        "value": 0.3333333333333333
+      }
+    },
+    "extra_steps_across_scenes": {
+      "maximum": 9,
+      "mean": 4.333333333333333,
+      "minimum": 0,
+      "n": 15,
+      "sample_sd": 2.690370836538197,
+      "sample_variance": 7.238095238095238,
+      "values": [
+        2,
+        4,
+        7,
+        0,
+        6,
+        6,
+        2,
+        4,
+        9,
+        0,
+        6,
+        6,
+        2,
+        4,
+        7
+      ]
+    },
+    "root_paired_extra_steps": {
+      "maximum": 5,
+      "mean": 4.333333333333333,
+      "minimum": 4,
+      "n": 5,
+      "sample_sd": 0.408248290463863,
+      "sample_variance": 0.16666666666666666,
+      "values": [
+        4.333333333333333,
+        4,
+        5,
+        4,
+        4.333333333333333
+      ]
+    },
+    "root_paired_success_difference": {
+      "maximum": 0.6666666666666666,
+      "mean": 0.6666666666666666,
+      "minimum": 0.6666666666666666,
+      "n": 5,
+      "sample_sd": 0.0,
+      "sample_variance": 0.0,
+      "values": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    "joint_successes": 5,
+    "joint_success_extra_steps": {
+      "max": 9,
+      "mean": 7,
+      "min": 6
+    },
+    "knowledge_role": "全部 development，原生正式证据计数 0，恢复通过"
+  },
+  "proposed_freeze_parameters": {
+    "real_main_budget_per_arm_per_root_env_step": 2509,
+    "common_K0_env_step": 780,
+    "nonverification_arm_scheduled_env_step": 429,
+    "global_per_root_env_step": 4576,
+    "explicit_reset_per_root": 359,
+    "probe_pairs_per_root": 143,
+    "clones_per_root": 2860,
+    "candidate_root_wall_seconds_cap": 1200,
+    "real_repeats": 197,
+    "across_root_env_step_cap": 901472,
+    "across_root_explicit_reset_cap": 70723,
+    "serial_cpu_observed_cost_projection_hours": 41.74301500063597,
+    "serial_cpu_wall_cap_hours": 65.66666666666667,
+    "projected_wall_seconds_per_root_using_observed_max_probe_and_task": 762.8165177781193,
+    "cost_assumption": "按最长实测探针及多步普通任务壁钟分摊固定清单，含重复初始取证。正式分区的任务分布、独立审计与额外开销待实测"
+  },
+  "repeat_planning": {
+    "assumptions": {
+      "bounded_root_difference_variance_upper": 1.0,
+      "minimum_relevant_coverage_difference": 0.2,
+      "target_power": 0.8,
+      "two_sided_alpha": 0.05
+    },
+    "method": "固定样本量的两侧正态规划近似，配对差值范围 [-1,1] 的方差上界 1",
+    "candidate_repeats": 197,
+    "scope_of_variance": "多步固定视图差值只诊断场景区分度，正式知识主终点使用事前方差上界",
+    "significance_control": "正式主终点在新分区首次运行前确定，禁止依据观测显著性增加重复数"
+  },
+  "real_main_budget": null,
+  "real_repeats": null,
+  "expected_benefit_assumed": false,
+  "stopping_rules": [
+    "拒绝来源、范围或未授权角色不符的载荷",
+    "合法性或时序证据不足的命题保留未决",
+    "已执行尝试始终保留计费，超预算停止并保留失败工件",
+    "评价知识冻结后才能开启终局，终局结果只用于事先声明的分析"
+  ],
+  "requested_scientific_review": {
+    "request": "请主对话审议主终点、四臂取证及独立分区设计，并裁决每根流 4576 step 与 197 次配对根流的候选。科学裁决和正式执行授权分别留证",
+    "verified": [
+      "合法原子时序对照",
+      "初始化证据生产和原生恢复路径",
+      "纯 CPU 第 13 样本过门、supersede 与保持",
+      "真实开发成本及多步区分度"
+    ],
+    "remaining_bindings": [
+      "独立正式种子清单和各角色来源/清单的 SHA",
+      "推断与算力排期裁决",
+      "版本化正式四臂执行绑定及独立终局评分绑定"
+    ]
+  }
+}
