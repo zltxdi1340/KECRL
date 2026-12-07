@@ -1,0 +1,266 @@
+{
+  "static_template": {
+    "path": "/data/zl202621/KECRL/configs/libero-pickplace-static-template_v3.json",
+    "sha256": "8173b313d52a1e323beb93adc34e189e99ff086ac343fd4825dfbfec34ba8f6d"
+  },
+  "policy": {
+    "cnn_channels": [
+      32,
+      64,
+      128
+    ],
+    "spatial_pool_size": 4,
+    "visual_embedding_dim": 128,
+    "fusion_dim": 256,
+    "recurrent_hidden_dim": 256,
+    "action_dimension": 7,
+    "memory_mode": "cnn_only"
+  },
+  "architecture": {
+    "frozen_backbone": "public_pretrained_ResNet18_all_convolutions_and_BN",
+    "backbone_output": [
+      512,
+      4,
+      4
+    ],
+    "cameras": [
+      "agentview_rgb",
+      "eye_in_hand_rgb"
+    ],
+    "image_shape": [
+      128,
+      128,
+      3
+    ],
+    "shared_backbone_and_readout": true,
+    "readout": {
+      "conv1x1": [
+        512,
+        256
+      ],
+      "bias": false,
+      "spatial_softmax_grid": [
+        4,
+        4
+      ],
+      "temperature": 1.0,
+      "trainable_temperature": false,
+      "coordinate_mlp": [
+        512,
+        1408,
+        128
+      ],
+      "hidden_activation": "ReLU",
+      "final_activation": "identity"
+    },
+    "fusion_input_dimension": 268,
+    "joint_dimensions": 7,
+    "gripper_dimensions": 2,
+    "xyz_mode": "internal_zero_3_no_EEF_input",
+    "fusion_dimension": 256,
+    "frame_mlp_dimension": 256,
+    "action_dimension": 7,
+    "action_bounds": [
+      -1,
+      1
+    ],
+    "recurrent_history": false,
+    "trainable_policy_parameters": 1499144,
+    "total_policy_parameters": 12675656
+  },
+  "adaptation": {
+    "adaptation_optimizer": "Adam",
+    "updates_per_final_policy": 500,
+    "learning_rate": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "gradient_clip_norm": 1,
+    "batch_size": 8,
+    "sequence_length": 10,
+    "stride": 10,
+    "loss": "unchanged_uniform_masked_7D_MSE",
+    "alignment": "obs[t-1]->action[t], t>=1",
+    "sampling": "uniform_causal_windows",
+    "augmentation": false,
+    "action_prediction_horizon": 1,
+    "actions_executed_per_forward": 1,
+    "endpoint": "last500",
+    "checkpoint_selection": false
+  },
+  "data_root": "/data/zl202621/KECRL/third_party/LIBERO/datasets",
+  "versions": {
+    "torch": "2.4.1+cu124",
+    "torchvision": "0.19.1+cu124",
+    "numpy": "1.22.4",
+    "h5py": "3.11.0",
+    "robosuite": "1.4.0",
+    "mujoco": "3.2.3"
+  },
+  "libero_revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "public_weight_pin_declared_not_rehashed": {
+    "path": "/data/zl202621/KECRL/cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "size_bytes": 46830571,
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "weight_enum": "ResNet18_Weights.IMAGENET1K_V1"
+  },
+  "fields": [
+    "obs/agentview_rgb",
+    "obs/eye_in_hand_rgb",
+    "obs/joint_states",
+    "obs/gripper_states",
+    "actions"
+  ],
+  "closed_loop": {
+    "initial_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "episode_horizon": 300,
+    "stabilization_steps": 5,
+    "environment_seed": 20261022,
+    "reset_pairing": "all_four_arms_exact_RGB_and_public_state",
+    "original_initial_bank_namespace": true,
+    "demonstration_initial_index_pairing": false,
+    "historical_results_mixed": false
+  },
+  "kind": "post_hoc_cprime_matched_outer2000",
+  "parent": {
+    "path": "/data/zl202621/KECRL/configs/libero-v3-adam-reptile-validation-science_v1.json",
+    "sha256": "fa54620b96a5ce43d3d742447624ab871a10c510782fed0c41b99c0c9bd668da"
+  },
+  "archive": {
+    "path": "/data/zl202621/KECRL/docs/evidence/libero-v3-formal-archive-index-2026-12-06.json",
+    "sha256": "4786a6a87f62135f9774d30d2105b7274792c903dd2b5b40aaa465da8104f439"
+  },
+  "seeds": [
+    2026120401,
+    2026120402,
+    2026120403
+  ],
+  "source_tasks": [
+    0,
+    1,
+    3,
+    4,
+    7
+  ],
+  "target_tasks": [
+    2,
+    5,
+    6,
+    8,
+    9
+  ],
+  "source_outer_steps": 2000,
+  "source_rng_offset": 1000003,
+  "source_adam": {
+    "lr": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0
+  },
+  "target_updates_per_model": 500,
+  "target_batch_size": 8,
+  "train_caps": {
+    "source_outer": 6000,
+    "source_bc_outer": 6000,
+    "source_forward": 60000,
+    "source_backward": 60000,
+    "target_updates": 7500,
+    "target_forward": 7500,
+    "target_backward": 7500,
+    "spatial_readout": 135000,
+    "source_checkpoints": 3,
+    "target_checkpoints": 15,
+    "window_cache": 15,
+    "source_sha": 5,
+    "cache_encoder": 3840,
+    "cache_image_rows": 307200,
+    "dataset_items": 15360,
+    "hdf5_slices": 76800,
+    "hdf5_opens": 30,
+    "public_sha": 1,
+    "public_load": 1,
+    "initial_reads": 0,
+    "native_steps": 0,
+    "sealed_role_reads": 0
+  },
+  "eval_caps": {
+    "models": 15,
+    "checkpoint_sha": 15,
+    "checkpoint_load": 15,
+    "weight_checks": 30,
+    "frozen_checks": 30,
+    "adapters": 15,
+    "resets": 300,
+    "episodes": 300,
+    "archive_writes": 300,
+    "stabilization_steps": 1500,
+    "native_steps": 91500,
+    "policy_forward": 90000,
+    "policy_actions": 90000,
+    "frozen_encoder": 180000,
+    "spatial_readout": 180000,
+    "observations": 90300,
+    "initial_reads": 5,
+    "numeric_rows": 100,
+    "hdf5_reads": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "sealed_role_reads": 0,
+    "extra_render_calls": 0
+  },
+  "original_validation_passed": false,
+  "qualification_authorized": false,
+  "no_automatic_retry": true,
+  "output": "/data/zl202621/KECRL/results/libero-v3-cprime-matched-20261206-v1",
+  "checkpoints": "/data/zl202621/KECRL/checkpoints/libero-v3-cprime-matched-20261206-v1",
+  "runtime": {
+    "physical_gpu": 0,
+    "dtype": "float32",
+    "TF32": false,
+    "AMP": false,
+    "deterministic": true,
+    "torch_threads": 1,
+    "interop_threads": 1,
+    "feature_cache_limit_bytes": 7516192768,
+    "RSS_limit_bytes": 8589934592,
+    "CUDA_allocated_limit_bytes": 8589934592,
+    "training_and_cache_wall_seconds_max": 3600,
+    "closed_loop_wall_seconds_max": 3600,
+    "CUDA_VISIBLE_DEVICES": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "MUJOCO_EGL_DEVICE_ID": "1",
+    "MUJOCO_GL": "egl",
+    "GPU_UUID": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "idle_memory_MiB_max": 512,
+    "idle_utilization_percent_max": 5,
+    "compute_processes_allowed": 0,
+    "timing_status": "blank_GPU0_timing_and_historical_outer200_informed_safe_wall_cap"
+  }
+}

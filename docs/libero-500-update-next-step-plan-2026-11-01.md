@@ -469,3 +469,5 @@ task 4 两个选中案例为 seed `20261023` / state `9`、seed `20261024` / sta
 后续执行进度（2026-11-02）：H2、饱和、时序、覆盖、source t0 与夹爪反馈输入检查完成，条件训练均未获完整依据。实际模型前向和部分读出预算、三份独立审计、导出失败的保留与缓存恢复及 532 项 CPU 回归见[晨间报告](libero-overnight-diagnostic-progress-2026-11-02.md)。未新增训练或环境交互，未改变 500-update baseline；下一项先分离稳定化/参照时相的混杂，不提前启动 qualification 或主实验。
 
 **LIBERO 终局盲测与归档（2026-12-06）。** held-out task5、task8、task9 的 540 条闭环均通过独立审计。A、C′、R 分别为 52/180、63/180、73/180。R 相对 C′ 净增 10/180，相对 A 净增 21/180。原 validation 继续门仍未通过。 [终局报告](libero-v3-adam-reptile-heldout-results-2026-12-06.md) [三阶段机器归档索引](evidence/libero-v3-formal-archive-index-2026-12-06.json)
+
+**LIBERO 终局封箱（2026-12-07）。** C′-Matched 与 R 各使用 60,000 次源数据梯度，合并 validation 与 held-out 后分别成功 183/300 和 169/300。R 减 C′-Matched 的分层 95% CI 为 −11.00 至 +1.67 个百分点，精确 McNemar p = 0.231。原 validation 继续门仍未通过。C′-Matched 定位为 KECRL 中简洁的 K=0 SPT 先验更新规则，即源端联合 BC 无内循环，目标仍固定适应 500 步。该对照完成归档，本轮 LIBERO 释放物理 GPU0 的项目配额。 [结果报告](libero-v3-cprime-matched-results-2026-12-06.md) [统计总表](libero-v3-final-statistical-summary-2026-12-06.md) [终局补充索引](evidence/libero-v3-formal-archive-supplement-2026-12-07.json)

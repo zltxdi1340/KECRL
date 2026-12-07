@@ -479,3 +479,5 @@ Wood Module qualification remains incomplete in the historical Crafter diagnosti
 The previous Crafter SPT/SPI transfer pilots, PPO calibration, RGB audits and failure-attribution reports are historical calibration and remain available under `docs/archive/crafter/`. They do not qualify a natural Crafter Module or validate full KECRL.
 
 **LIBERO 三阶段归档（2026-12-06）。** source、validation 与上述 held-out 结果的审计及完成回执已固定。 [机器归档索引](docs/evidence/libero-v3-formal-archive-index-2026-12-06.json)
+
+**LIBERO 终局封箱（2026-12-07）。** C′-Matched 与 R 各使用 60,000 次源数据梯度，合并 validation 与 held-out 后分别成功 183/300 和 169/300。R 减 C′-Matched 的分层 95% CI 为 −11.00 至 +1.67 个百分点，精确 McNemar p = 0.231。原 validation 继续门仍未通过。C′-Matched 定位为 KECRL 中简洁的 K=0 SPT 先验更新规则，即源端联合 BC 无内循环，目标仍固定适应 500 步。该对照完成归档，本轮 LIBERO 释放物理 GPU0 的项目配额。 [结果报告](docs/libero-v3-cprime-matched-results-2026-12-06.md) [统计总表](docs/libero-v3-final-statistical-summary-2026-12-06.md) [终局补充索引](docs/evidence/libero-v3-formal-archive-supplement-2026-12-07.json)

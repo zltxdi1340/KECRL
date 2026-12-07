@@ -1,0 +1,97 @@
+{
+  "schema_version": "libero_v3_formal_archive_supplement_v1",
+  "archive_date": "2026-12-07",
+  "state": "terminal_archive_closed",
+  "path_base": "repository_root",
+  "parent_index": {
+    "path": "docs/evidence/libero-v3-formal-archive-index-2026-12-06.json",
+    "sha256": "4786a6a87f62135f9774d30d2105b7274792c903dd2b5b40aaa465da8104f439"
+  },
+  "study_role": "post_hoc_equal_source_data_gradient_control",
+  "original_validation_passed": false,
+  "spt_prior_rule": {
+    "name": "Cprime_Matched",
+    "source_inner_adaptation_steps": 0,
+    "source_data_gradient_calls": 60000,
+    "target_adaptation_updates": 500,
+    "active_spt_updated": false
+  },
+  "paired_summary": {
+    "episodes_per_arm": 300,
+    "successes": {
+      "Cprime": 134,
+      "Cprime_Matched": 183,
+      "R": 169
+    },
+    "contrast": "R_minus_Cprime_Matched",
+    "paired_net": -14,
+    "stratified_ci95": [
+      -0.11,
+      0.016666666666666666
+    ],
+    "exact_mcnemar_p": 0.23126568219748736
+  },
+  "verification": {
+    "model_payload_reads": 0,
+    "rgb_payload_reads": 0,
+    "new_native_steps": 0
+  },
+  "artifact_pins": {
+    "protocol": {
+      "path": "docs/libero-v3-cprime-matched-protocol-2026-12-06.md",
+      "sha256": "688fea69952f7f04a81d977a4f94202121cd0a77b38f622ac8fdbe169bc2fc90"
+    },
+    "report": {
+      "path": "docs/libero-v3-cprime-matched-results-2026-12-06.md",
+      "sha256": "b5fc1740cd95b621d904b87e93d1800acee083be92ff0050e08c6b5a96c03042"
+    },
+    "statistical_report": {
+      "path": "docs/libero-v3-final-statistical-summary-2026-12-06.md",
+      "sha256": "6e0f20c9594c4c18887e1421ad1ac617022f945fd985a7d266ff2e52cd572cbe"
+    },
+    "statistical_summary": {
+      "path": "results/libero-v3-final-statistics-20261206/summary.json",
+      "sha256": "1af20857130f7c0ef488760a93949acfee5d88a21e99031ec407eddcd26943d9"
+    },
+    "science": {
+      "path": "configs/libero-v3-cprime-matched-science_v1.json",
+      "sha256": "619958147be13723789a8f70b6cc2cab41fce8f84a200b7f24d3e3433c8f04b7"
+    },
+    "science_freeze": {
+      "path": "configs/libero-v3-cprime-matched-freeze_v1.json",
+      "sha256": "d7e313ee2691f51b7bd729054f68f02a5acbf2f4482d475ab7b47e46991b1302"
+    },
+    "offset_scan_binding": {
+      "path": "configs/libero-v3-cprime-matched-offset-scan-binding_v1.json",
+      "sha256": "d8df0ba32ce784268a5c4169d99a4272081e17b6ad4a4897c9ba0952d1f99a8d"
+    },
+    "offset_scan_receipt": {
+      "path": "logs/libero-v3-cprime-matched-20261206-v1/offset-preparation-v1/task5-task8-offsets.json",
+      "sha256": "3e181e45ca2198a46a0f7f31bb16be42c77c67c5d3f96b148044ae20c4e27861"
+    },
+    "train_independent_audit": {
+      "path": "results/libero-v3-cprime-matched-20261206-v1/train/independent-audit.json",
+      "sha256": "37217762f2dd1081b474bba9ae9258edceae95f263efc87dde6649ba629e250c"
+    },
+    "train_completion": {
+      "path": "results/libero-v3-cprime-matched-20261206-v1/train/completion.json",
+      "sha256": "50593df549b38ee610e1230896b6380b8bbfd3ed267a352c98693080cbaa0cfa"
+    },
+    "train_binding": {
+      "path": "configs/libero-v3-cprime-matched-train-binding_v1.json",
+      "sha256": "90c6e9375cd07809aaca75a8339d4bda7df3badd8d393d41440eb8b37cc163ac"
+    },
+    "eval_independent_audit": {
+      "path": "results/libero-v3-cprime-matched-20261206-v1-eval/eval/independent-audit.json",
+      "sha256": "6459a44981700683cf5d9ec1323969cb449855c72fd81242ecf38d54a706d4a0"
+    },
+    "eval_completion": {
+      "path": "results/libero-v3-cprime-matched-20261206-v1-eval/eval/completion.json",
+      "sha256": "df6c5fb04399b62335300d31b67a0b06496fcbc5d04524677f5b2295438c8c08"
+    },
+    "eval_binding": {
+      "path": "configs/libero-v3-cprime-matched-eval-binding_v1.json",
+      "sha256": "81cfa996191b394a859d5fe72ce13ab18f85dd8b2b25be9683b9d85fa5fce68d"
+    }
+  }
+}
