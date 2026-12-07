@@ -1,0 +1,421 @@
+{
+  "schema": "crafter_knowledge_skill_bridge_v1_formal_science_v1",
+  "issued": "2026-12-07",
+  "status": "science_design_frozen_before_formal_payload",
+  "signed_decision": {
+    "path": "docs/crafter-knowledge-skill-bridge-v1-formal-freeze-2026-12-07.md",
+    "sha256": "5f664d152402e705aa6ebadc0350356ea56da782df573fab8e28b85f62d40371"
+  },
+  "central_verified_preflight": {
+    "path": "docs/evidence/crafter-knowledge-skill-bridge-v1-central-preflight-verification-2026-12-07.json",
+    "sha256": "cc389aab21e8ba4b73d2f20dc63312e1ecb171e80295471cf40a88c5d51a9ce5"
+  },
+  "knowledge_seal": {
+    "path": "results/crafter-knowledge-formal-v2-native-20261203/run/knowledge-seal.json",
+    "sha256": "c906c72b90f1847d431021c404dc892618861ae3043d5afb01c6f012d7b86003"
+  },
+  "historical_knowledge_read_only": true,
+  "roots": [
+    {
+      "historical_root": "2026120301",
+      "index_sha256": "a3ac061cea987de0c445156dc2315c7f848440ad8c1e51903d2a7a03611400e4",
+      "primary_sha256": "a914c430a9b34a023d293c09c3505e91ef42b49f04009d20518d872693d9bea2",
+      "receipt_sha256": "37094675abd7935e81bc542a00065d768b14a95671c29299f4ab5875a0d30f9c",
+      "root_seed": 2026120701,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120302",
+      "index_sha256": "dfe58af64701c5f2265d89bc66c698993615dc5ede80dc6083a234a2f8739a73",
+      "primary_sha256": "64961d605c0fbc2a9a342cfac8e570c4624c5cd0d6ca5af1173116e7e041cafa",
+      "receipt_sha256": "9ffef969a5c8df326d6dce8acc90c546f0d79ea7d259226d9ebe9f8993ec7fb8",
+      "root_seed": 2026120702,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120303",
+      "index_sha256": "3c211d0794310a010b05f20902722e2204f38c4a9c3c31ee42b21786d494968e",
+      "primary_sha256": "6e30964bab7d7bef61768cd3116513cac12637c5049e5ece4f762383c9df9ebd",
+      "receipt_sha256": "2a20b2b1aebd6d974281d2ad80170c21d65c293d517688f573d2587eefcaf962",
+      "root_seed": 2026120703,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120304",
+      "index_sha256": "1401d8b9e235036a6cfcfe5d1ae2fe97290bc4380eed85cae636e3dfa527da8a",
+      "primary_sha256": "2938bfd7510cde188fe2349b7206102aabb3cb37045f422641b1cde818d13aff",
+      "receipt_sha256": "21087465067fa52cfd7ad1a45b4fa23d4f0ff029b25f2ed66b28c8c08cd724d3",
+      "root_seed": 2026120704,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120305",
+      "index_sha256": "b0559842de7b3b906467a3416f25b293540f53e2fcd9311ce3687a67b976052d",
+      "primary_sha256": "d1de7144fd72522c92a8d3d0ea013f7aa3c95d408bfd8e770909dfd56f82ca01",
+      "receipt_sha256": "5f5c4f9d5df06f9033e2f42cc9bc062f326f4433ccd0156af7f648b53fd5309a",
+      "root_seed": 2026120705,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120306",
+      "index_sha256": "a5c7133108cf103d5b2222a24034c9b4b7bd90647c224fee3ece093444118225",
+      "primary_sha256": "33e340faa156bc024db13d114ec946263c75b8e9294f896aa86cd53da76fcfbb",
+      "receipt_sha256": "35cda7cbd811ff75602a471e0ddb6b6f3737e22456a2e56eeb426b2059f17963",
+      "root_seed": 2026120706,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120307",
+      "index_sha256": "57556ae8376a1b82e23d86c36c559a9e23b9fb6ea5f918297a32b0fc82187c89",
+      "primary_sha256": "0ea6ba8f631c0490cc573c2b428e8b00c354e5da01f2767228c4987473e16522",
+      "receipt_sha256": "375fce8fe01f34cbe1b530e91e18d0fffc8f353ab902484f6a13a158bd61b56d",
+      "root_seed": 2026120707,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120308",
+      "index_sha256": "53679b28d989daa3c644d9750858b6337b07fe489e8081decadcfe57bd841bfd",
+      "primary_sha256": "2609eff137f790357415a37243b54369671cac970a54fffd71c5c4809816b182",
+      "receipt_sha256": "6612ba3e3aadd3a53fc86dcfd9a27ea0aec438d693d2d5383c5fd91acbe64e1a",
+      "root_seed": 2026120708,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120309",
+      "index_sha256": "bb5630b7db3cdc371201cfe7c0ab28fd0b08e12320a2fd8f5c389d26f9c1b9b1",
+      "primary_sha256": "d98b4c3582029026d78c193f2cace07cc17819d017bfd8c39aadee6d331a2c43",
+      "receipt_sha256": "9aeda4a674d8b3cf5270b805f287010acba5d46d183ca9472223b1c023515d27",
+      "root_seed": 2026120709,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120310",
+      "index_sha256": "3080e8d55ffecba7c0f832a280b64ca76790fa6bf7dbabf58d883198eb498b3f",
+      "primary_sha256": "f801c0bb273f87bd69ec5e90695ed887cd5c6841e0ac13a7af0e5a203b08436a",
+      "receipt_sha256": "83a644a58e26d001a45330aa0a28462abfa4fb143033f2fe4ebfc904d0cc5b7c",
+      "root_seed": 2026120710,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120311",
+      "index_sha256": "d2c4fee5505fd2b5d8b735e79697fcfa350b8f5f0580f26cf17f466e8ed0d9b2",
+      "primary_sha256": "af11816cb69aa53eec97d9fff721a4903f4895a5e79c675c353e6892fa516634",
+      "receipt_sha256": "971d87972942f69f0c185cbb5485179fa5f1eafe370b7aea6291710ffb76e47f",
+      "root_seed": 2026120711,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    },
+    {
+      "historical_root": "2026120312",
+      "index_sha256": "1a380055f7df6345a8d8232d61fd1c0897e4d060a5e950e0ee60743aac529bc8",
+      "primary_sha256": "38c86855edca3209ebc2c4f6544f0de53a4b838da7816d5526e3dedadecbd03d",
+      "receipt_sha256": "d7e28c5757adde19c8fe8ec8e3e5172eecef210e9d5173d1e5fffdac4450b1cd",
+      "root_seed": 2026120712,
+      "views": {
+        "B": {
+          "selected_projection_sha256": "5f9f52ec751596ca3f833ba9cc745b7f5ea354affe8b0e033eb9a251b71ca5c2",
+          "view": "empirical_unverified",
+          "wood_pickaxe_rule": "K0_injected_wood2",
+          "wood_threshold": 2
+        },
+        "C_D": {
+          "selected_projection_sha256": "4a47e07559c4156662a03485924df836366939120688933efca1e81d1daa96b6",
+          "view": "verified_evolution",
+          "wood_pickaxe_rule": "public_wood_pickaxe_wood1_stone0",
+          "wood_threshold": 1
+        }
+      }
+    }
+  ],
+  "root_count": 12,
+  "arms": [
+    {
+      "arm": "A",
+      "knowledge": null,
+      "controller": "public_goal_conditioned_end_to_end"
+    },
+    {
+      "arm": "B",
+      "knowledge": "empirical_unverified",
+      "controller": "isolated_SPI_local_Module_calls"
+    },
+    {
+      "arm": "C",
+      "knowledge": "verified_evolution",
+      "controller": "isolated_SPI_local_Module_calls"
+    },
+    {
+      "arm": "D",
+      "knowledge": "verified_evolution",
+      "controller": "shared_K0_pooled_BC_prior_cross_SPI_Module_reuse"
+    }
+  ],
+  "per_root_arm_caps": {
+    "development": {
+      "trials": 72,
+      "env_steps": 864
+    },
+    "qualification": {
+      "trials": 288,
+      "env_steps": 3456
+    },
+    "composition": {
+      "trials": 24,
+      "env_steps": 576
+    },
+    "retention": {
+      "trials": 16,
+      "env_steps": 192
+    },
+    "total": {
+      "trials": 400,
+      "env_steps": 5088,
+      "parameter_updates": 384,
+      "construct": 400,
+      "reset": 400,
+      "rebuild": 400,
+      "wall_seconds": 900
+    }
+  },
+  "balanced_execution_order": [
+    [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    [
+      "D",
+      "A",
+      "B",
+      "C"
+    ]
+  ],
+  "adaptation": {
+    "max_demand_slots": 6,
+    "episodes_per_slot": 12,
+    "episode_steps": 12,
+    "updates_per_slot_max": 64,
+    "D_source_inner_updates": 0,
+    "D_shared_prior_updates_max": 64,
+    "D_shared_updates_charged_to_same_cap": true
+  },
+  "qualification": {
+    "episodes_per_candidate": 48,
+    "min_valid": 48,
+    "episode_steps": 12,
+    "wilson_min_lower_95": 0.8,
+    "hard_contract_rate": 1.0,
+    "frozen_parameters": true,
+    "bridge_private_registration_only": true
+  },
+  "terminal": {
+    "wood_threshold_layouts": 12,
+    "cross_material_multistep_layouts": 12,
+    "episode_steps": 24,
+    "sections": [
+      "gather_wood",
+      "make_wood_pickaxe",
+      "collect_stone",
+      "make_stone_pickaxe"
+    ],
+    "minimum_relevant_transfer_SPI_count": 2,
+    "retention_same_layouts_before_and_after": 8
+  },
+  "two_required_identification_checks": [
+    "knowledge_changes_actual_SPI_request_or_order_and_resource_reservation",
+    "short_budget_compatible_transfer_and_actual_reuse_with_old_skill_retention"
+  ],
+  "analysis": {
+    "unit": "paired_root",
+    "contrasts": [
+      "C_minus_B",
+      "D_minus_C"
+    ],
+    "root_bootstrap_repeats": 10000,
+    "root_bootstrap_seed": 20261207,
+    "ci": 0.95,
+    "unavailable_and_budget_exhausted_include_in_denominator": true
+  },
+  "project_caps": {
+    "env_steps": 244224,
+    "parameter_updates": 18432,
+    "episodes": 19200,
+    "primary_wall_seconds": 43200,
+    "independent_CPU_audit_wall_seconds": 1800
+  },
+  "runtime": {
+    "physical_index": 0,
+    "physical_uuid": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "logical_device": "cuda:0",
+    "visible_devices_by_uuid_only": true,
+    "idle_memory_max_MiB": 512,
+    "idle_utilization_max_pct": 5,
+    "compute_processes_max": 0,
+    "FP32": true,
+    "TF32": false,
+    "deterministic": true,
+    "torch_threads": 1,
+    "GPU1_reserved": "RoboCasa365"
+  },
+  "output_prefixes": [
+    "results/crafter-knowledge-skill-bridge-v1/formal-v1/",
+    "logs/crafter-knowledge-skill-bridge-v1/formal-v1/",
+    "checkpoints/crafter-knowledge-skill-bridge-v1/formal-v1/"
+  ],
+  "existing_v2_artifact_writes": 0
+}

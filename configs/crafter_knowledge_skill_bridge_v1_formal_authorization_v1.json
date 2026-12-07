@@ -1,0 +1,44 @@
+{
+  "schema": "crafter_bridge_v1_conditional_execution_authorization_v1",
+  "issued": "2026-12-07",
+  "status": "approved_for_one_execution_after_binding_acceptance",
+  "science": {
+    "path": "configs/crafter_knowledge_skill_bridge_v1_formal_science_v1.json",
+    "sha256": "98e1e377c3b0ec1ce0d7afe643611a6acb6a7afe02993ca36bf5846b49df1181"
+  },
+  "preflight": {
+    "path": "docs/evidence/crafter-knowledge-skill-bridge-v1-central-preflight-verification-2026-12-07.json",
+    "sha256": "cc389aab21e8ba4b73d2f20dc63312e1ecb171e80295471cf40a88c5d51a9ce5"
+  },
+  "hardware": {
+    "physical_index": 0,
+    "physical_uuid": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "logical_device": "cuda:0",
+    "visible_devices_by_uuid_only": true,
+    "idle_memory_max_MiB": 512,
+    "idle_utilization_max_pct": 5,
+    "compute_processes_max": 0,
+    "FP32": true,
+    "TF32": false,
+    "deterministic": true,
+    "torch_threads": 1,
+    "GPU1_reserved": "RoboCasa365"
+  },
+  "production_execution_binding_issued": false,
+  "current_preflight_entry_four_arm_execution": false,
+  "required_execution_binding": [
+    "formal_runner_and_independent_CPU_audit_SHA",
+    "explicit_code_and_readonly_payload_whitelist_SHA",
+    "static_policy_observation_actions_optimizer_and_endpoint_SHA",
+    "mutually_exclusive_layout_manifests_and_role_gate",
+    "frozen_primary_views_with_receipt_index_projection_SHA",
+    "full_synthetic_envelope_and_rejection_proof",
+    "development_calibration_distinguishes_knowledge_and_transfer_routes_and_meets_cost_envelope",
+    "native_runtime_and_exclusive_output_guard",
+    "fresh_GPU0_idle_UUID_receipt_before_first_payload"
+  ],
+  "real_formal_branches_must_fail_closed_before_binding": true,
+  "no_automatic_retry": true,
+  "real_formal_evaluation_started": false,
+  "external_gpu_processes_must_not_be_preempted": true
+}
