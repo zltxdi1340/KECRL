@@ -1,0 +1,281 @@
+{
+  "arm_outcomes": {
+    "A": {
+      "qualification_passed": 0,
+      "qualification_total": 12,
+      "retention_after_successes": 0,
+      "retention_before_successes": 96,
+      "retention_trials": 96,
+      "steps_by_phase": {
+        "composition": 0,
+        "development": 4608,
+        "qualification": 284,
+        "retention": 555
+      },
+      "terminal_executed_cross_SPI_requests": 0,
+      "terminal_failure_reasons": {
+        "unavailable": 288
+      },
+      "terminal_successes": 0,
+      "terminal_trials": 288,
+      "total_env_steps": 5447
+    },
+    "B": {
+      "qualification_passed": 72,
+      "qualification_total": 72,
+      "retention_after_successes": 96,
+      "retention_before_successes": 96,
+      "retention_trials": 96,
+      "steps_by_phase": {
+        "composition": 3273,
+        "development": 2304,
+        "qualification": 9408,
+        "retention": 576
+      },
+      "terminal_executed_cross_SPI_requests": 0,
+      "terminal_failure_reasons": {
+        "craft_start_contract": 117,
+        "module_deadline": 171
+      },
+      "terminal_successes": 0,
+      "terminal_trials": 288,
+      "total_env_steps": 15561
+    },
+    "C": {
+      "qualification_passed": 72,
+      "qualification_total": 72,
+      "retention_after_successes": 96,
+      "retention_before_successes": 96,
+      "retention_trials": 96,
+      "steps_by_phase": {
+        "composition": 2109,
+        "development": 2304,
+        "qualification": 9408,
+        "retention": 576
+      },
+      "terminal_executed_cross_SPI_requests": 0,
+      "terminal_failure_reasons": {
+        "craft_start_contract": 213,
+        "module_deadline": 75
+      },
+      "terminal_successes": 0,
+      "terminal_trials": 288,
+      "total_env_steps": 14397
+    },
+    "D": {
+      "qualification_passed": 60,
+      "qualification_total": 60,
+      "retention_after_successes": 96,
+      "retention_before_successes": 96,
+      "retention_trials": 96,
+      "steps_by_phase": {
+        "composition": 2109,
+        "development": 1800,
+        "qualification": 7392,
+        "retention": 576
+      },
+      "terminal_executed_cross_SPI_requests": 141,
+      "terminal_failure_reasons": {
+        "craft_start_contract": 213,
+        "module_deadline": 75
+      },
+      "terminal_successes": 0,
+      "terminal_trials": 288,
+      "total_env_steps": 11877
+    }
+  },
+  "audit": {
+    "path": "logs/crafter-knowledge-skill-bridge-v1/formal-v1-recovery02/independent-audit.json",
+    "sha256": "c3246a708f7e884dfee11b917fe469d0a7ffae47847d99cee2dc5af8f94b8de7"
+  },
+  "completion": {
+    "path": "logs/crafter-knowledge-skill-bridge-v1/formal-v1-recovery02/completion.json",
+    "sha256": "b7ff4f0c70e1642bc96167bd9139f09ae31234bc1b7ab9c7258f4aac3689f339"
+  },
+  "costs": {
+    "costs_by_origin": {
+      "original": {
+        "construct": 9600,
+        "invoke_replay": 4557,
+        "rebuild": 9600,
+        "reset": 9600,
+        "step": 29039,
+        "trial": 9600,
+        "update": 8768
+      },
+      "recovery_v3": {
+        "construct": 5600,
+        "invoke_replay": 2760,
+        "rebuild": 5600,
+        "reset": 5600,
+        "step": 17045,
+        "trial": 5600,
+        "update": 4960
+      },
+      "recovery_v4": {
+        "construct": 400,
+        "invoke_replay": 174,
+        "rebuild": 400,
+        "reset": 400,
+        "step": 1198,
+        "trial": 400,
+        "update": 288
+      }
+    },
+    "excluded_interruption_costs": [
+      {
+        "operations_lower_bound": {
+          "construct": 307,
+          "rebuild": 307,
+          "reset": 307,
+          "step": 896,
+          "trial": 307,
+          "update": 240
+        },
+        "unit": "2026120708/B",
+        "unknown_event": {
+          "slot": "wood_refill",
+          "status": "unknown_execution_and_termination",
+          "trial": 48
+        }
+      },
+      {
+        "operations_lower_bound": {
+          "construct": 192,
+          "rebuild": 191,
+          "reset": 191,
+          "step": 463,
+          "trial": 192,
+          "update": 144
+        },
+        "unit": "2026120712/C",
+        "unknown_event": {
+          "internal_world_resets": 1,
+          "kind": "reset",
+          "role": "development",
+          "scene": "2026120712-development-stone_far-03",
+          "seq": 454,
+          "status": "completion_unknown"
+        }
+      }
+    ],
+    "project_conservative_upper_bound": {
+      "construct": 16400,
+      "rebuild": 16400,
+      "reset": 16400,
+      "step": 57458,
+      "trial": 16400,
+      "update": 14784
+    },
+    "project_verified_lower_bound": {
+      "construct": 16099,
+      "rebuild": 16098,
+      "reset": 16098,
+      "step": 48641,
+      "trial": 16099,
+      "update": 14400
+    },
+    "scientific_matrix_physical_costs": {
+      "construct": 15600,
+      "invoke_replay": 7491,
+      "rebuild": 15600,
+      "reset": 15600,
+      "step": 47282,
+      "trial": 15600,
+      "update": 14016
+    }
+  },
+  "final_seal": {
+    "path": "results/crafter-knowledge-skill-bridge-v1/formal-v1-recovery02/final-seal.json",
+    "sha256": "a202359db768acc495c995e588983c4a65005bba239755cb8dc3d8438990b44e"
+  },
+  "index": {
+    "path": "docs/evidence/crafter-knowledge-skill-bridge-v1-formal-archive-index-2026-12-08.json",
+    "sha256": "f3e215450ad43bfb86025e0d9d468a04c515a0deb622e0a4700fd7996a56d315"
+  },
+  "native_steps": 0,
+  "paired_roots": 12,
+  "primary_contrasts": {
+    "C_minus_B": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "estimate": 0.0,
+      "n": 12,
+      "paired_root_values": {
+        "2026120701": 0.0,
+        "2026120702": 0.0,
+        "2026120703": 0.0,
+        "2026120704": 0.0,
+        "2026120705": 0.0,
+        "2026120706": 0.0,
+        "2026120707": 0.0,
+        "2026120708": 0.0,
+        "2026120709": 0.0,
+        "2026120710": 0.0,
+        "2026120711": 0.0,
+        "2026120712": 0.0
+      }
+    },
+    "D_minus_C": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "estimate": 0.0,
+      "n": 12,
+      "paired_root_values": {
+        "2026120701": 0.0,
+        "2026120702": 0.0,
+        "2026120703": 0.0,
+        "2026120704": 0.0,
+        "2026120705": 0.0,
+        "2026120706": 0.0,
+        "2026120707": 0.0,
+        "2026120708": 0.0,
+        "2026120709": 0.0,
+        "2026120710": 0.0,
+        "2026120711": 0.0,
+        "2026120712": 0.0
+      }
+    }
+  },
+  "recovery_binding": {
+    "path": "configs/crafter_knowledge_skill_bridge_v1_formal_recovery_execution_v4.json",
+    "sha256": "5f9708d09bc62b390dd85508bd095fe7836cd1ffea854760f35392b097ed5eff"
+  },
+  "report": {
+    "path": "docs/crafter-knowledge-skill-bridge-v1-formal-results-2026-12-08.md",
+    "sha256": "4604cbc378b26362b6cbcce1372fb4b7a5ea7b2b783be88e8d8bf334192cc235"
+  },
+  "schema": "crafter_bridge_v1_central_archive_byte_verification_v1",
+  "sha256_verification": {
+    "frame_decodes": 0,
+    "hashed_bytes": 89206145,
+    "index_references": 2691,
+    "matching": 2474,
+    "mismatches": 0,
+    "parameter_tensor_loads": 0,
+    "suffix_counts": {
+      ".json": 1927,
+      ".jsonl": 264,
+      ".log": 2,
+      ".md": 7,
+      ".pt": 240,
+      ".py": 28,
+      ".sh": 2,
+      ".xml": 4
+    },
+    "unique_paths": 2474,
+    "weights_read_for_hashing_only": true
+  },
+  "source_units": {
+    "original": 30,
+    "recovery_v3": 17,
+    "recovery_v4": 1
+  },
+  "status": "verified_and_centrally_archived",
+  "training_updates": 0,
+  "verification_date": "2026-12-08"
+}
