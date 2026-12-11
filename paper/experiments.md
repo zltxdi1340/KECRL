@@ -1,3 +1,17 @@
+# ICML 2027 main experiment matrix
+
+| Environment | Evidence and role |
+| --- | --- |
+| LIBERO v3 | Closed archive of continual visual manipulation transfer and the compute-matched SPT update comparison motivating (K=0). |
+| Crafter v2 and bridge v2 | Archived knowledge correction and neural skill bridging with public pixel observations. Bridge development recorded 0/52/91/69 successes per 96 trials for A/B/C/D and failed the formal-entry gate. |
+| ALFWorld TextWorld | Planned joint Knowledge–Skill evaluation with public text observations and discrete macro-actions. |
+
+In ALFWorld, compare Static, K-only, S-only and Full with interface-matched STRIPS-RL, MSGI/MTSGI, Causal HRL and Reflexion/Unverified-Rule-Update. All arms share the predicate vocabulary, detector, interaction cap and low-level learner. Use three-valued relational predicates, `p_hold` and category-specific `applicability_scope` to test cross-category prior correction. Table 1 reports total interactions, including probes, training, qualification and reuse checks. Evaluate default and alternative task orders, plus detector false-positive rates from 0% to 20% under ternary and binary detection. Use independent retention with frozen Modules. Old-task resets are excluded from model selection.
+
+[LIBERO archive](../docs/evidence/libero-v3-formal-archive-index-2026-12-06.json) · [Crafter archive](../docs/evidence/crafter-knowledge-formal-archive-index-2026-12-05.json) · [Bridge status](../docs/crafter-knowledge-ssd-reconstruction-authorization-2026-12-11.md) · [ALFWorld design](../docs/alfworld-initiation-2026-12-11.md)
+
+## Historical controlled-stage candidate
+
 ﻿
 # Experiments: Controlled Stage Candidate
 

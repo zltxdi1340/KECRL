@@ -40,3 +40,14 @@ external environment adapter, and preserve the same independent query and
 qualification boundaries. The action prior should remain a declared method
 component or be removed from the final method definition; it should not be
 silently tuned after inspecting query results.
+
+## Deployment & Observability Boundaries
+
+The RoboCasa365 CloseDrawer development study reached in-budget first closure
+in 13/15 unseen-layout episodes with the v5 controller. The same run met both
+the closure and public autonomous-stop criteria on 3/15. The independent
+public terminal validator detected 8/13 closure endpoints and labeled one
+unsuccessful endpoint closed. The study stopped at its development gate.
+These observations motivate separate qualification of low-level control,
+public terminal detection and autonomous stopping for high-dimensional 3D
+mobile manipulation. The joint experiment uses ALFWorld's text backend.
