@@ -1,0 +1,616 @@
+{
+  "schema": "alfworld-kecrl-v1-formal-freeze.v36",
+  "execution_status": "blocked_pending_independent_stage1_binding_and_shared_storage_reproducibility",
+  "parent": "configs/alfworld_kecrl_v1_formal_freeze_v35_2026-12-12.json",
+  "parent_sha256": "3634b9efc19ec748ed5784ffae53a391071103913c2e16100fbfd4fe0b70f09d",
+  "central_binding_schema": "alfworld-v36-stage1-binding",
+  "authorization": null,
+  "final_manifest": null,
+  "runtime": {
+    "python": "3.12.3",
+    "torch": "2.6.0+cu124",
+    "allowed_gpu_uuid": "GPU-d90bd7b2-16f6-c0fe-fbc1-7ed4060e95ff",
+    "cuda_visible_devices_uses_uuid": true,
+    "max_cpu_workers": 32,
+    "smoke_cpu_workers": 4,
+    "gpu_processes": 1,
+    "cache_abi": "sas-v2",
+    "cache_root": "third_party/alfworld-20261211/cache/sas-v2"
+  },
+  "wall_clock": {
+    "per_seed_cell_seconds": 4800,
+    "matrix_total_seconds": 576000,
+    "shared_by_training_resume_and_scoring": true
+  },
+  "resume": {
+    "checkpoint": "verified_complete_slot_only",
+    "partial_slot": "quarantine_no_replay",
+    "final_scoring": "one supervised launch per cell"
+  },
+  "online": {
+    "cpu_workers": "1..32 CPU-only spawn; v3 SAS-v2 disk and LRU",
+    "gpu_learner": "same discrete actor, public proposals at fixed cadence, Adam 0.003, per-wave updates",
+    "noise": "detector_only worker policy view; binary only at negative decision guards",
+    "probe_and_qualification": "clean role-pinned payloads; verified V2 evidence only for KECRL banks",
+    "training_reuse_per_slot": 400,
+    "final_reuse_reserved": 7200
+  },
+  "seal_policy": {
+    "index_requires_all_matrix_cells": true,
+    "matrix_runs": 115,
+    "final_scorer_cpu_only": true,
+    "requires_independent_seal_index_sha256": true,
+    "stage1_matrix_seal": "stage1-seal.json",
+    "stage2_separate_permit_requires_stage1_seal_and_final_manifest_sha256": true
+  },
+  "dependency_sha256": {
+    "configs/alfworld_kecrl_v1_formal_freeze.json": "a91a1a0397e6e00e19d7ec4279501d4b8645453e8c2dd810baada1f515629ec3",
+    "experiments/alfworld_kecrl_v3_audit.py": "607a72bc245741527b8fe25554187331745fbb0495e33bb19d307509fbac38f5",
+    "experiments/alfworld_kecrl_v3_bench.py": "3db30c1cebf127d7f3acab117bf2a8a6a9c5ecb7d79cefe54755929dd5499d2b",
+    "experiments/alfworld_kecrl_v3_checkpoint.py": "9bfb69fe038a603a874b023d90d89989e3a0543b024a47db372903e430f291cf",
+    "experiments/alfworld_kecrl_v3_engine.py": "abe6d984697c67e84bc2b685f43983f4aab003a94666c1befdb63ac6e588c2f7",
+    "experiments/alfworld_kecrl_v3_noise.py": "c393ab8f4925a5a0f1e498a039a390631f93e5143020a36b8756efa5a071c6bf",
+    "experiments/alfworld_kecrl_v3_workers.py": "e0f8b11c85dc3bdb9e3d3689fda7070fb6ef1fa5ec1e62fa5d3d382d3fb11a14",
+    "src/environments/alfworld_kecrl_adapter_v3.py": "f60855a2305fef70ec17d45f4b97deb310519b165d516906b84dc5769733ea5d",
+    "configs/alfworld_kecrl_v1_protocol_draft.json": "8178913103d5c9b52d3f7333c1f2b39778387317ef97e18c3bee015c9dc10b3d",
+    "configs/alfworld_kecrl_v1_phase2_requirements.lock": "b629a538fdbd08f822833a5d79f0258722c8656ba4905e053dff5e229af6e8dd",
+    "src/environments/alfworld_kecrl_adapter_v1.py": "60031f2629f61e802afcef23c4af001d999aa3c1494f536d2a75fd4b9b93078f",
+    "experiments/alfworld_kecrl_planner_v1.py": "1b80ddb2ef9a4fb013a05316017c44487ff95062e90a83924b1f8b1b1f1e90a9",
+    "experiments/alfworld_kecrl_skills_v1.py": "25930a58beb84b53e33dc2e07ef203a8dad820020cae87199cc31d72fa5fb66a",
+    "experiments/alfworld_kecrl_baselines_v1.py": "4d9d59e3afad0b9e91ecd97fd8100745b916fa84ab0281086ccf7dec7463b240",
+    "experiments/alfworld_kecrl_v1_engine.py": "c0d8e93eb27fab765b7c680f5ca168e1a4183bd052ea82f14f619c0083aeffc6",
+    "experiments/alfworld_kecrl_v1_gates.py": "6aad32fdf7dca64f6386a1e8a46bfdb25a9efb8424c3f0faa53b27403882da86",
+    "experiments/alfworld_kecrl_v1_smoke.py": "d8f2c49865a6d1effe6499c580a61f69f742b67a29cfbb8dc9d0891bb4a4d732",
+    "experiments/alfworld_kecrl_v1_evaluator.py": "68c694101f40bd3700d4876ac7d5f3af01e601c1219446e1edebc4a57e92658b",
+    "experiments/alfworld_kecrl_v1_freeze.py": "76d53f3f3217373289ab2d3ce6b0a5847e9e531da0db4221f68222703e5a6f75",
+    "tests/test_alfworld_kecrl_v1.py": "590bde216a871fb18bf4984f95fbc6abd6ecfaba1009dac22099e07894df754b",
+    "src/knowledge/contracts.py": "50eff2b9893a380a009bb5cfdf496043975b36109706a9ed74a806aa98da81cb",
+    "src/knowledge/evidence_v2.py": "0a812a90c00d751964fd7e597752917b1626c3d411b49ba15a74b824e0127305",
+    "src/knowledge/evolution_v2.py": "4d77086081e892ff20598db994783f069f326dfa3815c592296196a961195f2e",
+    "src/knowledge/evolution.py": "c54a345bc5e66b8a34f464e5556b54f3df11e683247c99127056709c67cb244e",
+    "src/knowledge/statistics_v2.py": "ef2d5bdc919fd57b0a7a812abaa4989bb07b94badc068676c66b1fc8f6f8c3f9",
+    "src/skills/contracts.py": "5ff8665d91bf82b1319da95eb81ac8f5235a5ab8da9a77f93e7dcf82601d0af1",
+    "src/skills/models.py": "c2c294292722f62fe8818a261e1541f74d401a266ccb50434c3db9af308c6a62",
+    "scripts/with_storage.sh": "d975f9275784198a10a582bea5f7a8ec55843e00c8867afac5550765df7f9e43",
+    "scripts/storage_env.sh": "f27c7a5731b07c319d8b9092cbc4c0b984be985024406522da672f6b6a3fc201",
+    "tests/test_alfworld_kecrl_v3.py": "e8dd5916874b880be07079b4f2dac679eaaa1f20c1699fa56fd4b9ec04e4dcbe",
+    "configs/alfworld_kecrl_v1_formal_freeze_phase3_2026-12-12.json": "d898f9f4d8645b8ad83ba87284d3519b808a9e8c348f2c2c01ee29bc7a54553d",
+    "experiments/alfworld_kecrl_v3_production.py": "f0057be89bca311fa65f46f9f6308bbd7a88a019cccc10e75d09e4e8e74df82a",
+    "experiments/alfworld_kecrl_v3_scorer.py": "42e416f1e1ed3a5e9a7e98f83c331931cedaac526bb76dce91c408829331363c",
+    "experiments/alfworld_kecrl_v3_supervisor.py": "a12ba48ba6886fa91fb3942f69dedcc188eb4371fe6266af65c9ffea5869620e",
+    "experiments/alfworld_kecrl_v35_smoke.py": "6ed6256d90055769cd6849856ed92123cf8eb6f71c1a62af1b261220a03a6090",
+    "tests/test_alfworld_kecrl_v3_production.py": "f1b25b471a44ea80a4640cacc49ce849644fd93630a15962fc825d02486d74d4",
+    "configs/alfworld_kecrl_v1_formal_freeze_v35_2026-12-12.json": "3634b9efc19ec748ed5784ffae53a391071103913c2e16100fbfd4fe0b70f09d",
+    "experiments/alfworld_kecrl_v36_custody.py": "ec1aba6f42f69abe45cf5c157ad1faced151b7e8b3cd7224579f3353677b2970",
+    "experiments/alfworld_kecrl_v36_production.py": "8e1baff4dbaae2e10e5fa8732526a74f93abdb8e7b83f0740efe197a3ec48b81",
+    "experiments/alfworld_kecrl_v36_scorer.py": "e715d5d5ed20d424f2b4659af2c0a5160661f0a1ebe7a1a67c5617a96150516b",
+    "experiments/alfworld_kecrl_v36_supervisor.py": "559f5d1be4f203abb86420f8a4a2679aeb6c225da16ad9c70d3a7a7c68113581",
+    "experiments/alfworld_kecrl_v36_smoke.py": "16f04838133648c35b6a51fb837ee6b37ce4c8980748b15a65e54197dda73ab4",
+    "tests/test_alfworld_kecrl_v36.py": "a6be366d52848669289121892cebac84d8ee9e7f6c0be0ef3f054bfed10524f6"
+  },
+  "development_evidence_sha256": {
+    "checkpoints/alfworld-kecrl-v1/v36-smoke/two-cell-evidence.json": "a0f7fab0a66e14e8bb97e6838980f91cb78b5435af8f3177bfa5abc26ba28dc5",
+    "logs/alfworld-kecrl-v1/phase36-regression-final-v2.log": "9118152d1b24d096e52bebb616e2bfd4931a2a3bcee4a75a6b218a19384ffcfe"
+  },
+  "protocol": {
+    "protocol_id": "alfworld-kecrl-v1-formal-design-2026-12-12",
+    "status": "locked_design_not_authorized_for_execution",
+    "corpus": {
+      "root": "third_party/alfworld-20261211/data/json_2.1.1",
+      "archive": "json_2.1.2_tw-pddl.zip",
+      "archive_sha256": "eea90499df27b9cb3147d1d1927264146d38194b575e25f70a82875545742dcb",
+      "backend": "alfworld==0.4.2 official AlfredDemangler + textworld[pddl]==1.7.0 PddlEnv, batch=1, no expert wrapper",
+      "development": "train",
+      "knowledge_acquisition": "train",
+      "qualification": "train",
+      "final_test": "valid_unseen",
+      "floorplans": {
+        "development": [
+          5,
+          22,
+          24,
+          25,
+          27,
+          205,
+          216,
+          218,
+          224,
+          225,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          314,
+          401,
+          402,
+          403,
+          408,
+          410,
+          420,
+          423
+        ],
+        "knowledge_acquisition": [
+          6,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          26,
+          30
+        ],
+        "qualification": [
+          2,
+          16,
+          23,
+          210,
+          317,
+          319,
+          320,
+          323,
+          409,
+          415
+        ],
+        "final_test": [
+          10,
+          219,
+          308,
+          424
+        ]
+      },
+      "eligibility": "Official game.tw-pddl paths with supported family and without movable or Sliced, no hidden data filtering or final payload inspection. Do not silently replace failed or invalid selected final games. Unlisted floorplans and official valid_seen/valid_train unused.",
+      "shard": "First byte of SHA256 of corpus-relative POSIX game path modulo 2, no game appears in both phases of a family.",
+      "selection": "Sort by (SHA256(seed + ':' + corpus-relative game path), path). Qualification first 3 paths with distinct floorplans per family/shard, fixed across candidates for a position; final first 5 paths per family/shard and seed. Before formal execution, enumerate and bind exact paths/hashes via independent manifest custodian; training processes never load final payloads. Exclude these scripted smoke and probe games from all formal pools.",
+      "excluded_smoke_games": [
+        "train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl",
+        "train/pick_heat_then_place_in_recep-Apple-None-CounterTop-5/trial_T20190907_113507_490654/game.tw-pddl",
+        "train/pick_and_place_simple-CellPhone-None-Desk-305/trial_T20190907_230951_698317/game.tw-pddl",
+        "train/pick_and_place_simple-Pencil-None-Desk-309/trial_T20190909_021158_861942/game.tw-pddl"
+      ],
+      "selection_visibility": "Only path metadata to produce administrative pools. Never supply paths, seeds, official walkthroughs, PDDL facts or latent admissibility to policies. Use a separate read-only final scorer, with method outputs and manifest committed before opening final games. This draft is not an OS sandbox.",
+      "excluded_calibration_floorplans": [
+        1,
+        4,
+        7,
+        309
+      ]
+    },
+    "tasks": [
+      {
+        "id": "P0",
+        "family": "pick_and_place_simple",
+        "shard": 0
+      },
+      {
+        "id": "L0",
+        "family": "look_at_obj_in_light",
+        "shard": 0
+      },
+      {
+        "id": "W0",
+        "family": "pick_clean_then_place_in_recep",
+        "shard": 0
+      },
+      {
+        "id": "H0",
+        "family": "pick_heat_then_place_in_recep",
+        "shard": 0
+      },
+      {
+        "id": "C0",
+        "family": "pick_cool_then_place_in_recep",
+        "shard": 0
+      },
+      {
+        "id": "D0",
+        "family": "pick_two_obj_and_place",
+        "shard": 0
+      },
+      {
+        "id": "W1",
+        "family": "pick_clean_then_place_in_recep",
+        "shard": 1
+      },
+      {
+        "id": "P1",
+        "family": "pick_and_place_simple",
+        "shard": 1
+      },
+      {
+        "id": "C1",
+        "family": "pick_cool_then_place_in_recep",
+        "shard": 1
+      },
+      {
+        "id": "L1",
+        "family": "look_at_obj_in_light",
+        "shard": 1
+      },
+      {
+        "id": "H1",
+        "family": "pick_heat_then_place_in_recep",
+        "shard": 1
+      },
+      {
+        "id": "D1",
+        "family": "pick_two_obj_and_place",
+        "shard": 1
+      }
+    ],
+    "orders": {
+      "default": [
+        "P0",
+        "L0",
+        "W0",
+        "H0",
+        "C0",
+        "D0",
+        "W1",
+        "P1",
+        "C1",
+        "L1",
+        "H1",
+        "D1"
+      ],
+      "reverse": [
+        "D1",
+        "H1",
+        "L1",
+        "C1",
+        "P1",
+        "W1",
+        "D0",
+        "C0",
+        "H0",
+        "W0",
+        "L0",
+        "P0"
+      ]
+    },
+    "knowledge": {
+      "predicates": {
+        "At": 1,
+        "Open": 1,
+        "Holding": 1,
+        "In": 2,
+        "Heated": 1,
+        "Cooled": 1,
+        "Cleaned": 1,
+        "Toggled": 1
+      },
+      "guards": "At binds the agent to a named fixed receptacle. In means native in/on relation. Toggled refers to public switch feedback, not the hidden task latch. p_start checks at the start, p_hold at observed decision boundaries (before each macro and on exit); never infer sub-macro temporal necessity.",
+      "wrong_prior_injections": [
+        {
+          "id": "open_required_heat",
+          "scope": "microwave",
+          "p_start": [
+            "At(r)",
+            "Holding(o)",
+            "Open(r)"
+          ],
+          "p_hold": [
+            "At(r)",
+            "Holding(o)"
+          ],
+          "target": "Heated(o)",
+          "expectation": "same-world open/closed contrast; successful closed trial can reject the extra start requirement"
+        },
+        {
+          "id": "open_required_cool",
+          "scope": "fridge",
+          "p_start": [
+            "At(r)",
+            "Holding(o)",
+            "Open(r)"
+          ],
+          "p_hold": [
+            "At(r)",
+            "Holding(o)"
+          ],
+          "target": "Cooled(o)",
+          "expectation": "run a distinct scope and posterior; do not transfer microwave evidence"
+        },
+        {
+          "id": "surface_open_transplant",
+          "scope": "non-openable fixed surfaces (e.g. countertop/sidetable)",
+          "p_start": [
+            "At(r)",
+            "Holding(o)"
+          ],
+          "p_hold": [
+            "At(r)",
+            "Open(r)"
+          ],
+          "target": "In(o,r)",
+          "expectation": "contrast with actual openable cabinet/drawer put; pre-register a separate observable witness design before formal execution; no pooling or necessity claim from a failed put"
+        }
+      ],
+      "unseeded_candidates": [
+        {
+          "scope": "sink/sinkbasin",
+          "p_start": [
+            "At(r)",
+            "Holding(o)"
+          ],
+          "p_hold": [
+            "At(r)",
+            "Holding(o)"
+          ],
+          "target": "Cleaned(o)"
+        },
+        {
+          "scope": "cabinet/drawer (separate class cells)",
+          "p_start": [
+            "At(r)",
+            "Holding(o)",
+            "Open(r)"
+          ],
+          "p_hold": [
+            "At(r)",
+            "Open(r)"
+          ],
+          "target": "In(o,r)"
+        },
+        {
+          "scope": "desklamp/floorlamp (separate class cells)",
+          "p_start": [
+            "At(r)",
+            "In(lamp,r)"
+          ],
+          "p_hold": [
+            "At(r)"
+          ],
+          "target": "Toggled(lamp)"
+        }
+      ],
+      "statistics": {
+        "n_min": 6,
+        "alpha_0": 1.0,
+        "beta_0": 1.0,
+        "confidence": 0.95,
+        "tau_confirm": 0.55,
+        "tau_reject": 0.45,
+        "interval_method": "clipped_normal_approximation_v1",
+        "budget": 4800,
+        "budget_unit": "macro_steps"
+      },
+      "updates": "One independent vote per floorplan and atomic claim. Unknown, invalid or confounded is bottom. Counterexamples refute the bound literal, not a whole class of unrelated actions. Replacement is a new candidate with fresh evidence; no inherited confirmation. Only clean acquisition probes can issue v2 receipts; shared noisy observations remain policy-facing. Ordinary policy and qualification failures never enter Knowledge."
+    },
+    "common_interface": {
+      "observations": "Public ALFWorld narrative and same parameterized detector, no admissibility oracle. Candidate commands use common surface syntax and public names, never simulator validity. Same parsing and RNG keys (seed, paired episode, turn, grounded atom).",
+      "policy": "Candidate design: hashed token/grounded predicate features (256 bins), verb/object/receptacle command features, shared two-layer 128-unit ReLU command scorer, categorical mask only for public syntax/padding. Same architecture, action generator, reward, entropy, optimizer/search allowance, source pool and seeds across all methods; actual optimizer settings and updates must be logged.",
+      "spt": "NavigateTo, ManipulateContainer, TransformObject, TransferObject. K=0: no source inner loop; joint equal-per-source gradient on development SPI rollouts from previously completed same-family tasks; no old-scene reset for model selection. Target adaptation budget and last-update selection fixed for all arms. No hidden demonstrations. This ports the source update rule, not the LIBERO architecture, BC data or continuous loss.",
+      "qualification": "One precommitted frozen candidate per SPI; 3 held-out floorplans per family/shard, all 3 valid, success >= 2/3, 100% observed contract and resource compliance. Qualification only decides admission, never tunes or selects weights. On accepted Module, freeze bytes by SHA-256, append version, never overwrite or tune older Modules. Missing or unknown checks do not imply success.",
+      "primary": "Per-seed paired macro-average of final task native success, report four component costs and qualification/Module reuse rates. Report initial-snapshot versus end-of-stream retention on matched held-out games, scored only after all snapshots are committed. Failure/Unknown separated. Summarize uncertainty across five paired seeds; stratify by order and disclose final-scene clusters (e.g. heat/cool share one final floorplan); do not treat trajectories as independent scenes."
+    },
+    "methods": {
+      "Static": {
+        "knowledge_updates": false,
+        "k0_spt_updates": false
+      },
+      "K-only": {
+        "knowledge_updates": true,
+        "k0_spt_updates": false
+      },
+      "S-only": {
+        "knowledge_updates": false,
+        "k0_spt_updates": true
+      },
+      "Full": {
+        "knowledge_updates": true,
+        "k0_spt_updates": true
+      },
+      "STRIPS-RL": {
+        "variant": "STRIPS operator induction + shared RL option learner",
+        "update": "Induce typed conjunctive preconditions / add-delete effects from observed transitions; do not update from Unknown literals, use symbolic search over induced operators",
+        "reference": "Fikes & Nilsson, STRIPS (1971); ALFWorld adaptation is a named engineering control, not an exact reproduction"
+      },
+      "MTSGI": {
+        "variant": "MTSGI (not MSGI)",
+        "update": "Infer AND/OR precondition graph on public subtask completion/eligibility samples; transfer multi-task graph prior, then infer locally; no native eligibility labels",
+        "reference": "Sohn et al., Fast Inference and Transfer of Compositional Task Structures for Few-shot Task Generalization, ICML 2022"
+      },
+      "Causal HRL": {
+        "variant": "Targeted Causal Interventions HRL, public-state adaptation",
+        "update": "Use public subgoals and legal bounded targeted interventions to learn the parent graph and guide the hierarchical controller; no state writes or oracle adjacency",
+        "reference": "Hierarchical Reinforcement Learning with Targeted Causal Interventions, arXiv:2507.04373"
+      },
+      "Unverified-Rule-Update": {
+        "variant": "Reflexion-inspired unverified rule memory (no external LLM)",
+        "update": "Update scoped rule memory from ordinary episode failures/successes; no matched interventions or evidence authority; same controller",
+        "reference": "Shinn et al., Reflexion, NeurIPS 2023; not original Reflexion or a claim of SOTA reproduction"
+      }
+    },
+    "noise": {
+      "fp_rates": [
+        0.0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "design": "Default order, Full trivalent vs Full closed-world (Unknown -> False only at policy-side decision interface; apply identical FP first). Negative guards exercise Unknown refusal; no injection on True or Unknown. In the detector-only audit disable policy access to state-bearing text beyond shared entity/goal extraction, so reparsing cannot bypass noise. Shared evidence/qualification integrity checks are not a policy feature. Report effective FP rate over determinate False atoms and stratify by observability."
+    },
+    "seeds": [
+      2026121101,
+      2026121102,
+      2026121103,
+      2026121104,
+      2026121105
+    ],
+    "budget": {
+      "max_episode_steps": 60,
+      "max_steps_per_run": 48000,
+      "per_position": {
+        "probe": 400,
+        "training": 2000,
+        "qualification": 600,
+        "reuse": 1000
+      },
+      "accounting": "Every native step including query, setup, rejected applicable transition, recovery and final scoring; account before backend step, four disjoint counters, reset/load counted separately with wall-clock cost. Final scoring reserved within reuse bucket (7200 maximum); never recycle final or qualification reserve into training. Early stopping uses reported actual costs.",
+      "max_steps_per_five_seed_cell": 240000,
+      "matrix_cells": 23,
+      "max_matrix_steps": 5520000,
+      "runtime_projection": {
+        "development_bench_steps_per_second_with_reset": 21.2951,
+        "single_worker_hours_per_five_seed_cell_at_cap": 3.13,
+        "single_worker_hours_full_matrix_at_cap": 72.0,
+        "limitation": "Environment-only linear projection from one scripted development game; excludes repeated scene loading, learning/graph/serialization and scheduling. No end-to-end training timing claimed."
+      },
+      "final_reserved_reuse_steps": 7200
+    }
+  },
+  "matrix": [
+    {
+      "method": "Static",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "K-only",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "S-only",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "STRIPS-RL",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "MTSGI",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Causal HRL",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Unverified-Rule-Update",
+      "order": "default",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Static",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "K-only",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "S-only",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Full",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "STRIPS-RL",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "MTSGI",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Causal HRL",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Unverified-Rule-Update",
+      "order": "reverse",
+      "fp_rate": 0,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0.0,
+      "detector": "closed_world"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0.05,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0.05,
+      "detector": "closed_world"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0.1,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0.1,
+      "detector": "closed_world"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0.2,
+      "detector": "trivalent"
+    },
+    {
+      "method": "Full",
+      "order": "default",
+      "fp_rate": 0.2,
+      "detector": "closed_world"
+    }
+  ],
+  "scoring_permit_schema": "alfworld-v36-stage2-permit",
+  "custody": {
+    "training": "Linux Landlock >=3, train tree only, inherited by CPU workers; released manifest must be absent",
+    "scoring": "CPU-only and kernel allowlist; audited Stage 1 SHA and separately authorized final manifest SHA",
+    "qualified_reuse": "no primitive fallback; clean public pre/hold guards; unavailable and unverified are non-success"
+  }
+}

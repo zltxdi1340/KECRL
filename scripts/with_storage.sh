@@ -6,6 +6,7 @@ if (( $# == 0 )); then
     exit 2
 fi
 
-source /data/zl202621/KECRL/scripts/storage_env.sh
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+source "$SCRIPT_DIR/storage_env.sh"
 cd "$KECRL_ROOT"
 exec "$@"

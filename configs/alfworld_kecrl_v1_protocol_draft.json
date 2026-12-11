@@ -1,0 +1,91 @@
+{
+  "protocol_id": "alfworld-kecrl-v1-draft-2026-12-11",
+  "status": "development_only_formal_execution_disabled",
+  "corpus": {
+    "root": "third_party/alfworld-20261211/data/json_2.1.1",
+    "archive": "json_2.1.2_tw-pddl.zip",
+    "archive_sha256": "eea90499df27b9cb3147d1d1927264146d38194b575e25f70a82875545742dcb",
+    "backend": "alfworld==0.4.2 official AlfredDemangler + textworld[pddl]==1.7.0 PddlEnv, batch=1, no expert wrapper",
+    "development": "train",
+    "knowledge_acquisition": "train",
+    "qualification": "train",
+    "final_test": "valid_unseen",
+    "floorplans": {
+      "development": [5, 6, 13, 14, 15, 19, 20, 22, 24, 25, 27, 205, 216, 218, 224, 225, 301, 302, 303, 304, 305, 306, 307, 314, 401, 402, 403, 408, 410, 420, 423],
+      "knowledge_acquisition": [1, 4, 7, 11, 12, 17, 18, 21, 26, 30],
+      "qualification": [2, 16, 23, 210, 309, 317, 319, 409, 415],
+      "final_test": [10, 219, 308, 424]
+    },
+    "eligibility": "Official game.tw-pddl paths with supported family and without movable or Sliced, no hidden data filtering or final payload inspection. Do not silently replace failed or invalid selected final games. Unlisted floorplans and official valid_seen/valid_train unused.",
+    "shard": "First byte of SHA256 of corpus-relative POSIX game path modulo 2, no game appears in both phases of a family.",
+    "selection": "Sort by (SHA256(seed + ':' + corpus-relative game path), path). Qualification first 3 paths with distinct floorplans per family/shard, fixed across candidates for a position; final first 5 paths per family/shard and seed. Before formal execution, enumerate and bind exact paths/hashes via independent manifest custodian; training processes never load final payloads. Exclude these scripted smoke and probe games from all formal pools.",
+    "excluded_smoke_games": [
+      "train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl",
+      "train/pick_heat_then_place_in_recep-Apple-None-CounterTop-5/trial_T20190907_113507_490654/game.tw-pddl"
+    ],
+    "selection_visibility": "Only path metadata to produce administrative pools. Never supply paths, seeds, official walkthroughs, PDDL facts or latent admissibility to policies. Use a separate read-only final scorer, with method outputs and manifest committed before opening final games. This draft is not an OS sandbox."
+  },
+  "tasks": [
+    {"id": "P0", "family": "pick_and_place_simple", "shard": 0},
+    {"id": "L0", "family": "look_at_obj_in_light", "shard": 0},
+    {"id": "W0", "family": "pick_clean_then_place_in_recep", "shard": 0},
+    {"id": "H0", "family": "pick_heat_then_place_in_recep", "shard": 0},
+    {"id": "C0", "family": "pick_cool_then_place_in_recep", "shard": 0},
+    {"id": "D0", "family": "pick_two_obj_and_place", "shard": 0},
+    {"id": "W1", "family": "pick_clean_then_place_in_recep", "shard": 1},
+    {"id": "P1", "family": "pick_and_place_simple", "shard": 1},
+    {"id": "C1", "family": "pick_cool_then_place_in_recep", "shard": 1},
+    {"id": "L1", "family": "look_at_obj_in_light", "shard": 1},
+    {"id": "H1", "family": "pick_heat_then_place_in_recep", "shard": 1},
+    {"id": "D1", "family": "pick_two_obj_and_place", "shard": 1}
+  ],
+  "orders": {
+    "default": ["P0", "L0", "W0", "H0", "C0", "D0", "W1", "P1", "C1", "L1", "H1", "D1"],
+    "reverse": ["D1", "H1", "L1", "C1", "P1", "W1", "D0", "C0", "H0", "W0", "L0", "P0"]
+  },
+  "knowledge": {
+    "predicates": {"At": 1, "Open": 1, "Holding": 1, "In": 2, "Heated": 1, "Cooled": 1, "Cleaned": 1, "Toggled": 1},
+    "guards": "At binds the agent to a named fixed receptacle. In means native in/on relation. Toggled refers to public switch feedback, not the hidden task latch. p_start checks at the start, p_hold at observed decision boundaries (before each macro and on exit); never infer sub-macro temporal necessity.",
+    "wrong_prior_injections": [
+      {"id": "open_required_heat", "scope": "microwave", "p_start": ["At(r)", "Holding(o)", "Open(r)"], "p_hold": ["At(r)", "Holding(o)"], "target": "Heated(o)", "expectation": "same-world open/closed contrast; successful closed trial can reject the extra start requirement"},
+      {"id": "open_required_cool", "scope": "fridge", "p_start": ["At(r)", "Holding(o)", "Open(r)"], "p_hold": ["At(r)", "Holding(o)"], "target": "Cooled(o)", "expectation": "run a distinct scope and posterior; do not transfer microwave evidence"},
+      {"id": "surface_open_transplant", "scope": "non-openable fixed surfaces (e.g. countertop/sidetable)", "p_start": ["At(r)", "Holding(o)"], "p_hold": ["At(r)", "Open(r)"], "target": "In(o,r)", "expectation": "contrast with actual openable cabinet/drawer put; pre-register a separate observable witness design before formal execution; no pooling or necessity claim from a failed put"}
+    ],
+    "unseeded_candidates": [
+      {"scope": "sink/sinkbasin", "p_start": ["At(r)", "Holding(o)"], "p_hold": ["At(r)", "Holding(o)"], "target": "Cleaned(o)"},
+      {"scope": "cabinet/drawer (separate class cells)", "p_start": ["At(r)", "Holding(o)", "Open(r)"], "p_hold": ["At(r)", "Open(r)"], "target": "In(o,r)"},
+      {"scope": "desklamp/floorlamp (separate class cells)", "p_start": ["At(r)", "In(lamp,r)"], "p_hold": ["At(r)"], "target": "Toggled(lamp)"}
+    ],
+    "statistics": {"n_min": 6, "alpha_0": 1.0, "beta_0": 1.0, "confidence": 0.95, "tau_confirm": 0.55, "tau_reject": 0.45, "interval_method": "clipped_normal_approximation_v1", "budget": 4800, "budget_unit": "macro_steps"},
+    "updates": "One independent vote per floorplan and atomic claim. Unknown, invalid or confounded is bottom. Counterexamples refute the bound literal, not a whole class of unrelated actions. Replacement is a new candidate with fresh evidence; no inherited confirmation. Only clean acquisition probes can issue v2 receipts; shared noisy observations remain policy-facing. Ordinary policy and qualification failures never enter Knowledge."
+  },
+  "common_interface": {
+    "observations": "Public ALFWorld narrative and same parameterized detector, no admissibility oracle. Candidate commands use common surface syntax and public names, never simulator validity. Same parsing and RNG keys (seed, paired episode, turn, grounded atom).",
+    "policy": "Candidate design: hashed token/grounded predicate features (256 bins), verb/object/receptacle command features, shared two-layer 128-unit ReLU command scorer, categorical mask only for public syntax/padding. Same architecture, action generator, reward, entropy, optimizer/search allowance, source pool and seeds across all methods; actual optimizer settings and updates must be logged.",
+    "spt": "NavigateTo, ManipulateContainer, TransformObject, TransferObject. K=0: no source inner loop; joint equal-per-source gradient on development SPI rollouts from previously completed same-family tasks; no old-scene reset for model selection. Target adaptation budget and last-update selection fixed for all arms. No hidden demonstrations. This ports the source update rule, not the LIBERO architecture, BC data or continuous loss.",
+    "qualification": "One precommitted frozen candidate per SPI; 3 held-out floorplans per family/shard, all 3 valid, success >= 2/3, 100% observed contract and resource compliance. Qualification only decides admission, never tunes or selects weights. On accepted Module, freeze bytes by SHA-256, append version, never overwrite or tune older Modules. Missing or unknown checks do not imply success.",
+    "primary": "Per-seed paired macro-average of final task native success, report four component costs and qualification/Module reuse rates. Report initial-snapshot versus end-of-stream retention on matched held-out games, scored only after all snapshots are committed. Failure/Unknown separated. Summarize uncertainty across five paired seeds; stratify by order and disclose final-scene clusters (e.g. heat/cool share one final floorplan); do not treat trajectories as independent scenes."
+  },
+  "methods": {
+    "Static": {"knowledge_updates": false, "k0_spt_updates": false},
+    "K-only": {"knowledge_updates": true, "k0_spt_updates": false},
+    "S-only": {"knowledge_updates": false, "k0_spt_updates": true},
+    "Full": {"knowledge_updates": true, "k0_spt_updates": true},
+    "STRIPS-RL": {"variant": "STRIPS operator induction + shared RL option learner", "update": "Induce typed conjunctive preconditions / add-delete effects from observed transitions; do not update from Unknown literals, use symbolic search over induced operators", "reference": "Fikes & Nilsson, STRIPS (1971); ALFWorld adaptation is a named engineering control, not an exact reproduction"},
+    "MTSGI": {"variant": "MTSGI (not MSGI)", "update": "Infer AND/OR precondition graph on public subtask completion/eligibility samples; transfer multi-task graph prior, then infer locally; no native eligibility labels", "reference": "Sohn et al., Fast Inference and Transfer of Compositional Task Structures for Few-shot Task Generalization, ICML 2022"},
+    "Causal HRL": {"variant": "Targeted Causal Interventions HRL, public-state adaptation", "update": "Use public subgoals and legal bounded targeted interventions to learn the parent graph and guide the hierarchical controller; no state writes or oracle adjacency", "reference": "Hierarchical Reinforcement Learning with Targeted Causal Interventions, arXiv:2507.04373"},
+    "Unverified-Rule-Update": {"variant": "Reflexion-inspired unverified rule memory (no external LLM)", "update": "Update scoped rule memory from ordinary episode failures/successes; no matched interventions or evidence authority; same controller", "reference": "Shinn et al., Reflexion, NeurIPS 2023; not original Reflexion or a claim of SOTA reproduction"}
+  },
+  "noise": {"fp_rates": [0.0, 0.05, 0.10, 0.20], "design": "Default order, Full trivalent vs Full closed-world (Unknown -> False only at policy-side decision interface; apply identical FP first). Negative guards exercise Unknown refusal; no injection on True or Unknown. In the detector-only audit disable policy access to state-bearing text beyond shared entity/goal extraction, so reparsing cannot bypass noise. Shared evidence/qualification integrity checks are not a policy feature. Report effective FP rate over determinate False atoms and stratify by observability."},
+  "seeds": [2026121101, 2026121102, 2026121103, 2026121104, 2026121105],
+  "budget": {
+    "max_episode_steps": 60,
+    "max_steps_per_run": 48000,
+    "per_position": {"probe": 400, "training": 2000, "qualification": 600, "reuse": 1000},
+    "accounting": "Every native step including query, setup, rejected applicable transition, recovery and final scoring; account before backend step, four disjoint counters, reset/load counted separately with wall-clock cost. Final scoring reserved within reuse bucket (7200 maximum); never recycle final or qualification reserve into training. Early stopping uses reported actual costs.",
+    "max_steps_per_five_seed_cell": 240000,
+    "matrix_cells": 23,
+    "max_matrix_steps": 5520000,
+    "runtime_projection": {"development_bench_steps_per_second_with_reset": 21.2951, "single_worker_hours_per_five_seed_cell_at_cap": 3.13, "single_worker_hours_full_matrix_at_cap": 72.0, "limitation": "Environment-only linear projection from one scripted development game; excludes repeated scene loading, learning/graph/serialization and scheduling. No end-to-end training timing claimed."}
+  }
+}
