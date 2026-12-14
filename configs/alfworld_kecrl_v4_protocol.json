@@ -1,0 +1,436 @@
+{
+  "cpu": {
+    "cell_seconds": 4800,
+    "cuda_visible_devices": "",
+    "matrix_clock": "sum of per-cell Stage 1 and Stage 2 elapsed seconds",
+    "matrix_seconds": 576000,
+    "recommended_shards": [
+      16,
+      20
+    ],
+    "threads": 1,
+    "workers": 1
+  },
+  "development_gate": {
+    "adapt_updates": 12,
+    "allocation": "stable SHA256(seed:game); floor 420 reserved for placement slots; prefer fixed-surface destination metadata there before SHA; select two evaluation scenes per slot and keep non-placement folds unchanged",
+    "cases_per_slot": 2,
+    "deadline_seconds": 600,
+    "floor_folds": {
+      "evaluation": [
+        5,
+        301,
+        420,
+        423
+      ],
+      "qualification": [
+        22,
+        24,
+        25,
+        216,
+        218,
+        303,
+        304,
+        305,
+        402,
+        403,
+        408
+      ],
+      "training": [
+        27,
+        205,
+        302,
+        401
+      ]
+    },
+    "full_max_unavailable": 6,
+    "full_min_success": 18,
+    "knowledge": "live independent probes on sealed train-only acquisition roles",
+    "methods": [
+      "Causal HRL",
+      "Full",
+      "K-only",
+      "MTSGI",
+      "S-only",
+      "STRIPS-RL",
+      "Static",
+      "Unverified-Rule-Update"
+    ],
+    "min_paired_margin": 2,
+    "qualification_sources": {
+      "C0": [
+        22,
+        24,
+        25
+      ],
+      "H0": [
+        22,
+        24,
+        25
+      ],
+      "L0": [
+        216,
+        218,
+        303
+      ],
+      "W0": [
+        22,
+        24,
+        25
+      ]
+    },
+    "required_coverage": [
+      [
+        "go",
+        "At",
+        "navigable"
+      ],
+      [
+        "open",
+        "Open",
+        "openable_container"
+      ],
+      [
+        "open",
+        "Open",
+        "appliance"
+      ],
+      [
+        "take",
+        "Holding",
+        "fixed_surface"
+      ],
+      [
+        "take",
+        "Holding",
+        "openable_container"
+      ],
+      [
+        "take",
+        "Holding",
+        "appliance"
+      ],
+      [
+        "move",
+        "In",
+        "fixed_surface"
+      ],
+      [
+        "move",
+        "In",
+        "openable_container"
+      ],
+      [
+        "move",
+        "In",
+        "appliance"
+      ],
+      [
+        "use",
+        "Toggled",
+        "lamp"
+      ],
+      [
+        "heat",
+        "Heated",
+        "microwave"
+      ],
+      [
+        "cool",
+        "Cooled",
+        "fridge"
+      ],
+      [
+        "clean",
+        "Cleaned",
+        "sink/sinkbasin"
+      ]
+    ],
+    "seed": 2026121101,
+    "surface_evaluation_floors": [
+      420
+    ],
+    "surface_slots": [
+      "P0",
+      "P1"
+    ],
+    "thermal_slots": [
+      "H0",
+      "C0",
+      "C1",
+      "H1"
+    ],
+    "train_per_slot": 2
+  },
+  "final_reserved_reuse": 7200,
+  "matrix": [
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Static",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "K-only",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "S-only",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Full",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "STRIPS-RL",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "MTSGI",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Causal HRL",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Unverified-Rule-Update",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Static",
+      "order": "reverse"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "K-only",
+      "order": "reverse"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "S-only",
+      "order": "reverse"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Full",
+      "order": "reverse"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "STRIPS-RL",
+      "order": "reverse"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "MTSGI",
+      "order": "reverse"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Causal HRL",
+      "order": "reverse"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0,
+      "method": "Unverified-Rule-Update",
+      "order": "reverse"
+    },
+    {
+      "detector": "closed_world",
+      "fp_rate": 0.0,
+      "method": "Full",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0.05,
+      "method": "Full",
+      "order": "default"
+    },
+    {
+      "detector": "closed_world",
+      "fp_rate": 0.05,
+      "method": "Full",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0.1,
+      "method": "Full",
+      "order": "default"
+    },
+    {
+      "detector": "closed_world",
+      "fp_rate": 0.1,
+      "method": "Full",
+      "order": "default"
+    },
+    {
+      "detector": "trivalent",
+      "fp_rate": 0.2,
+      "method": "Full",
+      "order": "default"
+    },
+    {
+      "detector": "closed_world",
+      "fp_rate": 0.2,
+      "method": "Full",
+      "order": "default"
+    }
+  ],
+  "max_steps_per_cell": 48000,
+  "methods": {
+    "Causal HRL": {
+      "reference": "Hierarchical Reinforcement Learning with Targeted Causal Interventions, arXiv:2507.04373",
+      "update": "Use public subgoals and legal bounded targeted interventions to learn the parent graph and guide the hierarchical controller; no state writes or oracle adjacency",
+      "variant": "Targeted Causal Interventions HRL, public-state adaptation"
+    },
+    "Full": {
+      "k0_spt_updates": true,
+      "knowledge_updates": true
+    },
+    "K-only": {
+      "k0_spt_updates": false,
+      "knowledge_updates": true
+    },
+    "MTSGI": {
+      "reference": "Sohn et al., Fast Inference and Transfer of Compositional Task Structures for Few-shot Task Generalization, ICML 2022",
+      "update": "Infer AND/OR precondition graph on public subtask completion/eligibility samples; transfer multi-task graph prior, then infer locally; no native eligibility labels",
+      "variant": "MTSGI (not MSGI)"
+    },
+    "S-only": {
+      "k0_spt_updates": true,
+      "knowledge_updates": false
+    },
+    "STRIPS-RL": {
+      "reference": "Fikes & Nilsson, STRIPS (1971); ALFWorld adaptation is a named engineering control, not an exact reproduction",
+      "update": "Induce typed conjunctive preconditions / add-delete effects from observed transitions; do not update from Unknown literals, use symbolic search over induced operators",
+      "variant": "STRIPS operator induction + shared RL option learner"
+    },
+    "Static": {
+      "k0_spt_updates": false,
+      "knowledge_updates": false
+    },
+    "Unverified-Rule-Update": {
+      "reference": "Shinn et al., Reflexion, NeurIPS 2023; not original Reflexion or a claim of SOTA reproduction",
+      "update": "Update scoped rule memory from ordinary episode failures/successes; no matched interventions or evidence authority; same controller",
+      "variant": "Reflexion-inspired unverified rule memory (no external LLM)"
+    }
+  },
+  "parent_binding": "configs/alfworld_kecrl_v1_stage1_binding_v38.json",
+  "parent_binding_sha256": "77890626e3530ec1f4202af333d9fcedcde3a1fc75ac82cebd0fd47246a2a1f4",
+  "parent_freeze": "configs/alfworld_kecrl_v1_formal_freeze_v38_2026-12-13.json",
+  "parent_freeze_sha256": "a884d992de049e97a7ba4440e94f3b0f2d0fe1b49e571e0e9ff3b6187ea16084",
+  "qualification": {
+    "coverage": [
+      [
+        "go",
+        "At",
+        "navigable"
+      ],
+      [
+        "open",
+        "Open",
+        "openable_container"
+      ],
+      [
+        "open",
+        "Open",
+        "appliance"
+      ],
+      [
+        "take",
+        "Holding",
+        "fixed_surface"
+      ],
+      [
+        "take",
+        "Holding",
+        "openable_container"
+      ],
+      [
+        "take",
+        "Holding",
+        "appliance"
+      ],
+      [
+        "move",
+        "In",
+        "fixed_surface"
+      ],
+      [
+        "move",
+        "In",
+        "openable_container"
+      ],
+      [
+        "move",
+        "In",
+        "appliance"
+      ],
+      [
+        "use",
+        "Toggled",
+        "lamp"
+      ],
+      [
+        "heat",
+        "Heated",
+        "microwave"
+      ],
+      [
+        "cool",
+        "Cooled",
+        "fridge"
+      ],
+      [
+        "clean",
+        "Cleaned",
+        "sink/sinkbasin"
+      ]
+    ],
+    "floors": 3,
+    "minimum_successes": 2,
+    "native_light_completion": "holding task object; use goal lamp returns native terminal reward 1"
+  },
+  "schema": "alfworld-v4-cpu-protocol",
+  "stage1": {
+    "allocation": "v4 development SHA pairing and preassigned disjoint floor folds, separately per seed, with frozen v37 acquisition witnesses",
+    "prepare_seeds_in_parallel": 5,
+    "qualification_minimum": 2,
+    "train_reserve": 40800,
+    "zero_shot": false
+  },
+  "stage1_seal_sha256": "97b4265a7c054d8999f5fa14d54d84de658db86db759672aee6ba106e236d979",
+  "stage2": {
+    "independent_cpu_permit": true,
+    "one_shot": true,
+    "reserve": 7200
+  },
+  "status": "candidate_cpu_protocol"
+}
