@@ -1,0 +1,120 @@
+% ALFWorld v4 formal results. Requires booktabs.
+
+% main
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Final (\%) & Online (\%) & Forgetting (pp) & Modules & Qualification (\%) & Reuse (\%) \\
+\midrule
+Static & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+K-only & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+S-only & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+Full & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+STRIPS-RL & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+MTSGI & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+Causal HRL & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+Unverified-Rule-Update & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 & 13.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 \\
+\bottomrule
+\end{tabular}
+
+% cost
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Probe & Training & Qualification & Reuse & Total \\
+\midrule
+Static & 0.00 \(\pm\) 0.00 & 1555.40 \(\pm\) 40.75 & 921.80 \(\pm\) 5.40 & 2460.00 \(\pm\) 156.82 & 4937.20 \(\pm\) 130.68 \\
+K-only & 778.80 \(\pm\) 18.42 & 1563.60 \(\pm\) 40.46 & 921.80 \(\pm\) 5.40 & 1553.60 \(\pm\) 52.59 & 4817.80 \(\pm\) 51.95 \\
+S-only & 0.00 \(\pm\) 0.00 & 1555.40 \(\pm\) 40.75 & 921.80 \(\pm\) 5.40 & 2460.00 \(\pm\) 156.82 & 4937.20 \(\pm\) 130.68 \\
+Full & 778.80 \(\pm\) 18.42 & 1563.60 \(\pm\) 40.46 & 921.80 \(\pm\) 5.40 & 1553.60 \(\pm\) 52.59 & 4817.80 \(\pm\) 51.95 \\
+STRIPS-RL & 0.00 \(\pm\) 0.00 & 1555.40 \(\pm\) 40.75 & 921.80 \(\pm\) 5.40 & 2630.00 \(\pm\) 136.38 & 5107.20 \(\pm\) 114.87 \\
+MTSGI & 0.00 \(\pm\) 0.00 & 1555.40 \(\pm\) 40.75 & 921.80 \(\pm\) 5.40 & 2592.00 \(\pm\) 143.55 & 5069.20 \(\pm\) 119.11 \\
+Causal HRL & 778.80 \(\pm\) 18.42 & 1571.20 \(\pm\) 41.25 & 921.80 \(\pm\) 5.40 & 1836.00 \(\pm\) 45.79 & 5107.80 \(\pm\) 13.99 \\
+Unverified-Rule-Update & 0.00 \(\pm\) 0.00 & 1555.40 \(\pm\) 40.75 & 921.80 \(\pm\) 5.40 & 2707.80 \(\pm\) 151.45 & 5185.00 \(\pm\) 121.09 \\
+\bottomrule
+\end{tabular}
+
+% knowledge
+\begin{tabular}{lrrrr}
+\toprule
+Method & microwave & fridge & countertop & sidetable \\
+\midrule
+Static & -- & -- & -- & -- \\
+K-only & 20.00 \(\pm\) 44.72 & 0.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+S-only & -- & -- & -- & -- \\
+Full & 20.00 \(\pm\) 44.72 & 0.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+STRIPS-RL & -- & -- & -- & -- \\
+MTSGI & -- & -- & -- & -- \\
+Causal HRL & -- & -- & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+Unverified-Rule-Update & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+
+% paired
+\begin{tabular}{lrrrr}
+\toprule
+Comparator & Gain (pp) & 95\% CI & Exact $p$ & Holm $p$ \\
+\midrule
+Static & +15.33 & [+13.33, +17.00] & 0.0625 & 0.4375 \\
+K-only & +0.00 & [+0.00, +0.00] & 1.0000 & 1.0000 \\
+S-only & +15.33 & [+13.33, +17.00] & 0.0625 & 0.4375 \\
+STRIPS-RL & +15.33 & [+13.33, +17.00] & 0.0625 & 0.4375 \\
+MTSGI & +15.33 & [+13.33, +17.00] & 0.0625 & 0.4375 \\
+Causal HRL & +0.00 & [+0.00, +0.00] & 1.0000 & 1.0000 \\
+Unverified-Rule-Update & +15.33 & [+13.33, +17.00] & 0.0625 & 0.4375 \\
+\bottomrule
+\end{tabular}
+
+% mechanisms
+\begin{tabular}{lrrrr}
+\toprule
+Contrast & Gain (pp) & 95\% CI & Exact $p$ & Charged step delta \\
+\midrule
+Full - K-only & +0.00 & [+0.00, +0.00] & 1.0000 & 0.00 \(\pm\) 0.00 \\
+S-only - Static & +0.00 & [+0.00, +0.00] & 1.0000 & 0.00 \(\pm\) 0.00 \\
+Full - S-only & +15.33 & [+13.33, +17.00] & 0.0625 & -119.40 \(\pm\) 123.61 \\
+K-only - Static & +15.33 & [+13.33, +17.00] & 0.0625 & -119.40 \(\pm\) 123.61 \\
+\bottomrule
+\end{tabular}
+
+% reverse
+\begin{tabular}{lrrr}
+\toprule
+Method & Default (\%) & Reverse (\%) & Reverse minus default (pp) \\
+\midrule
+Static & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 \\
+K-only & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+S-only & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 \\
+Full & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+STRIPS-RL & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 \\
+MTSGI & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 \\
+Causal HRL & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+Unverified-Rule-Update & 84.67 \(\pm\) 2.47 & 84.67 \(\pm\) 2.47 & 0.00 \(\pm\) 0.00 \\
+\bottomrule
+\end{tabular}
+
+% fp
+\begin{tabular}{lrrr}
+\toprule
+FP & Trivalent (\%) & Binary (\%) & Paired delta (pp) \\
+\midrule
+0\% & 100.00 \(\pm\) 0.00 & 100.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+5\% & 99.33 \(\pm\) 0.91 & 99.33 \(\pm\) 0.91 & 0.00 \(\pm\) 0.00 \\
+10\% & 98.00 \(\pm\) 1.39 & 98.00 \(\pm\) 1.39 & 0.00 \(\pm\) 0.00 \\
+20\% & 92.33 \(\pm\) 0.91 & 92.33 \(\pm\) 0.91 & 0.00 \(\pm\) 0.00 \\
+\bottomrule
+\end{tabular}
+
+% fp_diagnostics
+\begin{tabular}{lrrrrr}
+\toprule
+FP & View & Unavailable & Pre-guard & Unverified hold & Truncated \\
+\midrule
+0\% & trivalent & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+0\% & closed\_world & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+5\% & trivalent & 0.20 \(\pm\) 0.45 & 11.00 \(\pm\) 4.47 & 0.00 \(\pm\) 0.00 & 0.20 \(\pm\) 0.45 \\
+5\% & closed\_world & 0.20 \(\pm\) 0.45 & 11.00 \(\pm\) 4.47 & 0.00 \(\pm\) 0.00 & 0.20 \(\pm\) 0.45 \\
+10\% & trivalent & 0.60 \(\pm\) 0.55 & 31.00 \(\pm\) 8.00 & 0.00 \(\pm\) 0.00 & 0.60 \(\pm\) 0.55 \\
+10\% & closed\_world & 0.60 \(\pm\) 0.55 & 31.00 \(\pm\) 8.00 & 0.00 \(\pm\) 0.00 & 0.60 \(\pm\) 0.55 \\
+20\% & trivalent & 0.40 \(\pm\) 0.55 & 137.20 \(\pm\) 11.08 & 0.00 \(\pm\) 0.00 & 4.20 \(\pm\) 0.45 \\
+20\% & closed\_world & 0.40 \(\pm\) 0.55 & 137.20 \(\pm\) 11.08 & 0.00 \(\pm\) 0.00 & 4.20 \(\pm\) 0.45 \\
+\bottomrule
+\end{tabular}
