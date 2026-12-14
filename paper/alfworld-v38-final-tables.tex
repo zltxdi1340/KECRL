@@ -1,0 +1,90 @@
+% main
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Final (\%) & Online (\%) & Forgetting (pp) & Modules & Qual. (\%) & Reuse (\%) \\
+\midrule
+Static & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 23.20 \(\pm\) 2.05 & 73.87 \(\pm\) 5.27 & 100.00 \(\pm\) 0.00 \\
+K-only & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 24.20 \(\pm\) 1.64 & 75.62 \(\pm\) 3.92 & 100.00 \(\pm\) 0.00 \\
+S-only & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 26.00 \(\pm\) 1.87 & 82.84 \(\pm\) 6.47 & 100.00 \(\pm\) 0.00 \\
+Full & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 27.20 \(\pm\) 1.79 & 85.03 \(\pm\) 5.93 & 100.00 \(\pm\) 0.00 \\
+STRIPS-RL & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 25.00 \(\pm\) 2.24 & 78.18 \(\pm\) 5.90 & 100.00 \(\pm\) 0.00 \\
+MTSGI & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 23.20 \(\pm\) 2.17 & 74.64 \(\pm\) 9.20 & 100.00 \(\pm\) 0.00 \\
+Causal HRL & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 25.00 \(\pm\) 2.45 & 78.56 \(\pm\) 5.29 & 100.00 \(\pm\) 0.00 \\
+Unverified-Rule-Update & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 22.60 \(\pm\) 2.19 & 72.90 \(\pm\) 6.66 & 100.00 \(\pm\) 0.00 \\
+\bottomrule
+\end{tabular}
+
+% knowledge
+\begin{tabular}{lrrrr}
+\toprule
+Method & microwave & fridge & countertop & sidetable \\
+\midrule
+Static & -- & -- & -- & -- \\
+K-only & 5/5 & 5/5 & 5/5 & 0/5 \\
+S-only & -- & -- & -- & -- \\
+Full & 5/5 & 5/5 & 5/5 & 0/5 \\
+STRIPS-RL & -- & -- & -- & -- \\
+MTSGI & -- & -- & -- & -- \\
+Causal HRL & -- & -- & 5/5 & 0/5 \\
+Unverified-Rule-Update & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+
+% cost
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Probe & Train & Qual. & Reuse & Final subset & Total \\
+\midrule
+Static & 0 & 15,512 & 7,852 & 9,626 & 7,563 & 32,990 \\
+K-only & 4,346 & 15,674 & 7,614 & 9,623 & 7,629 & 37,257 \\
+S-only & 0 & 15,360 & 5,548 & 9,787 & 7,763 & 30,695 \\
+Full & 4,346 & 15,522 & 5,309 & 10,191 & 8,131 & 35,368 \\
+STRIPS-RL & 0 & 15,440 & 6,987 & 9,309 & 7,345 & 31,736 \\
+MTSGI & 0 & 15,354 & 7,832 & 9,361 & 7,318 & 32,547 \\
+Causal HRL & 4,346 & 15,613 & 7,506 & 6,388 & 5,092 & 33,853 \\
+Unverified-Rule-Update & 0 & 15,418 & 8,060 & 4,151 & 3,106 & 27,629 \\
+\bottomrule
+\end{tabular}
+
+% pair
+\begin{tabular}{lrrrr}
+\toprule
+Full vs. & Mean (pp) & 95\% CI (pp) & Exact $p$ & Holm $p$ \\
+\midrule
+Static & 0.00 & [0.00, 0.00] & 1.0000 & 1.0000 \\
+K-only & 0.00 & [0.00, 0.00] & 1.0000 & 1.0000 \\
+S-only & 0.00 & [0.00, 0.00] & 1.0000 & 1.0000 \\
+STRIPS-RL & 0.00 & [0.00, 0.00] & 1.0000 & 1.0000 \\
+MTSGI & 0.00 & [0.00, 0.00] & 1.0000 & 1.0000 \\
+Causal HRL & 0.00 & [0.00, 0.00] & 1.0000 & 1.0000 \\
+Unverified-Rule-Update & 0.00 & [0.00, 0.00] & 1.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+
+% order
+\begin{tabular}{lrrr}
+\toprule
+Method & Default (\%) & Reverse (\%) & Reverse $-$ default (pp) \\
+\midrule
+Static & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+K-only & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+S-only & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+Full & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+STRIPS-RL & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+MTSGI & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+Causal HRL & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+Unverified-Rule-Update & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+\bottomrule
+\end{tabular}
+
+% noise
+\begin{tabular}{lrrr}
+\toprule
+FP (\%) & Trivalent (\%) & Binary (\%) & Tri. $-$ bin. (pp) \\
+\midrule
+0 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+5 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+10 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+20 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 & 0.00 \(\pm\) 0.00 \\
+\bottomrule
+\end{tabular}
