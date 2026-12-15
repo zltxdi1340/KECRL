@@ -2,6 +2,8 @@
 
 ## 正式实验结果
 
+**ALFWorld v4（2026-12-15 收口）。** 正式 115 格、13,800 局通过独立终审。默认条件下 Full、K-only、Causal HRL 均为 300/300。五种子 S1 独立开发补充实验中，去除显式请求与动作动词匹配特征后，零目标更新资格与未见 query 接地分别提高 33.33 和 30.83 个百分点，首次合格为 0.92 → 0.60 轮。有可用先验的子集，词元资格为 3.33% → 70.00%，Round 2 为 16.67% → 100.00%。总计算和总环境步节省尚未验证，S2 放弃扩展。 [主矩阵](../alfworld-v4-formal-final-results-2026-12-14.md) · [S1 报告](../alfworld-v4-skill-s1-5seed-2026-12-14.md) · [S1 摘要](../evidence/alfworld-v4-skill-s1-5seed/summary.json)
+
 **Crafter 知识演化 v2（中央归档于 2026-12-06）**。四臂固定执行器对照，30 个配对根流全部通过独立只读审计。正确知识槽 90/90 对 60/90，主对比采用预注册零方差规则。终局成功 450/450 对 130/450，作为观察性结果。评分纳入 114,296 个环境步，含中断尝试的全项目计费为 114,523/137,280 步。 [正式结果报告](../crafter-knowledge-formal-final-results-2026-12-05.md) [全链归档索引](../evidence/crafter-knowledge-formal-archive-index-2026-12-05.json) [独立评分报告](../../results/crafter-knowledge-formal-v2-native-20261203/independent-score-recovery-v3.json)
 
 中央复核匹配归档索引及评分报告的 SHA，另核对 19 项凭证、两阶段共 60 组根流回执与索引及 240 份中断文件。配对统计单位是根流，结论范围为冻结的 Crafter 受控场景。
@@ -22,6 +24,8 @@ B/C/D 的固定旧 Module 在本次复测中保持全部成功。A 的最终控�
 **v1 事后失败归因已归档（2026-12-08）。** B/C/D 的 864 条失败中，543 条在已满足材料条件时因工作台相距 2–3 格，于合成首动作前被邻接守卫拒止；321 条在采集子请求内用满 12 步且目标库存无增长。原开发组合 8 对成功来自公开 RGB 参考控制器，单技能复用的 8/8 另计。现有记录同时改变了组合控制器与交接域，采集超时的各因素独立贡献未确定。此次诊断为纯 CPU、零新环境步、零更新。 [只读失败归因报告](../crafter-knowledge-skill-bridge-v1-failure-autopsy-2026-12-08.md)
 
 **Crafter 桥接 v2 已立项（2026-12-08）。** 锁定神经工作台交接、全朝向及真实接手状态资格、四臂真实神经链开发门和共享 GPU0 的显存门。正式执行需在开发和独立审计过门后另行绑定。 [科学协议框架](../crafter-knowledge-skill-bridge-v2-science-framework-2026-12-08.md) · [机器框架](../../configs/crafter_knowledge_skill_bridge_v2_science_framework_v1.json)
+
+**Crafter 桥接 v2 按 12/13 门控关单（2026-12-15 登记）。** 原生开发 A/B/C/D 为 0/52/91/69（各 96），C−B 净增 39 局，D−C 减少 22 局，B/C/D 合计 71/72 个根臂技能槽过资格门。四轮纯 CPU 合成校准均为 0/52/91/91，D−C 持平。整体开发门未过，正式 12 根入口关闭，知识重建关单。Crafter 论文证据由知识演化 v2、桥接 v1 和这组桥接 v2 开发结果组成。 [原生开发报告](../crafter-knowledge-skill-bridge-v2-dev3-native-witness-v2-results-2026-12-11.md) · [SSD 校准与收口](../crafter-knowledge-skill-bridge-v2-dev3-ssd-refill-and-closeout-2026-12-11.md)
 
 ## 历史实验材料
 

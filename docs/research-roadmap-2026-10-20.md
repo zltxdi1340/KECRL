@@ -1,10 +1,10 @@
-## ICML 2027 当前路线（2026-12-11）
+## ICML 2027 当前路线（2026-12-15 收口）
 
-本轮以 LIBERO v3、Crafter 与 ALFWorld 为三环境主矩阵。LIBERO v3（`24e9ea3`）保留等算力比较并选用 (K=0) 共享先验更新；Crafter v2（`ef3b84b`）及桥接 v2 分别提供知识纠错和像素神经技能衔接。桥接 v2 原生开发门未过，12/13 收口，正式 12 根须按原门另签。ALFWorld 使用官方 TextWorld 后端验证双演化与外部对照，使用三值参数化谓词、`p_hold` 与按类适用范围。RoboCasa365 的 No-Go 保留为 3D 部署边界。以下旧分工作为历史记录保留。
+本轮三环境证据已收口，进入论文作图与全文定稿。LIBERO v3（`24e9ea3`）提供等算力比较并选用 (K=0) 共享先验更新。Crafter 以知识演化 v2、桥接 v1 和桥接 v2 开发结果定稿。桥接 v2 原生 0/52/91/69（各 96），C−B 为 +39 局，D−C 为 −22 局，71/72 个根臂技能槽通过资格。四轮合成校准均为 0/52/91/91。整体开发门未过，按 12/13 门控关闭正式 12 根入口，知识重建关单。RoboCasa365 的 No-Go 用于 3D 部署边界。 [Crafter 原生开发](crafter-knowledge-skill-bridge-v2-dev3-native-witness-v2-results-2026-12-11.md) · [Crafter 收口](crafter-knowledge-skill-bridge-v2-dev3-ssd-refill-and-closeout-2026-12-11.md)
 
-ALFWorld 对齐 STRIPS-RL、MSGI/MTSGI、Causal HRL、Reflexion/Unverified-Rule-Update，以及 Static、K-only、S-only、Full。Table 1 报告总交互，另测任务顺序和 0%–20% 检测假阳性；旧任务评估须与模型选择隔离。GPU1 划给 ALFWorld，GPU0 留给 Crafter 至 12/13、释放后加入 ALFWorld。数据 1/11 冻结，摘要 1/14，全文 1/22。 [立项与约束](alfworld-initiation-2026-12-11.md) · [Crafter SSD 恢复许可](crafter-knowledge-ssd-reconstruction-authorization-2026-12-11.md)
+ALFWorld v4 的 115 格正式主矩阵和五种子 S1 已封箱。主表报告总交互、默认与逆序及 0%–20% 检测假阳性。S1 的词元特征下零目标更新资格和未见 query 接地提高 33.33、30.83 个百分点，首次合格为 0.92 → 0.60 轮。有可用先验的子集，词元资格为 3.33% → 70.00%，Round 2 为 16.67% → 100.00%。总计算和总环境步节省尚未验证，S2 放弃扩展。以下旧实验节点按历史口径保留。 [主矩阵](alfworld-v4-formal-final-results-2026-12-14.md) · [S1](alfworld-v4-skill-s1-5seed-2026-12-14.md) · [项目归档](archive/README.md)
 
-**Crafter 进度（2026-12-06）**。正式知识演化 v2 已完成执行、独立评分和中央归档，30/30 根流完整。固定执行器下，验证演化比经验更新的正确槽覆盖多 30/90，30 根配对差均为 +33.33 个百分点。主对比按零方差规则保留点估计，确认性门控封闭。下游观察性成功差为 +71.11 个百分点，名义 95% 配对区间为 69.34–72.88 个百分点，每根平均少计 67.43 个截止计费步。结论限于冻结的 Crafter 受控场景与知识机制。本条为 Crafter 当前状态，下方保留历史节点。 [正式报告](crafter-knowledge-formal-final-results-2026-12-05.md) [全链归档索引](evidence/crafter-knowledge-formal-archive-index-2026-12-05.json)
+**Crafter 知识演化 v2 归档（2026-12-06）**。正式知识演化 v2 已完成执行、独立评分和中央归档，30/30 根流完整。固定执行器下，验证演化比经验更新的正确槽覆盖多 30/90，30 根配对差均为 +33.33 个百分点。主对比按零方差规则保留点估计，确认性门控封闭。下游观察性成功差为 +71.11 个百分点，名义 95% 配对区间为 69.34–72.88 个百分点，每根平均少计 67.43 个截止计费步。结论限于冻结的 Crafter 受控场景与知识机制。 [正式报告](crafter-knowledge-formal-final-results-2026-12-05.md) [全链归档索引](evidence/crafter-knowledge-formal-archive-index-2026-12-05.json)
 
 Crafter完整科学冻结与知识阶段许可已签发（2026-12-03）：[签发结果、SHA和专线交接](crafter-knowledge-formal-grants-results-2026-12-03.md)。原119项闭包及12项凭证匹配，原189项回归证据保持；新增18项阶段审计测试和新CPU合成知识阶段重放通过。托管生成120份原生角色定义、3570场景，独立几何/初态/配对预检通过；原生构造/step均0。N30、8/8/7/7、137280 step与原统计规约保持。完整科学冻结和执行绑定、四份knowledge许可已落盘，仅准入initialization/acquisition/confirmation。补齐不读取终局、不计算效应的知识阶段独立审计；final/score许可未签发，正式worker尚未启动。下方保留历史。
 

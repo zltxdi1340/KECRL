@@ -1,8 +1,8 @@
-## ICML 2027 当前实验矩阵（2026-12-11）
+## ICML 2027 实验收口（2026-12-15）
 
-**LIBERO v3、Crafter、ALFWorld** 是主证据线。LIBERO v3 已封箱（`24e9ea3`），负责视觉操作的跨实例技能实验与等算力 (K=0) 联合先验选型。Crafter v2 已封箱（`ef3b84b`），负责知识纠错；桥接 v2 开发实测 A/B/C/D 为 0/52/91/69（各 96），开发门未过，12/13 按原门收口。ALFWorld TextWorld 承担双演化四臂及接口对等外部基线。RoboCasa365 的 No-Go 结果用于 [3D 部署与公开可观测性边界](paper/discussion.md#deployment--observability-boundaries)。数据冻结 1/11，摘要 1/14，全文 1/22。 [ALFWorld 立项](docs/alfworld-initiation-2026-12-11.md) · [Crafter SSD 恢复与收口](docs/crafter-knowledge-ssd-reconstruction-authorization-2026-12-11.md)
+**LIBERO v3、Crafter、ALFWorld** 构成主证据线，已进入论文作图与全文定稿阶段。LIBERO v3 已封箱（`24e9ea3`），提供视觉操作的跨实例技能实验与等算力 (K=0) 联合先验选型。Crafter 以知识演化 v2、桥接 v1 和桥接 v2 开发证据定稿。桥接 v2 原生 A/B/C/D 为 0/52/91/69（各 96），71/72 个根臂技能槽过资格门，整体开发门未过。按 12/13 门控关闭正式 12 根入口，知识重建关单。RoboCasa365 的 No-Go 结果纳入 3D 部署与公开可观测性边界。 [项目归档](docs/archive/README.md) · [Crafter 收口](docs/crafter-knowledge-skill-bridge-v2-dev3-ssd-refill-and-closeout-2026-12-11.md) · [论文实验索引](paper/experiments.md)
 
-**ALFWorld v4 主矩阵与 S1 补充实验已封箱（2026-12-15）。** 主矩阵 115 格、13,800 局通过独立终审。默认条件下 Full、K-only、Causal HRL 均为 300/300，同知识开关下技能演化的终局成功和计费步数逐种子持平。五种子 S1 在独立开发场景中评估适应效率。词元特征下，演化先验的零目标更新资格与未见接地分别提高 33.33 和 30.83 个百分点，首次合格平均少 0.32 轮，六项检验 Holm 校正后均为 0.3750。 [主矩阵报告](docs/alfworld-v4-formal-final-results-2026-12-14.md) · [S1 报告](docs/alfworld-v4-skill-s1-5seed-2026-12-14.md) · [S1 机器归档](docs/evidence/alfworld-v4-skill-s1-5seed/summary.json)
+**ALFWorld v4 主矩阵与 S1 补充实验已封箱。** 主矩阵 115 格、13,800 局通过独立终审。默认条件下 Full、K-only、Causal HRL 均为 300/300，同知识开关下技能演化的终局成功和计费步数逐种子持平。五种子 S1 在去除显式请求与动作动词匹配特征后，演化先验的零目标更新资格和未见 query 接地分别提高 33.33 和 30.83 个百分点，首次合格从 0.92 降至 0.60 轮。有可用先验的子集，词元特征资格为 3.33% → 70.00%，Round 2 为 16.67% → 100.00%。六项检验 Holm 校正后均为 0.3750。总计算和总环境步节省尚未验证，S2 放弃扩展。 [主矩阵报告](docs/alfworld-v4-formal-final-results-2026-12-14.md) · [S1 报告](docs/alfworld-v4-skill-s1-5seed-2026-12-14.md) · [S1 机器归档](docs/evidence/alfworld-v4-skill-s1-5seed/summary.json)
 
 **Crafter 正式知识演化实验已完成并纳入项目归档（2026-12-06）。** 30 个配对根流均通过独立只读审计。固定执行器下，验证演化与经验更新的正确知识槽分别为 90/90 和 60/90，每根差值均为 +33.33 个百分点。预注册零方差规则下，主终点的 p 值与 95% 区间均为空，次要确认性门控封闭。终局成功 450/450 对 130/450，作为观察性结果报告。正式评分覆盖 114,296 步，含中断成本的项目计费为 114,523/137,280 步。 [正式结果](docs/crafter-knowledge-formal-final-results-2026-12-05.md) [项目总归档](docs/archive/README.md)
 
