@@ -1,0 +1,145 @@
+feature,position,spi,k,source_version,cold_qualified,cold_query_hits,cold_first_restricted,evolved_qualified,evolved_query_hits,evolved_first_restricted
+Round 2,0,go/drawer,0,0,1,2,0.8,1,2,0.8
+Round 2,0,go/drawer,1,0,5,10,0.8,5,10,0.8
+Round 2,0,go/drawer,2,0,5,10,0.8,5,10,0.8
+Round 2,0,go/drawer,4,0,5,10,0.8,5,10,0.8
+Round 2,0,go/drawer,8,0,5,10,0.8,5,10,0.8
+Round 2,0,go/drawer,12,0,5,10,0.8,5,10,0.8
+Round 2,1,open/drawer,0,0,1,2,0.8,1,2,0.8
+Round 2,1,open/drawer,1,0,5,10,0.8,5,10,0.8
+Round 2,1,open/drawer,2,0,5,10,0.8,5,10,0.8
+Round 2,1,open/drawer,4,0,5,10,0.8,5,10,0.8
+Round 2,1,open/drawer,8,0,5,10,0.8,5,10,0.8
+Round 2,1,open/drawer,12,0,5,10,0.8,5,10,0.8
+Round 2,2,take/drawer,0,0,0,0,1,0,0,1
+Round 2,2,take/drawer,1,0,5,10,1,5,10,1
+Round 2,2,take/drawer,2,0,5,10,1,5,10,1
+Round 2,2,take/drawer,4,0,5,10,1,5,10,1
+Round 2,2,take/drawer,8,0,5,10,1,5,10,1
+Round 2,2,take/drawer,12,0,5,10,1,5,10,1
+Round 2,3,move/drawer,0,0,1,2,0.8,1,2,0.8
+Round 2,3,move/drawer,1,0,5,10,0.8,5,10,0.8
+Round 2,3,move/drawer,2,0,5,10,0.8,5,10,0.8
+Round 2,3,move/drawer,4,0,5,10,0.8,5,10,0.8
+Round 2,3,move/drawer,8,0,5,10,0.8,5,10,0.8
+Round 2,3,move/drawer,12,0,5,10,0.8,5,10,0.8
+Round 2,4,go/cabinet,0,0,1,2,0.8,1,2,0.8
+Round 2,4,go/cabinet,1,0,5,10,0.8,5,10,0.8
+Round 2,4,go/cabinet,2,0,5,10,0.8,5,10,0.8
+Round 2,4,go/cabinet,4,0,5,10,0.8,5,10,0.8
+Round 2,4,go/cabinet,8,0,5,10,0.8,5,10,0.8
+Round 2,4,go/cabinet,12,0,5,10,0.8,5,10,0.8
+Round 2,5,open/cabinet,0,0,1,2,0.8,1,2,0.8
+Round 2,5,open/cabinet,1,0,5,10,0.8,5,10,0.8
+Round 2,5,open/cabinet,2,0,5,10,0.8,5,10,0.8
+Round 2,5,open/cabinet,4,0,5,10,0.8,5,10,0.8
+Round 2,5,open/cabinet,8,0,5,10,0.8,5,10,0.8
+Round 2,5,open/cabinet,12,0,5,10,0.8,5,10,0.8
+Round 2,6,take/cabinet,0,1,0,0,1,5,10,0
+Round 2,6,take/cabinet,1,1,5,10,1,5,10,0
+Round 2,6,take/cabinet,2,1,5,10,1,5,10,0
+Round 2,6,take/cabinet,4,1,5,10,1,5,10,0
+Round 2,6,take/cabinet,8,1,5,10,1,5,10,0
+Round 2,6,take/cabinet,12,1,5,10,1,5,10,0
+Round 2,7,move/cabinet,0,2,1,2,0.8,5,10,0
+Round 2,7,move/cabinet,1,2,5,10,0.8,5,10,0
+Round 2,7,move/cabinet,2,2,5,10,0.8,5,10,0
+Round 2,7,move/cabinet,4,2,5,10,0.8,5,10,0
+Round 2,7,move/cabinet,8,2,5,10,0.8,5,10,0
+Round 2,7,move/cabinet,12,2,5,10,0.8,5,10,0
+Round 2,8,go/fridge,0,1,1,2,0.8,5,10,0
+Round 2,8,go/fridge,1,1,5,10,0.8,5,10,0
+Round 2,8,go/fridge,2,1,5,10,0.8,5,10,0
+Round 2,8,go/fridge,4,1,5,10,0.8,5,10,0
+Round 2,8,go/fridge,8,1,5,10,0.8,5,10,0
+Round 2,8,go/fridge,12,1,5,10,0.8,5,10,0
+Round 2,9,open/fridge,0,1,1,2,0.8,5,10,0
+Round 2,9,open/fridge,1,1,5,10,0.8,5,10,0
+Round 2,9,open/fridge,2,1,5,10,0.8,5,10,0
+Round 2,9,open/fridge,4,1,5,10,0.8,5,10,0
+Round 2,9,open/fridge,8,1,5,10,0.8,5,10,0
+Round 2,9,open/fridge,12,1,5,10,0.8,5,10,0
+Round 2,10,take/fridge,0,3,1,2,0.8,5,10,0
+Round 2,10,take/fridge,1,3,5,10,0.8,5,10,0
+Round 2,10,take/fridge,2,3,5,10,0.8,5,10,0
+Round 2,10,take/fridge,4,3,5,10,0.8,5,10,0
+Round 2,10,take/fridge,8,3,5,10,0.8,5,10,0
+Round 2,10,take/fridge,12,3,5,10,0.8,5,10,0
+Round 2,11,move/fridge,0,4,1,2,0.8,5,10,0
+Round 2,11,move/fridge,1,4,5,10,0.8,5,10,0
+Round 2,11,move/fridge,2,4,5,10,0.8,5,10,0
+Round 2,11,move/fridge,4,4,5,10,0.8,5,10,0
+Round 2,11,move/fridge,8,4,5,10,0.8,5,10,0
+Round 2,11,move/fridge,12,4,5,10,0.8,5,10,0
+词元,0,go/drawer,0,0,1,1,0.8,1,1,0.8
+词元,0,go/drawer,1,0,5,10,0.8,5,10,0.8
+词元,0,go/drawer,2,0,5,10,0.8,5,10,0.8
+词元,0,go/drawer,4,0,5,10,0.8,5,10,0.8
+词元,0,go/drawer,8,0,5,10,0.8,5,10,0.8
+词元,0,go/drawer,12,0,5,10,0.8,5,10,0.8
+词元,1,open/drawer,0,0,1,2,0.8,1,2,0.8
+词元,1,open/drawer,1,0,5,10,0.8,5,10,0.8
+词元,1,open/drawer,2,0,5,10,0.8,5,10,0.8
+词元,1,open/drawer,4,0,5,10,0.8,5,10,0.8
+词元,1,open/drawer,8,0,5,10,0.8,5,10,0.8
+词元,1,open/drawer,12,0,5,10,0.8,5,10,0.8
+词元,2,take/drawer,0,0,1,1,0.8,1,1,0.8
+词元,2,take/drawer,1,0,5,10,0.8,5,10,0.8
+词元,2,take/drawer,2,0,5,10,0.8,5,10,0.8
+词元,2,take/drawer,4,0,5,10,0.8,5,10,0.8
+词元,2,take/drawer,8,0,5,10,0.8,5,10,0.8
+词元,2,take/drawer,12,0,5,10,0.8,5,10,0.8
+词元,3,move/drawer,0,0,0,0,1,0,0,1
+词元,3,move/drawer,1,0,3,9,1.4,3,9,1.4
+词元,3,move/drawer,2,0,5,9,1.4,5,9,1.4
+词元,3,move/drawer,4,0,5,10,1.4,5,10,1.4
+词元,3,move/drawer,8,0,5,10,1.4,5,10,1.4
+词元,3,move/drawer,12,0,5,10,1.4,5,10,1.4
+词元,4,go/cabinet,0,0,2,4,0.6,2,4,0.6
+词元,4,go/cabinet,1,0,5,10,0.6,5,10,0.6
+词元,4,go/cabinet,2,0,5,10,0.6,5,10,0.6
+词元,4,go/cabinet,4,0,5,10,0.6,5,10,0.6
+词元,4,go/cabinet,8,0,5,10,0.6,5,10,0.6
+词元,4,go/cabinet,12,0,5,10,0.6,5,10,0.6
+词元,5,open/cabinet,0,0,3,6,0.4,3,6,0.4
+词元,5,open/cabinet,1,0,5,10,0.4,5,10,0.4
+词元,5,open/cabinet,2,0,5,10,0.4,5,10,0.4
+词元,5,open/cabinet,4,0,5,10,0.4,5,10,0.4
+词元,5,open/cabinet,8,0,5,10,0.4,5,10,0.4
+词元,5,open/cabinet,12,0,5,10,0.4,5,10,0.4
+词元,6,take/cabinet,0,1,0,1,1,2,4,0.6
+词元,6,take/cabinet,1,1,5,10,1,5,10,0.6
+词元,6,take/cabinet,2,1,5,10,1,5,10,0.6
+词元,6,take/cabinet,4,1,5,10,1,5,10,0.6
+词元,6,take/cabinet,8,1,5,10,1,5,10,0.6
+词元,6,take/cabinet,12,1,5,10,1,5,10,0.6
+词元,7,move/cabinet,0,2,0,0,1,3,3,0.4
+词元,7,move/cabinet,1,2,4,8,1.2,4,9,0.6
+词元,7,move/cabinet,2,2,5,9,1.2,5,10,0.6
+词元,7,move/cabinet,4,2,5,10,1.2,5,10,0.6
+词元,7,move/cabinet,8,2,5,10,1.2,5,10,0.6
+词元,7,move/cabinet,12,2,5,10,1.2,5,10,0.6
+词元,8,go/fridge,0,1,0,0,1,5,10,0
+词元,8,go/fridge,1,1,5,10,1,5,10,0
+词元,8,go/fridge,2,1,5,10,1,5,10,0
+词元,8,go/fridge,4,1,5,10,1,5,10,0
+词元,8,go/fridge,8,1,5,10,1,5,10,0
+词元,8,go/fridge,12,1,5,10,1,5,10,0
+词元,9,open/fridge,0,1,1,2,0.8,4,8,0.2
+词元,9,open/fridge,1,1,5,10,0.8,5,10,0.2
+词元,9,open/fridge,2,1,5,10,0.8,5,10,0.2
+词元,9,open/fridge,4,1,5,10,0.8,5,10,0.2
+词元,9,open/fridge,8,1,5,10,0.8,5,10,0.2
+词元,9,open/fridge,12,1,5,10,0.8,5,10,0.2
+词元,10,take/fridge,0,3,0,0,1,4,8,0.2
+词元,10,take/fridge,1,3,5,9,1,4,9,0.4
+词元,10,take/fridge,2,3,5,10,1,5,10,0.4
+词元,10,take/fridge,4,3,5,10,1,5,10,0.4
+词元,10,take/fridge,8,3,5,10,1,5,10,0.4
+词元,10,take/fridge,12,3,5,10,1,5,10,0.4
+词元,11,move/fridge,0,4,0,0,1,3,7,0.4
+词元,11,move/fridge,1,4,4,7,1.2,4,9,0.6
+词元,11,move/fridge,2,4,5,10,1.2,5,10,0.6
+词元,11,move/fridge,4,4,5,10,1.2,5,10,0.6
+词元,11,move/fridge,8,4,5,10,1.2,5,10,0.6
+词元,11,move/fridge,12,4,5,10,1.2,5,10,0.6

@@ -4,11 +4,17 @@
 | --- | --- |
 | LIBERO v3 | Closed archive of continual visual manipulation transfer and the compute-matched SPT update comparison motivating (K=0). |
 | Crafter v2 and bridge v2 | Archived knowledge correction and neural skill bridging with public pixel observations. Bridge development recorded 0/52/91/69 successes per 96 trials for A/B/C/D and failed the formal-entry gate. |
-| ALFWorld TextWorld | Planned joint Knowledge–Skill evaluation with public text observations and discrete macro-actions. |
+| ALFWorld v4 TextWorld | Archived 115-cell joint Knowledge–Skill evaluation and five-seed S1 adaptation-efficiency supplement. |
 
 In ALFWorld, compare Static, K-only, S-only and Full with interface-matched STRIPS-RL, MSGI/MTSGI, Causal HRL and Reflexion/Unverified-Rule-Update. All arms share the predicate vocabulary, detector, interaction cap and low-level learner. Use three-valued relational predicates, `p_hold` and category-specific `applicability_scope` to test cross-category prior correction. Table 1 reports total interactions, including probes, training, qualification and reuse checks. Evaluate default and alternative task orders, plus detector false-positive rates from 0% to 20% under ternary and binary detection. Use independent retention with frozen Modules. Old-task resets are excluded from model selection.
 
 [LIBERO archive](../docs/evidence/libero-v3-formal-archive-index-2026-12-06.json) · [Crafter archive](../docs/evidence/crafter-knowledge-formal-archive-index-2026-12-05.json) · [Bridge status](../docs/crafter-knowledge-ssd-reconstruction-authorization-2026-12-11.md) · [ALFWorld design](../docs/alfworld-initiation-2026-12-11.md)
+
+### ALFWorld v4 results
+
+The 115-cell matrix passed independent audit over 13,800 episodes. Full, K-only, and Causal HRL each solved 300/300 final-snapshot episodes under the default condition. The other five arms averaged 84.67% ± 2.47%. Both skill contrasts matched on final success and charged steps within each seed at a fixed knowledge setting. The seven primary comparisons had no Holm-adjusted p value below 0.05. The two stages used 394,831 actual environment steps and 594,349 charged steps. [Formal results](../docs/alfworld-v4-formal-final-results-2026-12-14.md) · [Main tables](alfworld-v4-final-tables.tex)
+
+The five-seed S1 supplement measured adaptation on disjoint training, qualification, and query layouts within the official training corpus. With token features, the evolved prior improved qualification before target updates by 33.33 percentage points and held-out grounding by 30.83 points. First qualification took 0.32 fewer target update rounds on average at equal final coverage. The six exact paired tests each returned raw p = 0.0625 and Holm-adjusted p = 0.3750. Source optimization was accounted for separately. These effects measure adaptation efficiency under the fixed S1 layout catalogue. [S1 report](../docs/alfworld-v4-skill-s1-5seed-2026-12-14.md) · [S1 summary](../docs/evidence/alfworld-v4-skill-s1-5seed/summary.json) · [S1 tables](alfworld-v4-skill-s1-5seed-table.tex)
 
 ## Historical controlled-stage candidate
 

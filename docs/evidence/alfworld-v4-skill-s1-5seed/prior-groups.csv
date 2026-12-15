@@ -1,0 +1,145 @@
+feature,k,group,arm,spi_per_seed,metric,mean,sd,seeds
+Round 2,0,0,cold,6,qualification_pct,16.666666666666664,16.666666666666664,5
+Round 2,0,0,cold,6,query_pct,16.666666666666664,16.666666666666664,5
+Round 2,0,0,cold,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,0,0,evolved,6,qualification_pct,16.666666666666664,16.666666666666664,5
+Round 2,0,0,evolved,6,query_pct,16.666666666666664,16.666666666666664,5
+Round 2,0,0,evolved,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,0,>=1,cold,6,qualification_pct,16.666666666666664,11.78511301977579,5
+Round 2,0,>=1,cold,6,query_pct,16.666666666666664,11.78511301977579,5
+Round 2,0,>=1,cold,6,first_restricted,0.8333333333333334,0.11785113019775793,5
+Round 2,0,>=1,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,0,>=1,evolved,6,query_pct,100.0,0.0,5
+Round 2,0,>=1,evolved,6,first_restricted,0.0,0.0,5
+Round 2,1,0,cold,6,qualification_pct,100.0,0.0,5
+Round 2,1,0,cold,6,query_pct,100.0,0.0,5
+Round 2,1,0,cold,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,1,0,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,1,0,evolved,6,query_pct,100.0,0.0,5
+Round 2,1,0,evolved,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,1,>=1,cold,6,qualification_pct,100.0,0.0,5
+Round 2,1,>=1,cold,6,query_pct,100.0,0.0,5
+Round 2,1,>=1,cold,6,first_restricted,0.8333333333333334,0.11785113019775793,5
+Round 2,1,>=1,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,1,>=1,evolved,6,query_pct,100.0,0.0,5
+Round 2,1,>=1,evolved,6,first_restricted,0.0,0.0,5
+Round 2,2,0,cold,6,qualification_pct,100.0,0.0,5
+Round 2,2,0,cold,6,query_pct,100.0,0.0,5
+Round 2,2,0,cold,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,2,0,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,2,0,evolved,6,query_pct,100.0,0.0,5
+Round 2,2,0,evolved,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,2,>=1,cold,6,qualification_pct,100.0,0.0,5
+Round 2,2,>=1,cold,6,query_pct,100.0,0.0,5
+Round 2,2,>=1,cold,6,first_restricted,0.8333333333333334,0.11785113019775793,5
+Round 2,2,>=1,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,2,>=1,evolved,6,query_pct,100.0,0.0,5
+Round 2,2,>=1,evolved,6,first_restricted,0.0,0.0,5
+Round 2,4,0,cold,6,qualification_pct,100.0,0.0,5
+Round 2,4,0,cold,6,query_pct,100.0,0.0,5
+Round 2,4,0,cold,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,4,0,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,4,0,evolved,6,query_pct,100.0,0.0,5
+Round 2,4,0,evolved,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,4,>=1,cold,6,qualification_pct,100.0,0.0,5
+Round 2,4,>=1,cold,6,query_pct,100.0,0.0,5
+Round 2,4,>=1,cold,6,first_restricted,0.8333333333333334,0.11785113019775793,5
+Round 2,4,>=1,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,4,>=1,evolved,6,query_pct,100.0,0.0,5
+Round 2,4,>=1,evolved,6,first_restricted,0.0,0.0,5
+Round 2,8,0,cold,6,qualification_pct,100.0,0.0,5
+Round 2,8,0,cold,6,query_pct,100.0,0.0,5
+Round 2,8,0,cold,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,8,0,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,8,0,evolved,6,query_pct,100.0,0.0,5
+Round 2,8,0,evolved,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,8,>=1,cold,6,qualification_pct,100.0,0.0,5
+Round 2,8,>=1,cold,6,query_pct,100.0,0.0,5
+Round 2,8,>=1,cold,6,first_restricted,0.8333333333333334,0.11785113019775793,5
+Round 2,8,>=1,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,8,>=1,evolved,6,query_pct,100.0,0.0,5
+Round 2,8,>=1,evolved,6,first_restricted,0.0,0.0,5
+Round 2,12,0,cold,6,qualification_pct,100.0,0.0,5
+Round 2,12,0,cold,6,query_pct,100.0,0.0,5
+Round 2,12,0,cold,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,12,0,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,12,0,evolved,6,query_pct,100.0,0.0,5
+Round 2,12,0,evolved,6,first_restricted,0.8333333333333334,0.16666666666666669,5
+Round 2,12,>=1,cold,6,qualification_pct,100.0,0.0,5
+Round 2,12,>=1,cold,6,query_pct,100.0,0.0,5
+Round 2,12,>=1,cold,6,first_restricted,0.8333333333333334,0.11785113019775793,5
+Round 2,12,>=1,evolved,6,qualification_pct,100.0,0.0,5
+Round 2,12,>=1,evolved,6,query_pct,100.0,0.0,5
+Round 2,12,>=1,evolved,6,first_restricted,0.0,0.0,5
+词元,0,0,cold,6,qualification_pct,26.666666666666664,9.128709291752767,5
+词元,0,0,cold,6,query_pct,23.333333333333332,6.972166887783962,5
+词元,0,0,cold,6,first_restricted,0.7333333333333333,0.09128709291752772,5
+词元,0,0,evolved,6,qualification_pct,26.666666666666664,9.128709291752767,5
+词元,0,0,evolved,6,query_pct,23.333333333333332,6.972166887783962,5
+词元,0,0,evolved,6,first_restricted,0.7333333333333333,0.09128709291752772,5
+词元,0,>=1,cold,6,qualification_pct,3.333333333333333,7.453559924999298,5
+词元,0,>=1,cold,6,query_pct,4.999999999999999,7.453559924999298,5
+词元,0,>=1,cold,6,first_restricted,0.9666666666666667,0.07453559924999298,5
+词元,0,>=1,evolved,6,qualification_pct,70.0,7.453559924999308,5
+词元,0,>=1,evolved,6,query_pct,66.66666666666667,10.206207261596578,5
+词元,0,>=1,evolved,6,first_restricted,0.3,0.07453559924999299,5
+词元,1,0,cold,6,qualification_pct,93.33333333333334,9.128709291752763,5
+词元,1,0,cold,6,query_pct,98.33333333333333,3.726779962499654,5
+词元,1,0,cold,6,first_restricted,0.8,0.13944333775567927,5
+词元,1,0,evolved,6,qualification_pct,93.33333333333334,9.128709291752763,5
+词元,1,0,evolved,6,query_pct,98.33333333333333,3.726779962499654,5
+词元,1,0,evolved,6,first_restricted,0.8,0.13944333775567927,5
+词元,1,>=1,cold,6,qualification_pct,93.33333333333334,9.128709291752763,5
+词元,1,>=1,cold,6,query_pct,90.0,6.972166887783957,5
+词元,1,>=1,cold,6,first_restricted,1.0333333333333334,0.07453559924999302,5
+词元,1,>=1,evolved,6,qualification_pct,90.0,9.128709291752763,5
+词元,1,>=1,evolved,6,query_pct,95.0,4.5643546458763895,5
+词元,1,>=1,evolved,6,first_restricted,0.4,0.14907119849998599,5
+词元,2,0,cold,6,qualification_pct,100.0,0.0,5
+词元,2,0,cold,6,query_pct,98.33333333333333,3.726779962499654,5
+词元,2,0,cold,6,first_restricted,0.8,0.13944333775567927,5
+词元,2,0,evolved,6,qualification_pct,100.0,0.0,5
+词元,2,0,evolved,6,query_pct,98.33333333333333,3.726779962499654,5
+词元,2,0,evolved,6,first_restricted,0.8,0.13944333775567927,5
+词元,2,>=1,cold,6,qualification_pct,100.0,0.0,5
+词元,2,>=1,cold,6,query_pct,98.33333333333333,3.726779962499654,5
+词元,2,>=1,cold,6,first_restricted,1.0333333333333334,0.07453559924999302,5
+词元,2,>=1,evolved,6,qualification_pct,100.0,0.0,5
+词元,2,>=1,evolved,6,query_pct,100.0,0.0,5
+词元,2,>=1,evolved,6,first_restricted,0.4,0.14907119849998599,5
+词元,4,0,cold,6,qualification_pct,100.0,0.0,5
+词元,4,0,cold,6,query_pct,100.0,0.0,5
+词元,4,0,cold,6,first_restricted,0.8,0.13944333775567927,5
+词元,4,0,evolved,6,qualification_pct,100.0,0.0,5
+词元,4,0,evolved,6,query_pct,100.0,0.0,5
+词元,4,0,evolved,6,first_restricted,0.8,0.13944333775567927,5
+词元,4,>=1,cold,6,qualification_pct,100.0,0.0,5
+词元,4,>=1,cold,6,query_pct,100.0,0.0,5
+词元,4,>=1,cold,6,first_restricted,1.0333333333333334,0.07453559924999302,5
+词元,4,>=1,evolved,6,qualification_pct,100.0,0.0,5
+词元,4,>=1,evolved,6,query_pct,100.0,0.0,5
+词元,4,>=1,evolved,6,first_restricted,0.4,0.14907119849998599,5
+词元,8,0,cold,6,qualification_pct,100.0,0.0,5
+词元,8,0,cold,6,query_pct,100.0,0.0,5
+词元,8,0,cold,6,first_restricted,0.8,0.13944333775567927,5
+词元,8,0,evolved,6,qualification_pct,100.0,0.0,5
+词元,8,0,evolved,6,query_pct,100.0,0.0,5
+词元,8,0,evolved,6,first_restricted,0.8,0.13944333775567927,5
+词元,8,>=1,cold,6,qualification_pct,100.0,0.0,5
+词元,8,>=1,cold,6,query_pct,100.0,0.0,5
+词元,8,>=1,cold,6,first_restricted,1.0333333333333334,0.07453559924999302,5
+词元,8,>=1,evolved,6,qualification_pct,100.0,0.0,5
+词元,8,>=1,evolved,6,query_pct,100.0,0.0,5
+词元,8,>=1,evolved,6,first_restricted,0.4,0.14907119849998599,5
+词元,12,0,cold,6,qualification_pct,100.0,0.0,5
+词元,12,0,cold,6,query_pct,100.0,0.0,5
+词元,12,0,cold,6,first_restricted,0.8,0.13944333775567927,5
+词元,12,0,evolved,6,qualification_pct,100.0,0.0,5
+词元,12,0,evolved,6,query_pct,100.0,0.0,5
+词元,12,0,evolved,6,first_restricted,0.8,0.13944333775567927,5
+词元,12,>=1,cold,6,qualification_pct,100.0,0.0,5
+词元,12,>=1,cold,6,query_pct,100.0,0.0,5
+词元,12,>=1,cold,6,first_restricted,1.0333333333333334,0.07453559924999302,5
+词元,12,>=1,evolved,6,qualification_pct,100.0,0.0,5
+词元,12,>=1,evolved,6,query_pct,100.0,0.0,5
+词元,12,>=1,evolved,6,first_restricted,0.4,0.14907119849998599,5
