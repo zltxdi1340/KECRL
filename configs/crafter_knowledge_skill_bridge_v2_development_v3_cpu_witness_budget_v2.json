@@ -1,0 +1,16 @@
+{
+  "schema": "crafter_knowledge_skill_bridge_v2_dev3_cpu_witness_budget_v2",
+  "scope": "synthetic_development_only",
+  "native_execution_authorized": false,
+  "manifest": {
+    "path": "configs/crafter_knowledge_skill_bridge_v2_development_manifest_v2.json",
+    "sha256": "6e61f3e04dbdf07c32f41e4a7509fe080c6954fb712b9d69ea56af8c3f52478a"
+  },
+  "frozen_baseline_seal_sha256": "9bad5e232205815e538f601a49d2042489dbdd1ee9bd3b912ce384bf54128e9e",
+  "witness": {"time_units": 10, "grass_entry_time_surcharge": 1},
+  "cross_material": {"time_units": 17, "counterbalanced_offsets": [0, 1, 2, 3], "sand_entry_turn_surcharge": 1},
+  "cross_offset_index": "(preset_heading - development_root_index - scene_number // 4) % 4",
+  "primitive_env_step_cap": 24,
+  "request_env_step_cap": 12,
+  "retrain_or_requalify": false
+}

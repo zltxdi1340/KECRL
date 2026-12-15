@@ -27,6 +27,16 @@ B/C/D 的固定旧 Module 在本次复测中保持全部成功。A 的最终控�
 
 **Crafter 桥接 v2 按 12/13 门控关单（2026-12-15 登记）。** 原生开发 A/B/C/D 为 0/52/91/69（各 96），C−B 净增 39 局，D−C 减少 22 局，B/C/D 合计 71/72 个根臂技能槽过资格门。四轮纯 CPU 合成校准均为 0/52/91/91，D−C 持平。整体开发门未过，正式 12 根入口关闭，知识重建关单。Crafter 论文证据由知识演化 v2、桥接 v1 和这组桥接 v2 开发结果组成。 [原生开发报告](../crafter-knowledge-skill-bridge-v2-dev3-native-witness-v2-results-2026-12-11.md) · [SSD 校准与收口](../crafter-knowledge-skill-bridge-v2-dev3-ssd-refill-and-closeout-2026-12-11.md)
 
+**LIBERO v3 固定预算适应（2026-12-07）**。Source、validation、held-out 与事后等源数据梯度对照均已归档。原 validation 继续门未通过。 [统计总表](../libero-v3-final-statistical-summary-2026-12-06.md) · [正式索引](../evidence/libero-v3-formal-archive-index-2026-12-06.json) · [等梯度补充索引](../evidence/libero-v3-formal-archive-supplement-2026-12-07.json)
+
+## 开发边界证据
+
+**Crafter 桥接 v2 development-v1（历史开发记录）。** 16 个单元及 384 局完成封存，独立 CPU 审计通过，四臂各 0/96，开发门未通过。实际计费 19,648 环境步、2,752 次更新。后续修订及原生验证均属于开发阶段，正式 12 根按上述 12/13 门控关单。 [只读诊断](../crafter-knowledge-skill-bridge-v2-dev1-failure-diagnosis-2026-12-08.md) · [最终开发收口](../crafter-knowledge-skill-bridge-v2-dev3-ssd-refill-and-closeout-2026-12-11.md)
+
+**RoboCasa365 CloseDrawer（2026-12-08）**。既定开发关卡触发 No-Go，当前资格入口关闭。门内首次关合、公开自主停机、闭态验证和布局资产边界均纳入论文的 3D 部署边界分析。 [部署与可观测性边界](../../paper/discussion.md#deployment--observability-boundaries)
+
+**ALFWorld v4 单种子技能效率探针（历史开发记录）。** S1/S2 单种子试跑用于开发校准。五种子 S1 补充结果已封箱，S2 正式扩展已放弃。 [单种子探针](../alfworld-v4-skill-efficiency-probe-2026-12-14.md) · [五种子 S1](../alfworld-v4-skill-s1-5seed-2026-12-14.md)
+
 ## 历史实验材料
 
 本目录保存 2026-10-20 之前完成的受控环境和 Crafter 诊断文档。它们是研究审计与负结果证据，不再作为当前主线的实验协议。

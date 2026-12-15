@@ -1,0 +1,261 @@
+{
+  "schema": "crafter_knowledge_skill_bridge_v2_development_v3_sandbox_execution_v1",
+  "decision_date": "2026-12-10",
+  "status": "issued_development_sandbox_execution_authorization",
+  "governance": {
+    "path": "docs/crafter-knowledge-skill-bridge-v2-development-v3-governance-2026-12-10.md",
+    "sha256": "13a204d885677522f080e65bbb94c2f9bfaee6e9701516b5337fa88eb6bd082b"
+  },
+  "base_science": {
+    "path": "configs/crafter_knowledge_skill_bridge_v2_science_framework_v1.json",
+    "sha256": "ba8d3aa36f25e6a63dc41fc67abf4ef9eda30084b3b83fee29e70af08951f05a"
+  },
+  "previous_development": {
+    "run": "development-v2+development-v2-recovery01",
+    "retention": "read_only_preserve_bytes",
+    "completion": {
+      "path": "logs/crafter-knowledge-skill-bridge-v2/development-v2-recovery01/completion.json",
+      "sha256": "03e2861a4a8c0fc5cf1582eb9e1fa0e3906d66a55afd44a72e76ef5b0f6b7603"
+    },
+    "seal": {
+      "path": "results/crafter-knowledge-skill-bridge-v2/development-v2-recovery01/seal.json",
+      "sha256": "a6ac0b4bbed145ab7f4ba08adbfa9fbf789fc9f15abc3daa5a914ff426a4a936"
+    },
+    "audit": {
+      "path": "logs/crafter-knowledge-skill-bridge-v2/development-v2-recovery01/audits/000001/independent-audit.json",
+      "sha256": "b22dddf2d69c3894274c6dcf4731fab8bea9f403d4403dd782de9a8b122ead41"
+    },
+    "recovery_binding": {
+      "path": "configs/crafter_knowledge_skill_bridge_v2_development_v2_recovery_execution_v1.json",
+      "sha256": "6a5a7622165d840333c3843a638949b0c6f960ee85b3a7ed2970ccdd26082574"
+    },
+    "audited_units": 16,
+    "composition_episodes": 384,
+    "passed": false,
+    "successes_by_arm": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "completed_and_interrupted_lower": {
+      "construct": 5374,
+      "rebuild": 5374,
+      "reset": 5374,
+      "step": 31044,
+      "total_updates": 4384,
+      "trial": 5375
+    },
+    "completed_and_interrupted_upper": {
+      "construct": 5680,
+      "rebuild": 5680,
+      "reset": 5680,
+      "step": 35738,
+      "total_updates": 4672,
+      "trial": 5680
+    },
+    "carry_over_budget": false
+  },
+  "admission": {
+    "scope": "development_v3_only",
+    "formal_payload_reads": 0,
+    "formal_payload_hashes": 0,
+    "formal_native_constructs": 0,
+    "formal_execution_authorized": false,
+    "formal_root_count_sealed": 12,
+    "formal_identity_count_sealed": 288,
+    "forbidden_directory_names": [
+      "central-formal-custody-v1"
+    ],
+    "knowledge_source": "existing_four_approved_development_projections_only",
+    "formal_overlap_check": "existing_approved_development_identity_proof_or_opaque_attestation_covering_new_manifest",
+    "write_namespaces": [
+      "results/crafter-knowledge-skill-bridge-v2/development-v3*",
+      "logs/crafter-knowledge-skill-bridge-v2/development-v3*",
+      "checkpoints/crafter-knowledge-skill-bridge-v2/development-v3*"
+    ],
+    "shared_core_writes": false,
+    "historical_files_writes": false,
+    "git_writes": false,
+    "specialist_may_issue_scoped_run_bindings": true,
+    "central_reapproval_for_development_within_scope": false,
+    "formal_binding_requires_central_signature_after_audited_development_pass": true
+  },
+  "allowed_revisions": [
+    "public_feature_encoding",
+    "real_upstream_prefix_step_reservations",
+    "training_hyperparameters",
+    "D_K0_shared_prior_transfer_calibration"
+  ],
+  "hardware": {
+    "authorization": {
+      "path": "docs/crafter-knowledge-skill-bridge-v1-formal-recovery-binding-v3-2026-12-08.md",
+      "sha256": "5fb58a550a28b566927b1cf81b31be3766295e6066e3c434b1152705700fa6a1"
+    },
+    "cpu_independent_audit": true,
+    "deterministic": true,
+    "external_compute_pids_allowed": true,
+    "fp32": true,
+    "memory_free_mib_min": 8192,
+    "memory_used_mib_max": 40000,
+    "no_automatic_retry": true,
+    "physical_gpu1_reserved_for": "RoboCasa365",
+    "physical_index": 0,
+    "threads": 1,
+    "utilization_for_disclosure_only": true,
+    "uuid": "GPU-beb93e4f-e8b8-8589-1e45-06ad2b320bbe",
+    "shared_gpu_coexistence": true
+  },
+  "budget": {
+    "scope": "development-v3_and_all_descendant_revisions_and_recovery_attempts",
+    "cumulative_caps": {
+      "step": 81408,
+      "total_updates": 6144,
+      "trial": 6400,
+      "construct": 6400,
+      "reset": 6400,
+      "rebuild": 6400
+    },
+    "per_unit_caps": {
+      "step": 5088,
+      "total_updates": 384,
+      "trial": 400,
+      "construct": 400,
+      "reset": 400,
+      "rebuild": 400
+    },
+    "count_K0_updates": true,
+    "count_upstream_prefix_steps": true,
+    "count_native_calibration": true,
+    "count_interrupted_and_resumed_attempts": true,
+    "reserve_remaining_units_before_new_unit": true,
+    "journal_and_reserve_each_operation_before_call": true,
+    "unknown_completion_counts_in_upper_bound": true,
+    "unreadable_tail_reserves_full_unit": true,
+    "on_insufficient_budget": "stop"
+  },
+  "matrix": {
+    "roots": 4,
+    "arms": {
+      "A": "end_to_end_no_knowledge",
+      "B": "empirical_unverified_independent_SPI",
+      "C": "verified_evolution_independent_SPI",
+      "D": "verified_evolution_K0_shared_prior_and_qualified_cross_SPI_reuse"
+    },
+    "units": 16,
+    "episodes_per_unit": 24,
+    "composition_episodes": 384,
+    "strata": [
+      "wood_threshold_witness",
+      "cross_material"
+    ],
+    "paired_layouts_across_arms": true
+  },
+  "comparability": {
+    "B_C_matched_independent_SPI_training": true,
+    "C_cold_start_updates_per_SPI": 48,
+    "D_joint_prior": "K0",
+    "D_updates_on_cross_SPI_reuse": 0,
+    "use_qualified_frozen_neural_modules": true,
+    "use_real_upstream_handoffs": true,
+    "fallback_action_injection": false
+  },
+  "development_gate": {
+    "all_required": true,
+    "base_gate": {
+      "arms": 4,
+      "episodes_per_arm": 96,
+      "episodes_per_layout_stratum_per_root_arm": 12,
+      "episodes_per_stratum_arm": 48,
+      "layout_strata": [
+        "wood_threshold_witness",
+        "cross_material"
+      ],
+      "min_B_C_witness_request_divergence_per_root": 1,
+      "min_D_executed_frozen_cross_SPI_requests_per_root": 1,
+      "min_nonnegative_roots_per_pair": 3,
+      "min_positive_roots_per_pair": 2,
+      "minimum_success_count_per_stratum": {
+        "C": 39,
+        "D": 39
+      },
+      "paired_roots": 4,
+      "primary_pairs": {
+        "C_minus_B": 8,
+        "D_minus_C": 8
+      },
+      "qualification_and_independent_readback_required": true,
+      "required_fallback_calls": 0,
+      "total_episodes": 384
+    },
+    "slot_qualification": {
+      "frozen_policy": true,
+      "hard_contract_violations_max": 0,
+      "min_wilson_lower": 0.8,
+      "valid_episodes_per_candidate": 48,
+      "wilson_confidence": 0.95,
+      "wilson_sides": 2,
+      "applicable_arms": [
+        "B",
+        "C",
+        "D"
+      ],
+      "for_each_root": true,
+      "slots": [
+        "wood_open",
+        "wood_second",
+        "forge_wood",
+        "stone_far",
+        "wood_refill",
+        "forge_stone"
+      ],
+      "minimum_successes_out_of_48": 44,
+      "required_preset_headings": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "A_qualification": "retain_base_end_to_end_qualification",
+    "success_count_windows_inclusive": {
+      "C": [
+        80,
+        86
+      ],
+      "D": [
+        92,
+        96
+      ]
+    }
+  },
+  "run_binding_requirements": {
+    "pin_before_native_calls": [
+      "this_authorization",
+      "versioned_entrypoint",
+      "explicit_source_closure",
+      "development_roster_and_isolation_proof",
+      "public_first_frames",
+      "runtime_and_device",
+      "qualification_and_original_paired_gate",
+      "per_role_and_unit_budgets",
+      "cumulative_cost_ledger",
+      "cpu_regression_receipt",
+      "full_16_unit_cpu_synthetic_receipt"
+    ],
+    "synthetic_acceptance": [
+      "16_units_384_episodes",
+      "over_budget_denial",
+      "strict_first_frame_denial",
+      "sealed_unit_reuse_after_restart",
+      "interrupted_unit_accounting",
+      "audit_only_after_full_seal",
+      "sealed_formal_partition_denial"
+    ],
+    "manual_restart_same_binding": true,
+    "skip_verified_sealed_units": true,
+    "archive_incomplete_attempts_separately": true,
+    "per_reset_first_frame_check": true,
+    "auto_independent_cpu_audit_and_gate_after_full_seal": true
+  }
+}
