@@ -1,0 +1,390 @@
+% default factorial success and total cost
+\begin{tabular}{lrrrrrrr}
+Arm & Online (\%) & Final (\%) & Physical & Billed & Target grad. & SPT grad. & Cross-slot reuse \\
+\hline
+Static & 82.67 & 82.67 & 3769.90 & 6713.30 & 496.80 & 0.00 & 391.50 \\
+K-only & 97.00 & 97.00 & 3414.00 & 6357.40 & 496.80 & 0.00 & 288.70 \\
+S-only & 82.67 & 82.67 & 3769.90 & 6713.30 & 496.80 & 137.60 & 391.50 \\
+Full & 97.00 & 97.00 & 3414.00 & 6357.40 & 496.80 & 137.60 & 288.70 \\
+\end{tabular}
+
+% default physical and protocol channels including paired scoring
+\begin{tabular}{lrrrrr}
+Arm and ledger & Probe & Train & Qual. & Reuse & Total \\
+\hline
+Static physical & 0.00 & 529.10 & 141.70 & 3099.10 & 3769.90 \\
+Static protocol & 751.00 & 1941.00 & 922.20 & 3099.10 & 6713.30 \\
+K-only physical & 676.40 & 497.80 & 141.70 & 2098.10 & 3414.00 \\
+K-only protocol & 1427.40 & 1909.70 & 922.20 & 2098.10 & 6357.40 \\
+S-only physical & 0.00 & 529.10 & 141.70 & 3099.10 & 3769.90 \\
+S-only protocol & 751.00 & 1941.00 & 922.20 & 3099.10 & 6713.30 \\
+Full physical & 676.40 & 497.80 & 141.70 & 2098.10 & 3414.00 \\
+Full protocol & 1427.40 & 1909.70 & 922.20 & 2098.10 & 6357.40 \\
+\end{tabular}
+
+% default paired factorial tests
+\begin{tabular}{lrrrrr}
+Contrast & Diff. (pp) & CI low & CI high & Exact p & Holm p \\
+\hline
+K\_at\_S0 & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+K\_at\_S1 & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+S\_at\_K0 & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+S\_at\_K1 & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+interaction & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+Full\_vs\_Static & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+K\_only\_vs\_S\_only & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+\end{tabular}
+
+% default forgetting and BWT, checked invariant Module weights
+\begin{tabular}{lrrrrr}
+Arm & Forgetting (pp) & BWT (pp) & BWT steps & Lost & Retention (\%) \\
+\hline
+Static & 0.00 & 0.00 & 0.00 & 0.00 & 100.00 \\
+K-only & 0.00 & 0.00 & 0.00 & 0.00 & 100.00 \\
+S-only & 0.00 & 0.00 & 0.00 & 0.00 & 100.00 \\
+Full & 0.00 & 0.00 & 0.00 & 0.00 & 100.00 \\
+\end{tabular}
+
+% default per-slot BWT and forgetting
+\begin{tabular}{lrrrrr}
+Arm / Slot & BWT (pp) & BWT steps & Forget (pp) & Lost & Gained \\
+\hline
+Static / C0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / C1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / D1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / H1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / W0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / W1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / C0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / C1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / D1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / H1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / W0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / W1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / C0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / C1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / D1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / H1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / W0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / W1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / C0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / C1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / D1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / H1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / W0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / W1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+\end{tabular}
+
+% default cost interactions
+\begin{tabular}{lrrrrr}
+Cost & I & CI low & CI high & Exact p & Holm p \\
+\hline
+physical & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+protocol & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+target\_gradient\_updates & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+spt\_source\_gradient\_updates & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+cross\_slot\_qualified\_module\_reuses & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+\end{tabular}
+
+% default earlier-slot BWT in runs with a later open-prior release
+\begin{tabular}{lrrrr}
+Scope / earlier slot & Seeds & BWT (pp) & BWT steps & Gained \\
+\hline
+fridge / H0 & 10 & 0.00 & 0.00 & 0.00 \\
+fridge / L0 & 10 & 0.00 & 0.00 & 0.00 \\
+fridge / P0 & 10 & 0.00 & 0.00 & 0.00 \\
+fridge / W0 & 10 & 0.00 & 0.00 & 0.00 \\
+microwave / L0 & 10 & 0.00 & 0.00 & 0.00 \\
+microwave / P0 & 10 & 0.00 & 0.00 & 0.00 \\
+microwave / W0 & 10 & 0.00 & 0.00 & 0.00 \\
+sidetable / C0 & 10 & 0.00 & 0.00 & 0.00 \\
+sidetable / D0 & 10 & 0.00 & 0.00 & 0.00 \\
+sidetable / H0 & 10 & 0.00 & 0.00 & 0.00 \\
+sidetable / L0 & 10 & 0.00 & 0.00 & 0.00 \\
+sidetable / P0 & 10 & 0.00 & 0.00 & 0.00 \\
+sidetable / W0 & 10 & 0.00 & 0.00 & 0.00 \\
+sidetable / W1 & 10 & 0.00 & 0.00 & 0.00 \\
+\end{tabular}
+
+% default knowledge FWT
+\begin{tabular}{lrrrr}
+Contrast & Online gain (pp) & Final gain (pp) & Online steps saved & Final steps saved \\
+\hline
+K-only\_vs\_Static & 14.33 & 14.33 & 448.90 & 448.90 \\
+Full\_vs\_S-only & 14.33 & 14.33 & 448.90 & 448.90 \\
+\end{tabular}
+
+% reverse factorial success and total cost
+\begin{tabular}{lrrrrrrr}
+Arm & Online (\%) & Final (\%) & Physical & Billed & Target grad. & SPT grad. & Cross-slot reuse \\
+\hline
+Static & 76.00 & 82.67 & 4026.30 & 6969.70 & 496.80 & 0.00 & 479.60 \\
+K-only & 76.00 & 97.00 & 4112.80 & 7056.20 & 496.80 & 0.00 & 348.50 \\
+S-only & 76.00 & 82.67 & 4026.30 & 6969.70 & 496.80 & 137.60 & 479.60 \\
+Full & 76.00 & 97.00 & 4112.80 & 7056.20 & 496.80 & 137.60 & 348.50 \\
+\end{tabular}
+
+% reverse physical and protocol channels including paired scoring
+\begin{tabular}{lrrrrr}
+Arm and ledger & Probe & Train & Qual. & Reuse & Total \\
+\hline
+Static physical & 0.00 & 549.50 & 141.70 & 3335.10 & 4026.30 \\
+Static protocol & 751.00 & 1961.40 & 922.20 & 3335.10 & 6969.70 \\
+K-only physical & 676.40 & 547.30 & 141.70 & 2747.40 & 4112.80 \\
+K-only protocol & 1427.40 & 1959.20 & 922.20 & 2747.40 & 7056.20 \\
+S-only physical & 0.00 & 549.50 & 141.70 & 3335.10 & 4026.30 \\
+S-only protocol & 751.00 & 1961.40 & 922.20 & 3335.10 & 6969.70 \\
+Full physical & 676.40 & 547.30 & 141.70 & 2747.40 & 4112.80 \\
+Full protocol & 1427.40 & 1959.20 & 922.20 & 2747.40 & 7056.20 \\
+\end{tabular}
+
+% reverse paired factorial tests
+\begin{tabular}{lrrrrr}
+Contrast & Diff. (pp) & CI low & CI high & Exact p & Holm p \\
+\hline
+K\_at\_S0 & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+K\_at\_S1 & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+S\_at\_K0 & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+S\_at\_K1 & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+interaction & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+Full\_vs\_Static & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+K\_only\_vs\_S\_only & 14.33 & 12.83 & 15.83 & 0.00195 & 0.01367 \\
+\end{tabular}
+
+% reverse forgetting and BWT, checked invariant Module weights
+\begin{tabular}{lrrrrr}
+Arm & Forgetting (pp) & BWT (pp) & BWT steps & Lost & Retention (\%) \\
+\hline
+Static & 0.00 & 6.67 & 2.97 & 0.00 & 100.00 \\
+K-only & 0.00 & 21.00 & 10.32 & 0.00 & 100.00 \\
+S-only & 0.00 & 6.67 & 2.97 & 0.00 & 100.00 \\
+Full & 0.00 & 21.00 & 10.32 & 0.00 & 100.00 \\
+\end{tabular}
+
+% reverse per-slot BWT and forgetting
+\begin{tabular}{lrrrrr}
+Arm / Slot & BWT (pp) & BWT steps & Forget (pp) & Lost & Gained \\
+\hline
+Static / C0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / C1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / D1 & 80.00 & 35.60 & 0.00 & 0.00 & 4.00 \\
+Static / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / H1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / W0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Static / W1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / C0 & 46.00 & 22.48 & 0.00 & 0.00 & 2.30 \\
+K-only / C1 & 48.00 & 25.00 & 0.00 & 0.00 & 2.40 \\
+K-only / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / D1 & 80.00 & 35.60 & 0.00 & 0.00 & 4.00 \\
+K-only / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / H1 & 0.00 & 1.00 & 0.00 & 0.00 & 0.00 \\
+K-only / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+K-only / W0 & 46.00 & 23.68 & 0.00 & 0.00 & 2.30 \\
+K-only / W1 & 32.00 & 16.08 & 0.00 & 0.00 & 1.60 \\
+S-only / C0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / C1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / D1 & 80.00 & 35.60 & 0.00 & 0.00 & 4.00 \\
+S-only / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / H1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / W0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+S-only / W1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / C0 & 46.00 & 22.48 & 0.00 & 0.00 & 2.30 \\
+Full / C1 & 48.00 & 25.00 & 0.00 & 0.00 & 2.40 \\
+Full / D0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / D1 & 80.00 & 35.60 & 0.00 & 0.00 & 4.00 \\
+Full / H0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / H1 & 0.00 & 1.00 & 0.00 & 0.00 & 0.00 \\
+Full / L0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / L1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / P0 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / P1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Full / W0 & 46.00 & 23.68 & 0.00 & 0.00 & 2.30 \\
+Full / W1 & 32.00 & 16.08 & 0.00 & 0.00 & 1.60 \\
+\end{tabular}
+
+% reverse cost interactions
+\begin{tabular}{lrrrrr}
+Cost & I & CI low & CI high & Exact p & Holm p \\
+\hline
+physical & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+protocol & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+target\_gradient\_updates & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+spt\_source\_gradient\_updates & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+cross\_slot\_qualified\_module\_reuses & 0.00 & 0.00 & 0.00 & 1.00000 & 1.00000 \\
+\end{tabular}
+
+% reverse earlier-slot BWT in runs with a later open-prior release
+\begin{tabular}{lrrrr}
+Scope / earlier slot & Seeds & BWT (pp) & BWT steps & Gained \\
+\hline
+countertop / C0 & 10 & 46.00 & 22.48 & 2.30 \\
+countertop / C1 & 10 & 48.00 & 25.00 & 2.40 \\
+countertop / D0 & 10 & 0.00 & 0.00 & 0.00 \\
+countertop / D1 & 10 & 80.00 & 35.60 & 4.00 \\
+countertop / H0 & 10 & 0.00 & 0.00 & 0.00 \\
+countertop / H1 & 10 & 0.00 & 1.00 & 0.00 \\
+countertop / L0 & 10 & 0.00 & 0.00 & 0.00 \\
+countertop / L1 & 10 & 0.00 & 0.00 & 0.00 \\
+countertop / P1 & 10 & 0.00 & 0.00 & 0.00 \\
+countertop / W0 & 10 & 46.00 & 23.68 & 2.30 \\
+countertop / W1 & 10 & 32.00 & 16.08 & 1.60 \\
+fridge / C1 & 10 & 48.00 & 25.00 & 2.40 \\
+fridge / D0 & 10 & 0.00 & 0.00 & 0.00 \\
+fridge / D1 & 10 & 80.00 & 35.60 & 4.00 \\
+fridge / H1 & 10 & 0.00 & 1.00 & 0.00 \\
+fridge / L1 & 10 & 0.00 & 0.00 & 0.00 \\
+fridge / P1 & 10 & 0.00 & 0.00 & 0.00 \\
+fridge / W1 & 10 & 32.00 & 16.08 & 1.60 \\
+microwave / C0 & 10 & 46.00 & 22.48 & 2.30 \\
+microwave / C1 & 10 & 48.00 & 25.00 & 2.40 \\
+microwave / D0 & 10 & 0.00 & 0.00 & 0.00 \\
+microwave / D1 & 10 & 80.00 & 35.60 & 4.00 \\
+microwave / H1 & 10 & 0.00 & 1.00 & 0.00 \\
+microwave / L1 & 10 & 0.00 & 0.00 & 0.00 \\
+microwave / P1 & 10 & 0.00 & 0.00 & 0.00 \\
+microwave / W1 & 10 & 32.00 & 16.08 & 1.60 \\
+sidetable / C1 & 10 & 48.00 & 25.00 & 2.40 \\
+sidetable / D1 & 10 & 80.00 & 35.60 & 4.00 \\
+sidetable / H1 & 10 & 0.00 & 1.00 & 0.00 \\
+sidetable / L1 & 10 & 0.00 & 0.00 & 0.00 \\
+\end{tabular}
+
+% reverse knowledge FWT
+\begin{tabular}{lrrrr}
+Contrast & Online gain (pp) & Final gain (pp) & Online steps saved & Final steps saved \\
+\hline
+K-only\_vs\_Static & 0.00 & 14.33 & 7.70 & 448.90 \\
+Full\_vs\_S-only & 0.00 & 14.33 & 7.70 & 448.90 \\
+\end{tabular}
+
+% bound S1 cross-SPI transfer
+\begin{tabular}{lrrrr}
+Prior version & Features & Qual. gain (pp) & Query gain (pp) & Updates saved \\
+\hline
+prior\_version=0 & Round 2 & 0.00 & 0.00 & 0.00 \\
+prior\_version=0 & Token & 0.00 & 0.00 & 0.00 \\
+prior\_version>=1 & Round 2 & 83.33 & 83.33 & 0.83 \\
+prior\_version>=1 & Token & 58.33 & 60.00 & 0.57 \\
+\end{tabular}
+
+
+% Ten-arm default zero-noise results and paired comparisons
+\begin{tabular}{lrrrrrrrr}
+Arm & Final (\%) & Cross-slot steps & Billed & Full gain (pp) & Exact W & Holm W & Exact sign & Holm sign \\
+\hline
+Static & 82.67 $\pm$ 2.63 & 391.50 $\pm$ 73.82 & 6713.30 $\pm$ 269.90 & 14.33 & 0.001953 & 0.017578 & 0.001953 & 0.017578 \\
+K-only & 97.00 $\pm$ 1.31 & 288.70 $\pm$ 58.47 & 6357.40 $\pm$ 198.35 & 0.00 & 1.000000 & 1.000000 & 1.000000 & 1.000000 \\
+S-only & 82.67 $\pm$ 2.63 & 391.50 $\pm$ 73.82 & 6713.30 $\pm$ 269.90 & 14.33 & 0.001953 & 0.017578 & 0.001953 & 0.017578 \\
+Full & 97.00 $\pm$ 1.31 & 288.70 $\pm$ 58.47 & 6357.40 $\pm$ 198.35 & -- & -- & -- & -- & -- \\
+Unverified-Rule-Update & 97.00 $\pm$ 1.31 & 288.70 $\pm$ 58.47 & 5681.00 $\pm$ 199.82 & 0.00 & 1.000000 & 1.000000 & 1.000000 & 1.000000 \\
+STRIPS-RL & 46.83 $\pm$ 5.80 & 940.50 $\pm$ 120.75 & 9736.80 $\pm$ 637.93 & 50.17 & 0.001953 & 0.017578 & 0.001953 & 0.017578 \\
+MTSGI & 77.17 $\pm$ 2.49 & 408.30 $\pm$ 75.66 & 6726.00 $\pm$ 267.94 & 19.83 & 0.001953 & 0.017578 & 0.001953 & 0.017578 \\
+Causal HRL & 96.83 $\pm$ 0.95 & 285.20 $\pm$ 57.39 & 6172.90 $\pm$ 244.63 & 0.17 & 1.000000 & 1.000000 & 1.000000 & 1.000000 \\
+ER-CRL & 86.33 $\pm$ 9.05 & 0.00 $\pm$ 0.00 & 6545.80 $\pm$ 507.60 & 10.67 & 0.007812 & 0.039062 & 0.039062 & 0.195312 \\
+Modular-Router & 89.67 $\pm$ 6.84 & 0.00 $\pm$ 0.00 & 7065.40 $\pm$ 603.44 & 7.33 & 0.007812 & 0.039062 & 0.039062 & 0.195312 \\
+\end{tabular}
+
+% default factorial cost and capacity addendum
+\begin{tabular}{lrrrrrrrrrrr}
+Arm & Final (\%) & Probe & Training & Qual. & Reuse & Billed & Target grad. & SPT grad. & SPT optim. & Modules & Cross-slot \\
+\hline
+Static & 82.67 $\pm$ 2.63 & 751.00 $\pm$ 0.00 & 1941.00 $\pm$ 109.82 & 922.20 $\pm$ 5.09 & 3099.10 $\pm$ 227.16 & 6713.30 $\pm$ 269.90 & 496.80 $\pm$ 8.39 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 13.00 $\pm$ 0.00 & 391.50 $\pm$ 73.82 \\
+K-only & 97.00 $\pm$ 1.31 & 1427.40 $\pm$ 3.63 & 1909.70 $\pm$ 128.78 & 922.20 $\pm$ 5.09 & 2098.10 $\pm$ 141.51 & 6357.40 $\pm$ 198.35 & 496.80 $\pm$ 8.39 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 13.00 $\pm$ 0.00 & 288.70 $\pm$ 58.47 \\
+S-only & 82.67 $\pm$ 2.63 & 751.00 $\pm$ 0.00 & 1941.00 $\pm$ 109.82 & 922.20 $\pm$ 5.09 & 3099.10 $\pm$ 227.16 & 6713.30 $\pm$ 269.90 & 496.80 $\pm$ 8.39 & 137.60 $\pm$ 2.80 & 37.40 $\pm$ 0.70 & 13.00 $\pm$ 0.00 & 391.50 $\pm$ 73.82 \\
+Full & 97.00 $\pm$ 1.31 & 1427.40 $\pm$ 3.63 & 1909.70 $\pm$ 128.78 & 922.20 $\pm$ 5.09 & 2098.10 $\pm$ 141.51 & 6357.40 $\pm$ 198.35 & 496.80 $\pm$ 8.39 & 137.60 $\pm$ 2.80 & 37.40 $\pm$ 0.70 & 13.00 $\pm$ 0.00 & 288.70 $\pm$ 58.47 \\
+\end{tabular}
+
+% reverse factorial cost and capacity addendum
+\begin{tabular}{lrrrrrrrrrrr}
+Arm & Final (\%) & Probe & Training & Qual. & Reuse & Billed & Target grad. & SPT grad. & SPT optim. & Modules & Cross-slot \\
+\hline
+Static & 82.67 $\pm$ 2.63 & 751.00 $\pm$ 0.00 & 1961.40 $\pm$ 105.51 & 922.20 $\pm$ 5.09 & 3335.10 $\pm$ 236.39 & 6969.70 $\pm$ 279.80 & 496.80 $\pm$ 8.39 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 13.00 $\pm$ 0.00 & 479.60 $\pm$ 68.27 \\
+K-only & 97.00 $\pm$ 1.31 & 1427.40 $\pm$ 3.63 & 1959.20 $\pm$ 106.18 & 922.20 $\pm$ 5.09 & 2747.40 $\pm$ 189.81 & 7056.20 $\pm$ 242.28 & 496.80 $\pm$ 8.39 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 13.00 $\pm$ 0.00 & 348.50 $\pm$ 57.78 \\
+S-only & 82.67 $\pm$ 2.63 & 751.00 $\pm$ 0.00 & 1961.40 $\pm$ 105.51 & 922.20 $\pm$ 5.09 & 3335.10 $\pm$ 236.39 & 6969.70 $\pm$ 279.80 & 496.80 $\pm$ 8.39 & 137.60 $\pm$ 2.80 & 37.40 $\pm$ 0.70 & 13.00 $\pm$ 0.00 & 479.60 $\pm$ 68.27 \\
+Full & 97.00 $\pm$ 1.31 & 1427.40 $\pm$ 3.63 & 1959.20 $\pm$ 106.18 & 922.20 $\pm$ 5.09 & 2747.40 $\pm$ 189.81 & 7056.20 $\pm$ 242.28 & 496.80 $\pm$ 8.39 & 137.60 $\pm$ 2.80 & 37.40 $\pm$ 0.70 & 13.00 $\pm$ 0.00 & 348.50 $\pm$ 57.78 \\
+\end{tabular}
+
+% S1 exact inference, 12 tests
+\begin{tabular}{lrrrr}
+Prior / features & Endpoint & Effect & Exact p & Holm p \\
+\hline
+0 / Round 2 & Qualification (pp) & 0.00 & 1.000000 & 1.000000 \\
+0 / Round 2 & Query (pp) & 0.00 & 1.000000 & 1.000000 \\
+0 / Round 2 & Updates saved & 0.00 & 1.000000 & 1.000000 \\
+0 / Token & Qualification (pp) & 0.00 & 1.000000 & 1.000000 \\
+0 / Token & Query (pp) & 0.00 & 1.000000 & 1.000000 \\
+0 / Token & Updates saved & 0.00 & 1.000000 & 1.000000 \\
+$\geq$1 / Round 2 & Qualification (pp) & 83.33 & 0.001953 & 0.023438 \\
+$\geq$1 / Round 2 & Query (pp) & 83.33 & 0.001953 & 0.023438 \\
+$\geq$1 / Round 2 & Updates saved & 0.83 & 0.001953 & 0.023438 \\
+$\geq$1 / Token & Qualification (pp) & 58.33 & 0.001953 & 0.023438 \\
+$\geq$1 / Token & Query (pp) & 60.00 & 0.001953 & 0.023438 \\
+$\geq$1 / Token & Updates saved & 0.57 & 0.001953 & 0.023438 \\
+\end{tabular}
+
+% Detector fallbacks / final-open seeds, closed gate open after probes; transient release unavailable
+\begin{tabular}{lrrrrrr}
+Condition / detector & Final (\%) & Closed open seeds & Microwave & Fridge & Countertop & Sidetable \\
+\hline
+clean / trivalent & 97.00 $\pm$ 1.31 & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+clean / closed world & 97.00 $\pm$ 1.31 & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+FP 20\% / trivalent & 89.33 $\pm$ 2.74 & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+FP 20\% / closed world & 89.33 $\pm$ 2.74 & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+Missing 10\% / trivalent & 91.67 $\pm$ 2.08 & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+Missing 10\% / closed world & 91.17 $\pm$ 2.36 & 0/10 & 2/6 & 0/8 & 1/10 & 2/10 \\
+Missing 20\% / trivalent & 86.17 $\pm$ 3.15 & 0/10 & 0/9 & 0/8 & 0/10 & 0/10 \\
+Missing 20\% / closed world & 85.83 $\pm$ 3.07 & 0/10 & 2/4 & 0/3 & 1/10 & 1/10 \\
+\end{tabular}
+
+% Ten-arm robustness, absent conditions shown as N/A
+\begin{tabular}{lrrrrr}
+Arm & Clean (\%) & FP 20\% & FP delta (pp) & Missing 20\% & Missing delta (pp) \\
+\hline
+Static & 82.67 $\pm$ 2.63 & N/A & -- & N/A & -- \\
+K-only & 97.00 $\pm$ 1.31 & N/A & -- & N/A & -- \\
+S-only & 82.67 $\pm$ 2.63 & N/A & -- & N/A & -- \\
+Full & 97.00 $\pm$ 1.31 & 89.33 $\pm$ 2.74 & -7.67 & 86.17 $\pm$ 3.15 & -10.83 \\
+Unverified-Rule-Update & 97.00 $\pm$ 1.31 & 89.33 $\pm$ 2.74 & -7.67 & 74.83 $\pm$ 9.28 & -22.17 \\
+STRIPS-RL & 46.83 $\pm$ 5.80 & 25.83 $\pm$ 5.94 & -21.00 & 37.50 $\pm$ 8.51 & -9.33 \\
+MTSGI & 77.17 $\pm$ 2.49 & 77.33 $\pm$ 8.21 & +0.17 & 64.67 $\pm$ 14.27 & -12.50 \\
+Causal HRL & 96.83 $\pm$ 0.95 & 89.67 $\pm$ 2.92 & -7.17 & 84.33 $\pm$ 3.62 & -12.50 \\
+ER-CRL & 86.33 $\pm$ 9.05 & N/A & -- & N/A & -- \\
+Modular-Router & 89.67 $\pm$ 6.84 & N/A & -- & N/A & -- \\
+\end{tabular}
