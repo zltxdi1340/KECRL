@@ -1,0 +1,187 @@
+{
+  "schema": "alfworld-v5-development-candidate",
+  "seeds": [
+    2026121101,
+    2026121102,
+    2026121103,
+    2026121104,
+    2026121105,
+    2026121106,
+    2026121107,
+    2026121108,
+    2026121109,
+    2026121110
+  ],
+  "seed_rule": "2026121100 + one-based ordinal through 10",
+  "internal": [
+    "Static",
+    "K-only",
+    "S-only",
+    "Full",
+    "Unverified-Rule-Update"
+  ],
+  "external": {
+    "STRIPS-RL": "Typed operator induction and option-value control",
+    "MTSGI": "Transferred AND/OR eligibility inference",
+    "Causal HRL": "Paired public interventions and hierarchical option values",
+    "ER-CRL": "CLEAR-style replay with clipped importance weights and behavior cloning",
+    "Modular-Router": "CompoNet-style frozen skill networks and neural routing"
+  },
+  "orders": [
+    "default",
+    "reverse"
+  ],
+  "noise": {
+    "key_arms": [
+      "Full:trivalent",
+      "Full:closed_world",
+      "Causal HRL:trivalent",
+      "STRIPS-RL:trivalent",
+      "MTSGI:trivalent",
+      "Unverified-Rule-Update:trivalent"
+    ],
+    "fp": [
+      0,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "dropout": [
+      0,
+      0.1,
+      0.2
+    ],
+    "joint_nonzero": false,
+    "baseline_deduplication": true
+  },
+  "budget": {
+    "total": 48000,
+    "terminal_reserved": 7200,
+    "episode": 60,
+    "adaptation_updates": 12,
+    "development_horizon": 20,
+    "development_adaptation_updates": 4,
+    "neural_gradient_updates": 768,
+    "neural_replay_minibatch": 16,
+    "neural_demo_updates_per_slot": 24,
+    "neural_online_updates_per_episode": 12
+  },
+  "cpu": {
+    "workers": 20,
+    "threads_per_worker": 1,
+    "cuda": "",
+    "partition": "matrix ordinal % workers"
+  },
+  "knowledge_statistics": {
+    "prior": [
+      1,
+      1
+    ],
+    "confidence": 0.95,
+    "min_evidence": 6,
+    "confirm": 0.55,
+    "reject": 0.45,
+    "interval_method": "exact_beta_equal_tailed",
+    "paired_channels": [
+      "microwave",
+      "fridge",
+      "countertop",
+      "sidetable"
+    ]
+  },
+  "s1": {
+    "shared_seeds": true,
+    "features": [
+      "Round 2",
+      "词元"
+    ],
+    "updates": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12
+    ],
+    "same_frozen_qualification_catalogue": true
+  },
+  "selection": "First five paired prepared development plans by seed. Additional seeds hash-rank role-preserving pools of unique public games from those five plans.",
+  "custody": {
+    "corpus": "train only",
+    "formal_scoring": "not authorized"
+  },
+  "development_recheck": {
+    "seed": 2026121101,
+    "folds": "train only, acquisition disjoint from the three paired development roles",
+    "gates": {
+      "neural_success_min": 2,
+      "router_qualified_modules_min": 1,
+      "causal_max_deficit_vs_static": 0,
+      "distinct_paired_trajectories_or_rules_min": 1,
+      "closed_negative_control_effective_n_min": 6,
+      "closed_fp_observed_false_positive_min": 1,
+      "forbid_confirmed_or_open_guard_on_closed_control": true,
+      "missing_candidate_rates": [
+        0.1,
+        0.2
+      ],
+      "require_any_missing_final_gate_and_action_or_step_divergence": true,
+      "full_strict_static_at": [
+        0,
+        0.2
+      ],
+      "full_strict_static_missing": 0.2,
+      "full_noninferior_unverified_zero": true,
+      "full_strict_unverified_missing": 0.2,
+      "require_cpu_rechecks_and_synthetic_export": true
+    }
+  },
+  "post_seal_readonly": {
+    "stage1_schema": "alfworld-v5-stage1-costs-v1",
+    "stage2_schema": "alfworld-v5-stage2-paired-v1",
+    "paired_keys": [
+      "slot_id",
+      "episode_id"
+    ],
+    "cost_channels": [
+      "probe",
+      "training",
+      "qualification",
+      "reuse"
+    ],
+    "internal_factorial": [
+      "Static",
+      "K-only",
+      "S-only",
+      "Full"
+    ],
+    "orders": [
+      "default",
+      "reverse"
+    ],
+    "s1_linkage": [
+      "prior_version=0",
+      "prior_version>=1"
+    ],
+    "metrics": [
+      "factorial_interaction",
+      "Forgetting",
+      "BWT",
+      "FWT"
+    ],
+    "inference": {
+      "seed_paired": true,
+      "exact_sign_flips": 1024,
+      "bootstrap_resamples": 10000,
+      "confidence": 0.95,
+      "holm": true
+    }
+  },
+  "public_training_demonstrations": {
+    "selection": "training-fold-only full public episodes with native reward=1 and terminated",
+    "all_cells_charge_shared_preparation": true,
+    "same_action_batch": true,
+    "demonstration_minibatch_fraction": 0.75,
+    "history": "episode-local public phase, visits, state/action recurrence, recent actions, best progress"
+  }
+}
