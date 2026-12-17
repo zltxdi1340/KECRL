@@ -1,0 +1,8 @@
+{
+  "freeze_sha256": "d48c033a00b10b251ea7dd0d71513658a5750d2c49aa63fd1791bccb00c34593",
+  "phase": "score",
+  "roster_path": "third_party/alfworld-v5-20261216/sealed-scoring/final-manifest.json",
+  "roster_sha256": "0e64de219f765b608009f3be6a5a83c62b1afac1e5a7de13c9b4c1ea8dfd08c2",
+  "schema": "alfworld-v5-central-permit-v1",
+  "stage1_seal_sha256": "752932301b7f1cf907bfc282d59c7cf851f75d976ce68c3a2d64c055224d57f7"
+}
