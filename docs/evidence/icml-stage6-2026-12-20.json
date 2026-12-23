@@ -1,0 +1,608 @@
+{
+  "A": {
+    "arms": {
+      "Full": {
+        "charged_steps": 14577,
+        "countertop": 156,
+        "decisions": 2820,
+        "dispatched": 2820,
+        "qualified": 39,
+        "rate": 0.975,
+        "registrations": 199,
+        "terminal_steps": 2820,
+        "toilet": 156,
+        "wins": 312
+      },
+      "K-only": {
+        "charged_steps": 27921,
+        "countertop": 28,
+        "decisions": 16260,
+        "dispatched": 16260,
+        "qualified": 7,
+        "rate": 0.175,
+        "registrations": 167,
+        "terminal_steps": 16260,
+        "toilet": 28,
+        "wins": 56
+      },
+      "S-only": {
+        "charged_steps": 22533,
+        "countertop": 0,
+        "decisions": 10776,
+        "dispatched": 10776,
+        "qualified": 39,
+        "rate": 0.4875,
+        "registrations": 199,
+        "terminal_steps": 10776,
+        "toilet": 156,
+        "wins": 156
+      },
+      "Static": {
+        "charged_steps": 29349,
+        "countertop": 0,
+        "decisions": 17688,
+        "dispatched": 17688,
+        "qualified": 7,
+        "rate": 0.0875,
+        "registrations": 167,
+        "terminal_steps": 17688,
+        "toilet": 28,
+        "wins": 28
+      }
+    },
+    "charged": 94380,
+    "episodes": 1280,
+    "freeze": "70043ce4a81100f20c712f4a9a5c6d8c90b635cefc6163a0299b02057164c300",
+    "interaction": {
+      "at_least_one_in_eight": true,
+      "ci95": [
+        0.3352220474512401,
+        0.4647779525487599
+      ],
+      "lower975": 0.3352220474512401,
+      "mean": 0.4,
+      "synergy": true
+    },
+    "n": 40,
+    "physical": 60762,
+    "score_audit": "a1e9661ed85c167b4f0c8df653af460ff1e7f9732dcf5e36545d1751beea2cb4",
+    "seconds": {
+      "score": 316.01241871499224,
+      "score_audit": 35.093030996009475,
+      "train": 265.886969588988,
+      "train_audit": 6.227736416010885
+    },
+    "terminal": 47544,
+    "train_audit": "1d925b123aa7a6ee3162cc06583bb3e1131d393d0a9e80d1d66a3da16eb770a4"
+  },
+  "B": "docs/evidence/icml-b4-closed-2026-12-19.json",
+  "base_commit": "e53247b",
+  "checkout": "/home/zl202621/kecrl_ssd/KECRL",
+  "dates": [
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "diagnostic": {
+    "by_floor": [
+      {
+        "416": 7,
+        "421": 7,
+        "427": 0
+      },
+      {
+        "416": 39,
+        "421": 39,
+        "427": 0
+      }
+    ],
+    "floor_427": [
+      {
+        "native_no_effect": 7,
+        "no_dispatch": 33
+      },
+      {
+        "native_no_effect": 39,
+        "no_dispatch": 1
+      }
+    ],
+    "move_dispatch": {
+      "Full": 312,
+      "K-only": 56,
+      "S-only": 156,
+      "Static": 28
+    },
+    "observed_gate_branch_matches": 1280,
+    "paired_target_gate": {
+      "[0, 0]": 1,
+      "[0, 1]": 32,
+      "[1, 1]": 7
+    },
+    "status": "post_audit_descriptive",
+    "terminal_status": {
+      "cap": 728,
+      "success": 552
+    }
+  },
+  "paired": [
+    {
+      "interaction": 0.5,
+      "root": 2026122101,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122102,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122103,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122104,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122105,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122106,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122107,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122108,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122109,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122110,
+      "wins": [
+        4,
+        8,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122111,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122112,
+      "wins": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122113,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122114,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122115,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122116,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122117,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122118,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122119,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122120,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122121,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122122,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122123,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122124,
+      "wins": [
+        4,
+        8,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122125,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122126,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122127,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122128,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122129,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122130,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122131,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122132,
+      "wins": [
+        4,
+        8,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122133,
+      "wins": [
+        4,
+        8,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122134,
+      "wins": [
+        4,
+        8,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122135,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122136,
+      "wins": [
+        4,
+        8,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122137,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122138,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.5,
+      "root": 2026122139,
+      "wins": [
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "interaction": 0.0,
+      "root": 2026122140,
+      "wins": [
+        4,
+        8,
+        4,
+        8
+      ]
+    }
+  ],
+  "qualification": [
+    {
+      "go/navigable": 40,
+      "go/navigable/votes": 120,
+      "move/fixed_surface": 7,
+      "move/fixed_surface/votes": 14,
+      "open/openable_container": 40,
+      "open/openable_container/votes": 120,
+      "take/fixed_surface": 40,
+      "take/fixed_surface/votes": 120,
+      "take/openable_container": 40,
+      "take/openable_container/votes": 120
+    },
+    {
+      "go/navigable": 40,
+      "go/navigable/votes": 120,
+      "move/fixed_surface": 39,
+      "move/fixed_surface/votes": 78,
+      "open/openable_container": 40,
+      "open/openable_container/votes": 120,
+      "take/fixed_surface": 40,
+      "take/fixed_surface/votes": 120,
+      "take/openable_container": 40,
+      "take/openable_container/votes": 120
+    }
+  ],
+  "schema": "icml-stage6-index-1",
+  "sha256": {
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/a5.json": "cd98413af2f9679736607734109ebf3eeb42fbb1595fd0e7d5d2f1eb4f08f601",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/analysis.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/analysis.json": "f0359e4253c970cdffd5440f0775bc325448d26cf2f57ad3562ea706d77c1819",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/b-readback.log": "6c3bba29081ca0fb60a0f3ce951546077bd51ab4af3b010d61114b5309b52dbe",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/dev.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/dev.jsonl": "6e1f7400009b4fac266568ee03f5bc23d5e441ad3f605230e4d56831f55ab09e",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/diagnostic.json": "f78d3b104556f2a1819dee463df61495d8b1d3c8b5590496e4322ab28ead130c",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/freeze.json": "867c7d7b1fbae84dd45d6cdf500cf34596e98717aead875571c033016ea79cb2",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/paired-roots.csv": "7bf926ef0acb11a594a5c8f7657bd904da6adc29f6b3625e344f9f8c8d1ac655",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/readback.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/readback.json": "3a39099184e4f42854f18f7e60534540b5b8c370d5780dd6b9a6a11babc04a53",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/score-audit.err": "67ea00f6c87b9962104299f3a27daf7095697db6768220d35bd493d962414c01",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/score-audit.json": "1502634b51cf4c83a66d66212d5423483c7669e9109bd8a3afffa4f87e23a261",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/score-issue.json": "035312854c14151ba420659f450018f7b548b086261a14f5c3cdb7cf2e37b74c",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/score-seal.json": "26088381b4460049f2e0acf79c48c40eea4f9f77cd992a9a84c190c0ac640282",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/score.err": "6dd3f16642d219a7d5e521c0f467e69323e7f4978063bb32a7415fd128a97bb8",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/test-core.log": "cb0d7c22648946201d725916dec6ccc1b88bca9aac597415e7b1799bc661a640",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/test-focused.log": "c164bd4e0deca7262dd343af2b447ce4aded60003b2b20b093946b23aeecd46e",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/tests.log": "513237e17d8905470ab7f86b16b303dc796d59369fd02870a26fd1c0842bab3f",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/train-audit.err": "f0d07198f68b07040947fd9c8043da23e67a9150d19fa403cefe47b3a3ac4c7d",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/train-audit.json": "0575b505de43295784297c1bc13e08b510ef6fd4f869c86734845f86a5a255fa",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/train-issue.json": "faaaae5a4fd40654399f826d5112f55a2c1b30aecb18b4ecc6df1cd5cca39e74",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/train-seal.json": "bc60a013414faec4a65b6f726010a42b9783ccaa2dce6f72e3ec2c51c9359207",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/train.err": "1debe3c569ab2a1d95008529fb221469f8d7780586a8b86c452ae5480daea358",
+    "/data/zl202621/KECRL/logs/icml-stage6-20261219/verify.json": "9ef805740a453b63645f6f7b1af70a6b61a734e6e772f5273d8d1bf0bffbf7df",
+    "/data/zl202621/KECRL/results/icml-alf-v6-20261219/score/audit-start.json": "e2fd0347d89cf4e77a21a7121a0a4693da18fab4dca4cea5c1980a3b2b492988",
+    "/data/zl202621/KECRL/results/icml-alf-v6-20261219/score/audit.json": "a1e9661ed85c167b4f0c8df653af460ff1e7f9732dcf5e36545d1751beea2cb4",
+    "/data/zl202621/KECRL/results/icml-alf-v6-20261219/score/seal.json": "60aaf905f37a6abda11b0a1da5d6fde7b04a06bda8acc0b77718ffdcbec7dd20",
+    "/data/zl202621/KECRL/results/icml-alf-v6-20261219/train/audit-start.json": "4a184582df27c9a8a2f5a6e89077888714a800e8195ccfb216d1950d22b439a6",
+    "/data/zl202621/KECRL/results/icml-alf-v6-20261219/train/audit.json": "1d925b123aa7a6ee3162cc06583bb3e1131d393d0a9e80d1d66a3da16eb770a4",
+    "/data/zl202621/KECRL/results/icml-alf-v6-20261219/train/candidates.json": "b83ea694918cdf1ae77717f91205ce40dde87bd553096072cb612576c77c77e3",
+    "/data/zl202621/KECRL/results/icml-alf-v6-20261219/train/seal.json": "7f9eefdf71789a25f342d0ab9215db2d235a8d3ecf78cf4189259d2356847ea9",
+    "configs/icml_alf_freeze_v6.json": "70043ce4a81100f20c712f4a9a5c6d8c90b635cefc6163a0299b02057164c300",
+    "configs/icml_alf_panel_freeze_v5.json": "4ba1487baf866ee62ff492d1041b3133705bbf0ea3cdc2938689d2c2e283fc75",
+    "configs/icml_alf_v6_score_release.json": "71ff4b7784fdd684f36824afe61ae5c640b98738fba60871afe93e4a2168e7fb",
+    "configs/icml_alf_v6_train_release.json": "b8f509efceef273037f4e40cba4d37e971e05e325ce3d0aac1a65332f6d20ec1",
+    "docs/evidence/icml-b4-closed-2026-12-19.json": "7eaa9ab80258ebcb2321d7ee4b3154b067d0f8955deee955219626be87b3c86b",
+    "docs/icml-alf-protocol-v6-2026-12-19.md": "07344ec2423beb1fe8436e4dd2bdbaaf9c64db00995ff94e499a410b5f9a54fe",
+    "docs/icml-stage6-2026-12-20.md": "a1771fe41f858217d78d499c934fd5ee1baa4d8d8661edc8283bca3e8016619e",
+    "experiments/icml_alf_analysis_v6.py": "5cea0cc4acaa065220e440adf7179c104bf57dd36b7ac50a16ca61fa25d218bf",
+    "experiments/icml_alf_core_v6.py": "38891ebfdae62c71d1be59d8b0ac4a970a13cb6c725494a5bceacada855f1f78",
+    "experiments/icml_alf_fixture_v6.py": "3c81d7ec1aa877a114dfc80000c5b52e5a1373ddfdd28cbe2496691d1a5431e5",
+    "experiments/icml_alf_readback_v6.py": "d0e5fc8f6633db4834115b3d68b59c7237fc01a6d4326a22a73d92666e228e44",
+    "experiments/icml_alf_v6.py": "556f45de3a0e077ff0a01d2f153fda7a35fb274e28782876d56e1723981450e9",
+    "tests/test_icml_alf_v6.py": "d96323a551c2e22ed7079f5a64477dc1526e45fe7965e9f9ae72ac8888144b68"
+  },
+  "wins_order": [
+    "Static",
+    "K-only",
+    "S-only",
+    "Full"
+  ]
+}

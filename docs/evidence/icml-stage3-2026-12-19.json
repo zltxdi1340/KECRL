@@ -1,0 +1,291 @@
+{
+  "alf": {
+    "after": {
+      "blocked_proposals": {
+        "Full": 0,
+        "K-only": 0,
+        "S-only": 100,
+        "Static": 25
+      },
+      "contrasts": [
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "descriptive_mean": 0.375,
+      "joint_seeds": 3,
+      "physical": {
+        "limit": 12000,
+        "resets": {
+          "development": 47,
+          "final_test": 0,
+          "knowledge_acquisition": 6,
+          "qualification": 123
+        },
+        "steps": {
+          "probe": 25,
+          "qualification": 363,
+          "reuse": 1250,
+          "training": 77
+        },
+        "total": 1715
+      },
+      "qualification": {
+        "Full": 4,
+        "K-only": 1,
+        "S-only": 4,
+        "Static": 1
+      },
+      "seconds": 116.4402440690028,
+      "stage": "development_only",
+      "wins": {
+        "Full": 8,
+        "K-only": 2,
+        "S-only": 4,
+        "Static": 1
+      }
+    },
+    "before": {
+      "blocked_proposals": {
+        "Full": 0,
+        "K-only": 0,
+        "S-only": 76,
+        "Static": 19
+      },
+      "contrasts": [
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "descriptive_mean": 0.375,
+      "joint_seeds": 3,
+      "physical": {
+        "limit": 12000,
+        "resets": {
+          "development": 47,
+          "final_test": 0,
+          "knowledge_acquisition": 6,
+          "qualification": 123
+        },
+        "steps": {
+          "probe": 25,
+          "qualification": 363,
+          "reuse": 1690,
+          "training": 77
+        },
+        "total": 2155
+      },
+      "qualification": {
+        "Full": 4,
+        "K-only": 1,
+        "S-only": 4,
+        "Static": 1
+      },
+      "seconds": 129.85313264501747,
+      "stage": "development_only",
+      "wins": {
+        "Full": 4,
+        "K-only": 1,
+        "S-only": 0,
+        "Static": 0
+      }
+    },
+    "by_floor": {
+      "405": {
+        "Full": 4,
+        "K-only": 1,
+        "S-only": 4,
+        "Static": 1
+      },
+      "407": {
+        "Full": 4,
+        "K-only": 1,
+        "S-only": 0,
+        "Static": 0
+      }
+    },
+    "control": {
+      "opened": [
+        "open cabinet 5"
+      ],
+      "physical": 261,
+      "placed": [
+        6
+      ],
+      "rejected": 3,
+      "seconds": 21.740253609023057,
+      "steps": 60
+    },
+    "inspect": {
+      "opened": [
+        "open cabinet 1"
+      ],
+      "physical": 217,
+      "placed": [
+        6,
+        16
+      ],
+      "rejected": 0,
+      "seconds": 20.576857715990627,
+      "steps": 16
+    },
+    "stage": "development_only"
+  },
+  "archive_wall_s": 405.36191222901107,
+  "base": "e53247bfa4a72fb3c63e1c116e61a530fd3a07c8",
+  "bridge_released": false,
+  "distinct_snapshots": 48,
+  "files_sha256": {
+    "configs/icml_b3_knowledge_freeze_20261219.json": "4dbc13d8b6a7b05317d38244074c06c9ab847a1ae41de01d0dffa61b5ba747ef",
+    "docs/icml-b3-knowledge-protocol-2026-12-19.md": "7058394bd1bc95ad87b880e65a15c5c3097f5d9d2c23d5eaf2b7b22be4343152",
+    "docs/icml-stage3-2026-12-19.md": "4879d8a3249454e3911a08e7f11a3f15b4bb6e22a2b07b106dc24d6aa2c16a24",
+    "experiments/icml_alf_exploration_v3.py": "e7d6342aa39dfc3e3793fa17df8a7edc68e16483322bf0f35950297deeff96c3",
+    "experiments/icml_alf_trace_v3.py": "d8e6211d931d412d0f47e5a5ae121b5199248ec4ebcf3bfe5ca3a8a912c7bfbf",
+    "experiments/icml_custody_v3.py": "08633c97c7333fb7e25ba631347b1135d62c43dbe408a3490255a1a5cf7bba3c",
+    "experiments/icml_history_v3.py": "6884e02574e8a82a9ce8748ce3d3271beb01aaa4e4a3b45b9448945e34972e7d",
+    "experiments/icml_knowledge_batch_v3.py": "5517aa95f3330abd1bb2fc30db99af90ef0c60656c2b6c06adf7c4b054ad771a",
+    "experiments/icml_knowledge_v3.py": "d411a1da4caac4f3c4791695adbdcc585a571ba61b052741333efe470db7a116",
+    "experiments/icml_review_v3.py": "b3cd34be7649f3d6a03e09f1b66ddf0f42ccb2ee8bb41f0c4769adcd91b3fd27",
+    "tests/test_icml_alf_exploration_v3.py": "d89e1fa6bf0fffe62f156aad254399ed7a57c16d3affcc365c73549ea58a01bd",
+    "tests/test_icml_knowledge_v3.py": "b0d80ce645cc1f996909bfc8d30943d551b90ff94b345db7b7ef5fca139daea0",
+    "tests/test_icml_review_v3.py": "56a87eefb8717b393afb5f461d5b32cd26361c7250f87a1333056fde25ccc7d9"
+  },
+  "formal_claims": [],
+  "history": {
+    "detached_outer_cells_in_rooms": {
+      "acquisition": 365,
+      "confirmation": 746,
+      "initialization": 357
+    },
+    "development_geometries": 320,
+    "roles": {
+      "acquisition": 624,
+      "confirmation": 1248,
+      "initialization": 624
+    },
+    "scope": "atomic_only",
+    "terminal_access": false,
+    "unique": 2496
+  },
+  "identity_receipt": {
+    "counts": {
+      "acquisition": 624,
+      "confirmation": 1248,
+      "initialization": 624,
+      "nonterminal": 19968,
+      "terminal": 1152
+    },
+    "executable": false,
+    "index_sha256": "98c65ef6a4ce299d30043a263c52749353765807e3883fa8b94f47ed3a8ac6c8",
+    "verified": true
+  },
+  "knowledge": {
+    "audit": "7b659e9f3c615d5785c40a260753b6bc907aa3148bb2b3931439d34e4e5e3e5b",
+    "charges": {
+      "clone": 64896,
+      "construct": 4368,
+      "controlled_rebuild": 4368,
+      "env_step": 66144,
+      "probe": 3744,
+      "reset": 4368
+    },
+    "freeze": "4dbc13d8b6a7b05317d38244074c06c9ab847a1ae41de01d0dffa61b5ba747ef",
+    "index": "98c65ef6a4ce299d30043a263c52749353765807e3883fa8b94f47ed3a8ac6c8",
+    "matched_charge_per_arm": 66144,
+    "projections": {
+      "c77a046004eebd0006528d4e5a5338b03a2c306848fccf3912d32fb0b203c23c": {
+        "stone_pickaxe": {
+          "applicability_scope": {
+            "backend": "native",
+            "environment": "crafter",
+            "regime": "controlled_atomic_craft_v1",
+            "timing": "launch_to_first_inventory_commit",
+            "version": "1.8.3",
+            "window_steps": 1
+          },
+          "cognitive_status": "confirmed",
+          "id": "K0_stone_pickaxe",
+          "p_hold": [],
+          "p_start": [
+            {
+              "item": "wood",
+              "name": "inventory_at_least",
+              "threshold": 1
+            },
+            {
+              "name": "nearby",
+              "object": "table"
+            },
+            {
+              "item": "stone",
+              "name": "inventory_at_least",
+              "threshold": 1
+            }
+          ],
+          "reference_time": {
+            "window_steps": 1
+          },
+          "target": {
+            "item": "stone_pickaxe",
+            "name": "inventory_at_least",
+            "threshold": 1
+          }
+        },
+        "wood_pickaxe": {
+          "applicability_scope": {
+            "backend": "native",
+            "environment": "crafter",
+            "regime": "controlled_atomic_craft_v1",
+            "timing": "launch_to_first_inventory_commit",
+            "version": "1.8.3",
+            "window_steps": 1
+          },
+          "cognitive_status": "confirmed",
+          "id": "public_wood_pickaxe_wood1_stone0",
+          "p_hold": [],
+          "p_start": [
+            {
+              "item": "wood",
+              "name": "inventory_at_least",
+              "threshold": 1
+            },
+            {
+              "name": "nearby",
+              "object": "table"
+            }
+          ],
+          "reference_time": {
+            "window_steps": 1
+          },
+          "target": {
+            "item": "wood_pickaxe",
+            "name": "inventory_at_least",
+            "threshold": 1
+          }
+        }
+      }
+    },
+    "seal": "55973e7f1bb93a836398ee278ca8d1b85c74507a2762408a44ff7d802bc7b75f"
+  },
+  "log_dir": "/data/zl202621/KECRL/logs/icml-v3-20261219",
+  "log_sha256": {
+    "audit.json": "7b659e9f3c615d5785c40a260753b6bc907aa3148bb2b3931439d34e4e5e3e5b",
+    "batch.log": "bc1052e53cc2c55777d9443c4f7212b4e358eddf384dd37ac861a8f7961870df",
+    "check-identities.json": "4844cb6f017385baa9c3849904b9bd8c7e572d1cf1cda645d9079c5d783df650",
+    "history.json": "586d159775181cff52d45f13a7b45c0d406d763f4921f247b234e0726514fd47",
+    "identities.json": "20b7e46d7886d84f91c7e7beb9b69412846791a73dfd62a95ade3a35176ca67a",
+    "inspect.jsonl": "b85560c592281657c9961fe73c58e860c803f4ff6e6abdcb3f80d8fda8e2a19d",
+    "pair.jsonl": "f22c71a39a7c3bb45a462dac533a390429dd0b6dbdae93b77e0e8a1b82c6f89a",
+    "pairs.json": "a2b73098ca22a9778367a94a497a4b1f8bc2efd16a25093abf65bc3842429164",
+    "review-alf.json": "c80a87862f506cf07301b9ff2dabe993e860e79f25a285908aba79456be245aa",
+    "trace.err": "624e074503eb6b2634b9662c88fd80c5dd5a45c573e8cd0575b6ad3114bab34e",
+    "trace2.jsonl": "f0b9f2387c8b4f01adf886e911b21012bd5cd3676a0edb6adeabde6a98c6ce18"
+  },
+  "paired_input_sha256": "a2b73098ca22a9778367a94a497a4b1f8bc2efd16a25093abf65bc3842429164",
+  "ready": 48,
+  "results_dir": "/data/zl202621/KECRL/results/icml-v3-20261219",
+  "scope": "B knowledge and identities only, A development",
+  "ssd_mirror": "/home/zl202621/kecrl_ssd/KECRL/results/icml-b3-knowledge-20261219"
+}

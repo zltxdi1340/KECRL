@@ -1,0 +1,24 @@
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{setspace}
+\definecolor{navy}{HTML}{16334A}
+\definecolor{jade}{HTML}{006D64}
+\definecolor{slate}{HTML}{466074}
+\setstretch{1.21}
+\setCJKsansfont{Noto Sans CJK SC}
+\titleformat{\section}{\sffamily\color{navy}\bfseries\LARGE}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\color{jade}\bfseries\large}{}{0pt}{}
+\titlespacing{\section}{0pt}{0pt}{8pt}
+\titlespacing{\subsection}{0pt}{8pt}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancyhead[L]{\sffamily\small\color{jade}\textbf{KECRL} \quad 持续学习中的机制与技能}
+\fancyhead[R]{\sffamily\small\color{slate}研究初稿 \quad 2026.12}
+\fancyfoot[L]{\sffamily\small\color{slate}内部审阅 \quad / \quad 配对实验与事后诊断}
+\fancyfoot[R]{\sffamily\small\color{jade}\thepage}
+\captionsetup{labelformat=empty,labelsep=none,font={small,sf,color=slate},skip=3pt}
+\setlength{\intextsep}{8pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}

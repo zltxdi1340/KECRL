@@ -1,0 +1,334 @@
+{
+  "base": "e53247bfa4a72fb3c63e1c116e61a530fd3a07c8",
+  "candidate_frozen": false,
+  "checkout": "/home/zl202621/kecrl_ssd/KECRL",
+  "cpu": {
+    "alf": {
+      "python": "3.12.3",
+      "torch": "2.6.0+cpu"
+    },
+    "crafter": {
+      "python": "3.10.22",
+      "torch": "2.14.1+cu130"
+    },
+    "threads": 1
+  },
+  "formal_execution": false,
+  "formal_roots_opened": 0,
+  "log_dir": "/data/zl202621/KECRL/logs/icml-development-20261219",
+  "newly_confirmed_knowledge": 0,
+  "physical_steps": {
+    "alf_v20_failed": 2209,
+    "alf_v21": 2155,
+    "crafter_native_shared_probe_once": 4543
+  },
+  "probe_copy": "/data/zl202621/KECRL/results/icml-probes-dev-20261219-v2",
+  "probe_files_sha256": {
+    "execution-ledger.jsonl": "de6515f195eb2cda803e474ac04b1378ea71373ac73aeb9cc18bb93918f3310f",
+    "manifest.json": "94be49b90492ea30c4024809b466d3ae542622e5dbe4e970e2f1ba189be98523",
+    "receipts.json": "4ce4ba044bb4cd1987e500a9ea892f7cc4a7ca2fe45b34fd4658c61dc0343da6"
+  },
+  "probe_frames_count": 124,
+  "probe_frames_index_sha256": "a918e992805f7a612c4c23cf0885da534d9a003761209e19b09dcac3b543da78",
+  "probe_seconds": 4.49485074201948,
+  "raw_sha256": {
+    "alf-before-inventory.py": "526a1f1aab138ec9bf8e7105a4cd2cb5a4c6750699e2e2b407e90846ba10333b",
+    "alf-v21.jsonl": "e3514ee17e50fdb13efed90ad34d116a40d198d6f6d0c1916eef153a226df053",
+    "alf.jsonl": "a498a49ee947769502de4ddc00f25cde09473413c3990c98b774ad7dc9c089fc",
+    "bridge-run.py": "042b95b403d7b22b51354172b2ae2126eb81d3b34174c1707ae908bb23aa20cc",
+    "candidate-v2.json": "5a7ac5237996617943cfcb00d19b7bf2f8094c219b47ea05e971ad308cd75102",
+    "pair-fault.audit": "2c21522fff2a0b03daca626559774e3ce2f242f681b46e239267b9b9c8cf7267",
+    "pair-fault.err": "e01272319e22c7fe089ef5cbd107891ebf1e2ca3b5b5c0d90da2ae97d31509e1",
+    "pair-fault.json": "ed3a0029fcbb77057695724c89049c979558aab32fad404f435c67d5f205a6da",
+    "pair-fault.replay": "2c21522fff2a0b03daca626559774e3ce2f242f681b46e239267b9b9c8cf7267",
+    "pair-native.audit": "f882a15106c444c7dfd75431bd0c4ecf94310cb18d0a1317116874e804c5ff05",
+    "pair-native.err": "e01272319e22c7fe089ef5cbd107891ebf1e2ca3b5b5c0d90da2ae97d31509e1",
+    "pair-native.json": "ae9541dea8ceae0d7128a5fe640343420820948bab433807c7a8fa62129e6edf",
+    "pair-native.replay": "f882a15106c444c7dfd75431bd0c4ecf94310cb18d0a1317116874e804c5ff05",
+    "pair-virtual.audit": "bed0ef1454c11edca7e4c16d9a755fc4cb51441e572f323c33f92e390fe1aa28",
+    "pair-virtual.err": "e01272319e22c7fe089ef5cbd107891ebf1e2ca3b5b5c0d90da2ae97d31509e1",
+    "pair-virtual.json": "922e41bbcb9d7cb9d8a07229db2dbcbdeccef30e4729e882f79541cff388999d",
+    "pair-virtual.replay": "bed0ef1454c11edca7e4c16d9a755fc4cb51441e572f323c33f92e390fe1aa28",
+    "probe-plan.json": "7833d21a8b31ccc98784893990b9e55a23f6a539d3302d19de53a3c1fedfa995",
+    "probes-audit.log": "0d97b6b982847112b9f96da579752fa69ee9fe3174db824764ed0deea95a4e6e",
+    "probes.log": "c2b0d8261e8f59a00c11f3fd9e4e936986dfa2a73247fbbe2b20a94425ba4b94",
+    "review-combined.json": "c4fca218a0918d995647f46e310dad095b6181007c944907214894dc6a4345fe",
+    "review-v2.json": "ac966de988c3876a2378fd1738712fdf9c9ffbe773305c2083782eb134580a52"
+  },
+  "review": {
+    "alf": {
+      "blocked_proposals": {
+        "Full": 0,
+        "K-only": 0,
+        "S-only": 76,
+        "Static": 19
+      },
+      "contrasts": [
+        0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "descriptive_mean": 0.375,
+      "joint_seeds": 3,
+      "physical": {
+        "limit": 12000,
+        "resets": {
+          "development": 47,
+          "final_test": 0,
+          "knowledge_acquisition": 6,
+          "qualification": 123
+        },
+        "steps": {
+          "probe": 25,
+          "qualification": 363,
+          "reuse": 1690,
+          "training": 77
+        },
+        "total": 2155
+      },
+      "qualification": {
+        "Full": 4,
+        "K-only": 1,
+        "S-only": 4,
+        "Static": 1
+      },
+      "seconds": 129.85313264501747,
+      "stage": "development_only",
+      "wins": {
+        "Full": 4,
+        "K-only": 1,
+        "S-only": 0,
+        "Static": 0
+      }
+    },
+    "bridge": {
+      "fault": {
+        "seconds": {
+          "D": 2.63184295600513
+        },
+        "units": {
+          "D": {
+            "calls": 0,
+            "channels": {
+              "composition": 261,
+              "fallback": 352,
+              "probe": 104,
+              "qualification": 1168,
+              "retention": 48,
+              "reuse": 576,
+              "support": 378
+            },
+            "checks": {
+              "fallback": "passed",
+              "independent_qualification/forge_stone": "passed",
+              "independent_qualification/forge_wood": "passed",
+              "independent_qualification/stone_far": "passed",
+              "independent_qualification/wood_open": "passed",
+              "independent_qualification/wood_second": "passed",
+              "reuse": "failed"
+            },
+            "extended": false,
+            "registered": [
+              "forge_stone",
+              "forge_wood",
+              "stone_far",
+              "wood_open",
+              "wood_refill",
+              "wood_second"
+            ],
+            "retention": [
+              8,
+              8
+            ],
+            "total": 2887,
+            "updates": 288,
+            "wins": 21
+          }
+        }
+      },
+      "native": {
+        "seconds": {
+          "C": 15.453769145009574,
+          "D": 15.50268500499078
+        },
+        "units": {
+          "C": {
+            "calls": 0,
+            "channels": {
+              "composition": 261,
+              "probe": 104,
+              "qualification": 1520,
+              "retention": 48,
+              "support": 378
+            },
+            "checks": {
+              "independent_qualification/forge_stone": "passed",
+              "independent_qualification/forge_wood": "passed",
+              "independent_qualification/stone_far": "passed",
+              "independent_qualification/wood_open": "passed",
+              "independent_qualification/wood_refill": "passed",
+              "independent_qualification/wood_second": "passed"
+            },
+            "extended": false,
+            "registered": [
+              "forge_stone",
+              "forge_wood",
+              "stone_far",
+              "wood_open",
+              "wood_refill",
+              "wood_second"
+            ],
+            "retention": [
+              8,
+              8
+            ],
+            "total": 2311,
+            "updates": 288,
+            "wins": 21
+          },
+          "D": {
+            "calls": 24,
+            "channels": {
+              "composition": 262,
+              "probe": 104,
+              "qualification": 1152,
+              "retention": 48,
+              "reuse": 392,
+              "support": 378
+            },
+            "checks": {
+              "independent_qualification/forge_stone": "passed",
+              "independent_qualification/forge_wood": "passed",
+              "independent_qualification/stone_far": "passed",
+              "independent_qualification/wood_open": "passed",
+              "independent_qualification/wood_second": "passed",
+              "reuse": "passed"
+            },
+            "extended": true,
+            "registered": [
+              "forge_stone",
+              "forge_wood",
+              "stone_far",
+              "wood_open",
+              "wood_second"
+            ],
+            "retention": [
+              8,
+              8
+            ],
+            "total": 2336,
+            "updates": 240,
+            "wins": 22
+          }
+        }
+      },
+      "virtual": {
+        "seconds": {
+          "C": 2.156367018003948,
+          "D": 2.146314661978977
+        },
+        "units": {
+          "C": {
+            "calls": 0,
+            "channels": {
+              "composition": 261,
+              "probe": 104,
+              "qualification": 1520,
+              "retention": 48,
+              "support": 378
+            },
+            "checks": {
+              "independent_qualification/forge_stone": "passed",
+              "independent_qualification/forge_wood": "passed",
+              "independent_qualification/stone_far": "passed",
+              "independent_qualification/wood_open": "passed",
+              "independent_qualification/wood_refill": "passed",
+              "independent_qualification/wood_second": "passed"
+            },
+            "extended": false,
+            "registered": [
+              "forge_stone",
+              "forge_wood",
+              "stone_far",
+              "wood_open",
+              "wood_refill",
+              "wood_second"
+            ],
+            "retention": [
+              8,
+              8
+            ],
+            "total": 2311,
+            "updates": 288,
+            "wins": 21
+          },
+          "D": {
+            "calls": 24,
+            "channels": {
+              "composition": 263,
+              "probe": 104,
+              "qualification": 1152,
+              "retention": 48,
+              "reuse": 352,
+              "support": 378
+            },
+            "checks": {
+              "independent_qualification/forge_stone": "passed",
+              "independent_qualification/forge_wood": "passed",
+              "independent_qualification/stone_far": "passed",
+              "independent_qualification/wood_open": "passed",
+              "independent_qualification/wood_second": "passed",
+              "reuse": "passed"
+            },
+            "extended": true,
+            "registered": [
+              "forge_stone",
+              "forge_wood",
+              "stone_far",
+              "wood_open",
+              "wood_second"
+            ],
+            "retention": [
+              8,
+              8
+            ],
+            "total": 2297,
+            "updates": 240,
+            "wins": 23
+          }
+        }
+      }
+    },
+    "design": {
+      "nonterminal": 19968,
+      "probe_worlds": 1872,
+      "roots": 48,
+      "step_cap": 665856
+    }
+  },
+  "run_sources": {
+    "alf_v20": "alf-before-inventory.py",
+    "alf_v21": "experiments/icml_alf_dev_v2.py",
+    "bridge": "bridge-run.py",
+    "replay": "experiments/icml_bridge_dev_v2.py"
+  },
+  "schema": "icml-development-v2",
+  "source_sha256": {
+    "docs/icml-development-v2-2026-12-19.md": "d411f2dc540354906b48ef84b541bb53cc4785ea142cb6ef3940268e894fc454",
+    "experiments/alfworld_kecrl_v5.py": "258279224cb93ed1f7775fab9c7ccb7140977bef3cd592d86058cf728ca4bbd8",
+    "experiments/crafter_knowledge_formal_producer_v1.py": "01b0e7bd85a378a8cf931ccfb5f2dc11c5fe33c0a62255d6447c6d627ef2dff3",
+    "experiments/crafter_knowledge_skill_bridge_v2_dev4_development_v2.py": "996b6e01ec5a9b651168dff3d27f505d9b5c5168016ebbaf3d0f18cfa82f18cb",
+    "experiments/crafter_knowledge_skill_bridge_v2_dev4_kernel.py": "0cd76ae9e06d25703900e7b01e38268775f577ed564d3dc24cbc2b5af2d1da1d",
+    "experiments/icml_alf_dev_v2.py": "0f44cdf87599df494f1441c6cd59a3d59ddb402eb8120c2bb484f811bf38e08f",
+    "experiments/icml_bridge_dev_v2.py": "e1e0ea1c22079b44a798f25f6b3eab4326c43e32fd1e745dac234d4a2d3e152d",
+    "experiments/icml_candidate_v2.py": "cba18132192c3bb10affd2a7e78a71af3e0350e40ae7103299ce4562d2e31f2d",
+    "experiments/icml_claims_v1.py": "6fe58ea9b9e2fb184a9ce89650c44757f1114b74fea5984f624a03ce648df869",
+    "experiments/icml_dev_preflight_v1.py": "c123cfac299bf391d74ab29e8d842b69b21b81dc02c9677c6cac468b5f8363e5",
+    "experiments/icml_dev_review_v2.py": "f6606e07279c5e22040d8a71868633899a75e1c63135ae0fdd8e65c0c80b76c8",
+    "experiments/icml_probe_dev_v2.py": "175e50d30dbd4285dc3f34646f3fa7391ff3682d8b8063dd4b1cf81f1dddefeb",
+    "src/knowledge/statistics_v2.py": "ef2d5bdc919fd57b0a7a812abaa4989bb07b94badc068676c66b1fc8f6f8c3f9",
+    "tests/test_icml_development_v2.py": "895aea92c957be153cf6f32cbccd56acac83c70e8c73e24db29d937a109b14a2"
+  },
+  "stage": "development_only"
+}

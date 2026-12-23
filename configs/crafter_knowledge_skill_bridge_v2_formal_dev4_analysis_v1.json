@@ -1,0 +1,13 @@
+{
+  "schema": "crafter-bridge-v2-formal-dev4-analysis-v1",
+  "primary_contrasts": ["C-B", "D-C"],
+  "paired_unit": "root",
+  "roots": 12,
+  "episodes_per_root_arm": 24,
+  "episodes_per_stratum_root_arm": 12,
+  "bootstrap": {"replicates": 20000, "seed": 2026121604, "confidence": 0.95, "method": "paired_root_percentile_linear"},
+  "sign_test": {"method": "two_sided_exact_binomial", "ties": "discard", "all_ties_p": 1.0},
+  "missing_or_technical_fault": "no_formal_statistics_before_all_48_units_pass_readonly_integrity",
+  "scientific_failures": "retain_in_denominator",
+  "multiplicity": "report_both_raw_and_Holm_adjusted_sign_p"
+}

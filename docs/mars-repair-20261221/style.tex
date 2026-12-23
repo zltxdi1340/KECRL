@@ -1,0 +1,20 @@
+\usepackage{titlesec,fancyhdr,caption,setspace}
+\definecolor{navy}{HTML}{16334A}
+\definecolor{jade}{HTML}{006D64}
+\definecolor{slate}{HTML}{466074}
+\setstretch{1.21}
+\setCJKsansfont{Noto Sans CJK SC}
+\titleformat{\section}{\sffamily\color{navy}\bfseries\LARGE}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\color{jade}\bfseries\large}{}{0pt}{}
+\titlespacing{\section}{0pt}{0pt}{8pt}
+\titlespacing{\subsection}{0pt}{9pt}{4pt}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancyhead[L]{\sffamily\small\color{jade}\textbf{KECRL} \quad Mars 失败归因与选择性练习}
+\fancyhead[R]{\sffamily\small\color{slate}ICML 2027 \quad / \quad 2026.12.21}
+\fancyfoot[L]{\sffamily\small\color{slate}隔离开发记录 \quad / \quad 不作正式推断}
+\fancyfoot[R]{\sffamily\small\color{jade}\thepage}
+\captionsetup{labelformat=empty,labelsep=none,font={small,sf,color=slate},skip=3pt}
+\setlength{\intextsep}{7pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}

@@ -1,0 +1,61 @@
+{
+  "D_qualification_histogram": {
+    "48": 48
+  },
+  "distinct_neural_starts": {
+    "old": 3,
+    "reuse": 4,
+    "terminal": 3
+  },
+  "roots": 48,
+  "within_root": {
+    "old_to_reuse_neural": {
+      "matching_sequence": 0,
+      "matching_start": 0,
+      "matching_steps": 2992,
+      "source_calls": 2304,
+      "target_calls": 2304,
+      "target_steps": 12528
+    },
+    "old_to_reuse_with_turn": {
+      "matching_sequence": 0,
+      "matching_start": 0,
+      "matching_steps": 2992,
+      "source_calls": 2304,
+      "target_calls": 2304,
+      "target_steps": 12528
+    },
+    "old_to_test_neural": {
+      "matching_sequence": 0,
+      "matching_start": 0,
+      "matching_steps": 1188,
+      "source_calls": 2304,
+      "target_calls": 1152,
+      "target_steps": 4920
+    },
+    "old_to_test_with_turn": {
+      "matching_sequence": 0,
+      "matching_start": 0,
+      "matching_steps": 1188,
+      "source_calls": 2304,
+      "target_calls": 1152,
+      "target_steps": 4920
+    },
+    "reuse_to_test_neural": {
+      "matching_sequence": 0,
+      "matching_start": 0,
+      "matching_steps": 1188,
+      "source_calls": 2304,
+      "target_calls": 1152,
+      "target_steps": 4920
+    },
+    "reuse_to_test_with_turn": {
+      "matching_sequence": 0,
+      "matching_start": 0,
+      "matching_steps": 1112,
+      "source_calls": 2304,
+      "target_calls": 1152,
+      "target_steps": 4920
+    }
+  }
+}

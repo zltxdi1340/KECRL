@@ -1,0 +1,2357 @@
+{
+  "aggregates": {
+    "C-original": {
+      "cross_material": 328,
+      "mirror": 214,
+      "n": 1152,
+      "reason/None": 854,
+      "reason/task_time_budget": 298,
+      "same": 342,
+      "shift": 298,
+      "steps": 12653,
+      "wins": 854,
+      "wood_threshold_witness": 526
+    },
+    "C-physical": {
+      "cross_material": 576,
+      "mirror": 384,
+      "n": 1152,
+      "reason/None": 1152,
+      "same": 384,
+      "shift": 384,
+      "steps": 13180,
+      "wins": 1152,
+      "wood_threshold_witness": 576
+    },
+    "D-original": {
+      "cross_material": 349,
+      "mirror": 214,
+      "n": 1152,
+      "reason/None": 875,
+      "reason/task_time_budget": 277,
+      "same": 348,
+      "shift": 313,
+      "steps": 12571,
+      "wins": 875,
+      "wood_threshold_witness": 526
+    },
+    "D-physical": {
+      "cross_material": 576,
+      "mirror": 384,
+      "n": 1152,
+      "reason/None": 1152,
+      "same": 384,
+      "shift": 384,
+      "steps": 13038,
+      "wins": 1152,
+      "wood_threshold_witness": 576
+    }
+  },
+  "plan": "cfa08d8be8b8998420e7b6e68bfa6ebb7086d7a5c740fa788bd60071f1eee622",
+  "roots": {
+    "2026122201": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 7,
+        "steps": 263,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 7,
+        "steps": 261,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122202": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 5,
+        "steps": 265,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 6,
+        "steps": 263,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122203": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 265,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 263,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122204": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 8,
+        "shift": 6,
+        "steps": 265,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 8,
+        "shift": 6,
+        "steps": 263,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122205": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 6,
+        "shift": 6,
+        "steps": 260,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 6,
+        "shift": 6,
+        "steps": 258,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122206": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 6,
+        "steps": 266,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 6,
+        "steps": 264,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122207": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 7,
+        "shift": 6,
+        "steps": 263,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 7,
+        "steps": 260,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122208": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 7,
+        "steps": 264,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 266,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122209": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 6,
+        "shift": 7,
+        "steps": 270,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 280,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 265,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122210": {
+      "C-original": {
+        "cross_material": 5,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 6,
+        "steps": 261,
+        "wins": 16,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 280,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 7,
+        "steps": 261,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122211": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 8,
+        "shift": 5,
+        "steps": 255,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 8,
+        "shift": 5,
+        "steps": 255,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122212": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 6,
+        "steps": 265,
+        "wins": 19,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 6,
+        "steps": 263,
+        "wins": 19,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122213": {
+      "C-original": {
+        "cross_material": 5,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 7,
+        "shift": 6,
+        "steps": 261,
+        "wins": 16,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 7,
+        "steps": 261,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122214": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 7,
+        "shift": 6,
+        "steps": 270,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 9,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 21,
+        "reason/task_time_budget": 3,
+        "same": 7,
+        "shift": 7,
+        "steps": 269,
+        "wins": 21,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122215": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 6,
+        "steps": 259,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 6,
+        "steps": 259,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122216": {
+      "C-original": {
+        "cross_material": 9,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 7,
+        "steps": 266,
+        "wins": 20,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 10,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 21,
+        "reason/task_time_budget": 3,
+        "same": 8,
+        "shift": 8,
+        "steps": 264,
+        "wins": 21,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 268,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122217": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 7,
+        "steps": 264,
+        "wins": 16,
+        "wood_threshold_witness": 9
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 7,
+        "steps": 262,
+        "wins": 16,
+        "wood_threshold_witness": 9
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122218": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 259,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 257,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122219": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 6,
+        "steps": 267,
+        "wins": 18,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 7,
+        "shift": 8,
+        "steps": 266,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122220": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 2,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 7,
+        "shift": 7,
+        "steps": 262,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 2,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 8,
+        "shift": 7,
+        "steps": 264,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122221": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 7,
+        "steps": 265,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 7,
+        "steps": 262,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122222": {
+      "C-original": {
+        "cross_material": 5,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 260,
+        "wins": 17,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 259,
+        "wins": 19,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 268,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122223": {
+      "C-original": {
+        "cross_material": 5,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 15,
+        "reason/task_time_budget": 9,
+        "same": 5,
+        "shift": 7,
+        "steps": 266,
+        "wins": 15,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 280,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 8,
+        "shift": 7,
+        "steps": 263,
+        "wins": 18,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122224": {
+      "C-original": {
+        "cross_material": 5,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 15,
+        "reason/task_time_budget": 9,
+        "same": 6,
+        "shift": 6,
+        "steps": 261,
+        "wins": 15,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 5,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 15,
+        "reason/task_time_budget": 9,
+        "same": 6,
+        "shift": 6,
+        "steps": 260,
+        "wins": 15,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122225": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 7,
+        "steps": 265,
+        "wins": 18,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 5,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 262,
+        "wins": 17,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122226": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 8,
+        "shift": 6,
+        "steps": 265,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 8,
+        "shift": 6,
+        "steps": 263,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122227": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 261,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 262,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122228": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 6,
+        "steps": 267,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 9,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 21,
+        "reason/task_time_budget": 3,
+        "same": 8,
+        "shift": 7,
+        "steps": 267,
+        "wins": 21,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122229": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 7,
+        "steps": 267,
+        "wins": 18,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 264,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122230": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 5,
+        "shift": 6,
+        "steps": 262,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 9,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 7,
+        "shift": 7,
+        "steps": 260,
+        "wins": 20,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 268,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122231": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 8,
+        "shift": 6,
+        "steps": 262,
+        "wins": 18,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 8,
+        "shift": 6,
+        "steps": 259,
+        "wins": 18,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122232": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 6,
+        "steps": 264,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 6,
+        "steps": 262,
+        "wins": 20,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122233": {
+      "C-original": {
+        "cross_material": 9,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 21,
+        "reason/task_time_budget": 3,
+        "same": 8,
+        "shift": 6,
+        "steps": 264,
+        "wins": 21,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 9,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 21,
+        "reason/task_time_budget": 3,
+        "same": 7,
+        "shift": 7,
+        "steps": 262,
+        "wins": 21,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 268,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122234": {
+      "C-original": {
+        "cross_material": 5,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 7,
+        "shift": 6,
+        "steps": 264,
+        "wins": 16,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 8,
+        "steps": 263,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122235": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 6,
+        "shift": 6,
+        "steps": 259,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 6,
+        "shift": 6,
+        "steps": 257,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122236": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 263,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 261,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122237": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 6,
+        "shift": 6,
+        "steps": 265,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 6,
+        "shift": 6,
+        "steps": 262,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122238": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 6,
+        "steps": 265,
+        "wins": 19,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 7,
+        "shift": 7,
+        "steps": 263,
+        "wins": 19,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122239": {
+      "C-original": {
+        "cross_material": 9,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 5,
+        "steps": 263,
+        "wins": 20,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 9,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 20,
+        "reason/task_time_budget": 4,
+        "same": 8,
+        "shift": 5,
+        "steps": 261,
+        "wins": 20,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122240": {
+      "C-original": {
+        "cross_material": 5,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 15,
+        "reason/task_time_budget": 9,
+        "same": 6,
+        "shift": 6,
+        "steps": 255,
+        "wins": 15,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 7,
+        "steps": 256,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 268,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122241": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 7,
+        "steps": 269,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 8,
+        "shift": 6,
+        "steps": 265,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122242": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 261,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 6,
+        "steps": 259,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122243": {
+      "C-original": {
+        "cross_material": 10,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 22,
+        "reason/task_time_budget": 2,
+        "same": 8,
+        "shift": 7,
+        "steps": 270,
+        "wins": 22,
+        "wood_threshold_witness": 12
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 10,
+        "mirror": 7,
+        "n": 24,
+        "reason/None": 22,
+        "reason/task_time_budget": 2,
+        "same": 8,
+        "shift": 7,
+        "steps": 268,
+        "wins": 22,
+        "wood_threshold_witness": 12
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122244": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 6,
+        "steps": 264,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 5,
+        "n": 24,
+        "reason/None": 18,
+        "reason/task_time_budget": 6,
+        "same": 7,
+        "shift": 6,
+        "steps": 262,
+        "wins": 18,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122245": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 8,
+        "shift": 6,
+        "steps": 258,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 7,
+        "steps": 256,
+        "wins": 17,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 268,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122246": {
+      "C-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 6,
+        "steps": 265,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 6,
+        "mirror": 4,
+        "n": 24,
+        "reason/None": 16,
+        "reason/task_time_budget": 8,
+        "same": 6,
+        "shift": 6,
+        "steps": 264,
+        "wins": 16,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 274,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122247": {
+      "C-original": {
+        "cross_material": 8,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 5,
+        "steps": 270,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 8,
+        "mirror": 6,
+        "n": 24,
+        "reason/None": 19,
+        "reason/task_time_budget": 5,
+        "same": 8,
+        "shift": 5,
+        "steps": 264,
+        "wins": 19,
+        "wood_threshold_witness": 11
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 270,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    },
+    "2026122248": {
+      "C-original": {
+        "cross_material": 7,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 8,
+        "shift": 6,
+        "steps": 263,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "C-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 276,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      },
+      "D-original": {
+        "cross_material": 7,
+        "mirror": 3,
+        "n": 24,
+        "reason/None": 17,
+        "reason/task_time_budget": 7,
+        "same": 7,
+        "shift": 7,
+        "steps": 261,
+        "wins": 17,
+        "wood_threshold_witness": 10
+      },
+      "D-physical": {
+        "cross_material": 12,
+        "mirror": 8,
+        "n": 24,
+        "reason/None": 24,
+        "same": 8,
+        "shift": 8,
+        "steps": 272,
+        "wins": 24,
+        "wood_threshold_witness": 12
+      }
+    }
+  }
+}

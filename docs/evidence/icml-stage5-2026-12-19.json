@@ -1,0 +1,211 @@
+{
+  "A": {
+    "prefix_check": {
+      "cost": {
+        "limit": 6000,
+        "resets": {
+          "development": 34,
+          "final_test": 0,
+          "knowledge_acquisition": 6,
+          "qualification": 18
+        },
+        "steps": {
+          "probe": 21,
+          "qualification": 80,
+          "reuse": 0,
+          "training": 181
+        },
+        "total": 282
+      },
+      "seconds": 44.6367497589963,
+      "sha256": "cd8973e5369a8fee672db15a8dc43f68f08048b52421fe4c0dbff9a0f3d9b6fe"
+    },
+    "readback": {
+      "panel_games": 8,
+      "qualification_prefixes": 15,
+      "releases": {
+        "qualification_votes": false,
+        "terminal": false,
+        "training": false
+      },
+      "roots": 40,
+      "verified": "4ba1487baf866ee62ff492d1041b3133705bbf0ea3cdc2938689d2c2e283fc75"
+    },
+    "reservation": {
+      "history": 2838,
+      "panel": "03d1d75ec2551d9a3dbbc406b371b21bd00b998a38be173c61f643e87cf5cdcb",
+      "public": 17,
+      "reservation": "6f0c9a8eca42243bf8b9c36850f878fb0b96f6a526d20273430bf91e4964032f",
+      "sealed": 8,
+      "streams": 40
+    }
+  },
+  "B": {
+    "arms": {
+      "C": {
+        "calls": 0,
+        "channels": {
+          "composition": 12631,
+          "probe": 66144,
+          "qualification": 73616,
+          "retention": 2304,
+          "support": 18144
+        },
+        "extended": 0,
+        "fallback": 0,
+        "rate": 0.9340277777777778,
+        "retention": [
+          384,
+          384
+        ],
+        "reuse_attempt": 0,
+        "score_seconds": 75.34084531504777,
+        "skill_steps": 106695,
+        "steps": 172839,
+        "train_seconds": 1020.9831002820283,
+        "updates": 13824,
+        "wins": 1076
+      },
+      "D": {
+        "calls": 1152,
+        "channels": {
+          "composition": 12606,
+          "probe": 66144,
+          "qualification": 56032,
+          "retention": 2304,
+          "reuse": 20208,
+          "support": 18144
+        },
+        "extended": 48,
+        "fallback": 0,
+        "rate": 0.9427083333333334,
+        "retention": [
+          384,
+          384
+        ],
+        "reuse_attempt": 48,
+        "score_seconds": 73.4658885509416,
+        "skill_steps": 109294,
+        "steps": 175438,
+        "train_seconds": 981.7561260569491,
+        "updates": 11520,
+        "wins": 1086
+      }
+    },
+    "delta": 0.041666666666666664,
+    "elapsed": {
+      "score": 245.47984326598817,
+      "score_audit": 158.72618384100497,
+      "train": 2132.953262302006,
+      "train_audit": 392.66388781397836
+    },
+    "freeze": "ec62b9888fb5e24d30978731f83ceb9e44d0c5240e42af679f4272c97f49183f",
+    "layer_wins": {
+      "C": {
+        "cross_material": 523,
+        "wood_threshold_witness": 553
+      },
+      "D": {
+        "cross_material": 533,
+        "wood_threshold_witness": 553
+      }
+    },
+    "n": 48,
+    "noninferior": true,
+    "pairs": "a2b73098ca22a9778367a94a497a4b1f8bc2efd16a25093abf65bc3842429164",
+    "saves_steps": false,
+    "score_audit": "9e00b60a90dfe89be59487f630184e5b803c51c1b993ddb2ea5f5eb959dac830",
+    "step_test_open": true,
+    "steps_C_D": {
+      "ci95": [
+        -59.02086266079728,
+        -49.270804005869394
+      ],
+      "lower975": -59.02086266079728,
+      "mean": -54.145833333333336
+    },
+    "success_D_C": {
+      "ci95": [
+        -0.008959914009278338,
+        0.02632102512038945
+      ],
+      "lower975": -0.008959914009278338,
+      "mean": 0.008680555555555556
+    },
+    "total_ci95": [
+      -2833.0014077182695,
+      -2364.998592281731
+    ],
+    "total_steps_C_D": -2599,
+    "train_audit": "62a0e8d0800903fa12b522897ed7e653af53bd52b54a38dc5c5b0607a4790958",
+    "trials": {
+      "C": {
+        "composition": 1152,
+        "qualification": 13824,
+        "retention": 768,
+        "support": 3456
+      },
+      "D": {
+        "composition": 1152,
+        "qualification": 11520,
+        "retention": 768,
+        "reuse": 2304,
+        "support": 3456
+      }
+    },
+    "unique_physical_steps": 282133,
+    "updates_C_D": 2304
+  },
+  "base_commit": "e53247b",
+  "checkout": "/home/zl202621/kecrl_ssd/KECRL",
+  "schema": "icml-stage5-evidence-1",
+  "sha256": {
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/alf-prefix.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/alf-prefix.json": "19880711dcf1325be517a971cd7ac794e946fc0a9d40b32029e8efc6e60f9c09",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/alf-reservation.json": "783bd7896de0ed5bbf1a0fb97a241a42551f51239a740f90e31ad62e83b0a9db",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/alf-reserve.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/alf-seal.json": "99161ccfd95042cfc3c07d8eb4dc0f2b8a5a84bae5a6e63f45f429f9d69e57d8",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/alf-tests.log": "44d609d8b8dc9d2db1b83342ec033b22581466941f3f9f8f0165f277327cabc5",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/alf-verify.json": "cd98413af2f9679736607734109ebf3eeb42fbb1595fd0e7d5d2f1eb4f08f601",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/analysis.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/analysis.json": "a3faae9c28c3c72c0d9c2f7d54f4494cc893105e6ee395a508a8f4c1305f8015",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/bridge-tests.log": "a1dfd3cbb15089addad60fb787b2ed20757787604f1666be465e4401203c38cd",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/broad-tests.log": "90c423be945bcffe6fa3a8ce98040a48ed833e1a3e262f5903c3189a02d5e425",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/check.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/check.json": "88f23230e651d5564d80f40bbda7a03c43fff5955cf45e22b9c7749f659f6ef6",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/claims-tests.log": "3c3e835c7382d962238af47af3ed04e323cddeffa8efc67771ab0adf8424572b",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/paired-roots.csv": "53d0e12732e508645a8f3e64292cb2aab156f583d7fa69fb598a51939a678358",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/recount-tests.log": "fbd78fec782001f93d58ec55c49ed2f14ea9bf835f6197896c81813538559ce5",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/score-admission.json": "8fc5b32e43e867261b967610e88635dbf8ab4fd603dba5f887866c7cabd004e3",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/score-audit.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/score-audit.json": "cd060719dcce3b752491d168f1772771a0ac9cc6466ce83599bd70b007371d6a",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/score-run.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/score-seal.json": "88e1dd79f719a7518a990d3bc4ab96c4c09ad192ae9d87579575c4f8d0c3bd56",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/slot-costs.json": "682236541b4d46c7eed31c555f8b66410e26b03881283408423c486bb410688d",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/train-audit.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/train-audit.json": "961efec89f9a2c9fb50371bd2ad8a359736060d18446d04037f0e8e36046a979",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/train-grant.sha": "217d8a9287269d58069283de6defeb4185aae9bf1c96524a718cdcb63babdd19",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/train-run.err": "c334939809ac17d35ebb739517864fc0028a5c46b89536dbb7156296c87789c8",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/train-seal.json": "75489a8e708d3a44d934f0ed9617256d318c87a2a5343c7c57bcbd55420c4795",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/train.err": "2b97ad4d12620f7deb69ed930c80c3aa5cd719478ea4a9482d9dac0525dea15f",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/train.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/zl202621/KECRL/logs/icml-stage5-20261219/verify.json": "3d2563f7fc47fd7ab609cccd8cb9c2965019e1b1338a336a8f60f21f52206f13",
+    "/data/zl202621/KECRL/results/icml-alf-panel-v5-20261219/panel.json": "03d1d75ec2551d9a3dbbc406b371b21bd00b998a38be173c61f643e87cf5cdcb",
+    "/data/zl202621/KECRL/results/icml-alf-panel-v5-20261219/prefixes.json": "cd8973e5369a8fee672db15a8dc43f68f08048b52421fe4c0dbff9a0f3d9b6fe",
+    "/data/zl202621/KECRL/results/icml-alf-panel-v5-20261219/reservation.json": "6f0c9a8eca42243bf8b9c36850f878fb0b96f6a526d20273430bf91e4964032f",
+    "/data/zl202621/KECRL/results/icml-bridge-v4-20261219/score/audit.json": "9e00b60a90dfe89be59487f630184e5b803c51c1b993ddb2ea5f5eb959dac830",
+    "/data/zl202621/KECRL/results/icml-bridge-v4-20261219/score/seal.json": "1b5bdcf2ee3d289d969a888d7ab673d6c2144eb6a811ec196cd79ca4dd079d44",
+    "/data/zl202621/KECRL/results/icml-bridge-v4-20261219/train/audit.json": "62a0e8d0800903fa12b522897ed7e653af53bd52b54a38dc5c5b0607a4790958",
+    "/data/zl202621/KECRL/results/icml-bridge-v4-20261219/train/seal.json": "627031d678d039bebf91e7c2ef5bda55c2bc5556fe63eb58d9b3ae0e22fa283c",
+    "configs/icml_alf_panel_freeze_v5.json": "4ba1487baf866ee62ff492d1041b3133705bbf0ea3cdc2938689d2c2e283fc75",
+    "configs/icml_bridge_freeze_v4.json": "ec62b9888fb5e24d30978731f83ceb9e44d0c5240e42af679f4272c97f49183f",
+    "configs/icml_bridge_v4_score_release.json": "6499f5233ebd6249c5b384f401265702b8e5a193a61dcb25955ff45b25441bb1",
+    "configs/icml_bridge_v4_train_release.json": "7a75fa18b1898677cf3c018c260371e180a4773122c6f85e747a86167bed0cb9",
+    "docs/icml-alf-panel-v5-2026-12-19.md": "9ce1fff83c5f54dbe6b13bcfa2ed2b82b26a1f838279189884dbd1a132264959",
+    "docs/icml-stage5-2026-12-19.md": "ed57f5ba1a148ad6281976f465c126d706a0f606565b42fafa5dda262535909a",
+    "experiments/icml_alf_custody_v5.py": "9f0cb9b32e68af4167c3912944140ad3c6f83d685c4e6ec65e6b2afa917ed793",
+    "experiments/icml_bridge_check_v5.py": "5f353cbb172c8ca80897ef97c2f11cc7b05a07e0e6462ecfc341df2ff1d41f60",
+    "tests/test_icml_alf_custody_v5.py": "9aa7bf375e45223ab5a059706333ad53baf734e2a871532cc22936cd7db8765c",
+    "tests/test_icml_bridge_check_v5.py": "789dd35075193a698d9c35106bf5482ac2bd43d0fb9165f7b73b6e439eca9974"
+  }
+}

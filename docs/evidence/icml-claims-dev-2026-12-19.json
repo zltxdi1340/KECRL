@@ -1,0 +1,82 @@
+{
+  "schema": "icml-claims-dev-20261219-v1",
+  "formal_frozen": false,
+  "execution_authorized": false,
+  "status": "development_only",
+  "sha256": {
+    "experiments/icml_claims_v1.py": "6fe58ea9b9e2fb184a9ce89650c44757f1114b74fea5984f624a03ce648df869",
+    "experiments/icml_dev_preflight_v1.py": "c123cfac299bf391d74ab29e8d842b69b21b81dc02c9677c6cac468b5f8363e5",
+    "tests/test_icml_claims_v1.py": "5faf527f2d184761ba12758bdd96bf051e7dd0787172dc97c05b827e3d190897",
+    "docs/icml-claims-plan-2026-12-19.md": "e30a49c78e6b2c4b490e02055794dbb052e69a73f72e826fdd1e15dda7de326a",
+    "logs/alfworld-kecrl-v5/formal-2026-12-17/d48c033a00b10b251ea7dd0d71513658a5750d2c49aa63fd1791bccb00c34593/report/summary.json": "2cbe2fe360f3f17ad1695bf4753739f1c7cb2a0ec4bbd4fd68138d5c6edefbfa",
+    "logs/crafter-knowledge-skill-bridge-v2/formal-dev4-native-v2/independent-audits-v3/000001/audit.json": "68ed18e1526e8f4da24000e12604a8ba1328ad83d1076274ec09e4c0caacd165",
+    "configs/crafter_knowledge_skill_bridge_v2_formal_dev4_cpu_execution_binding_v3.json": "831fc091b42ba16e17889b6e13aa93f1db13203bdfe8ebdfafbc432f99ff566d"
+  },
+  "log_directory": "/data/zl202621/KECRL/logs/icml-claims-dev-20261219",
+  "log_sha256": {
+    "alf-1.log": "60d0970eb189b8f1a33c5fdc2008c904700ef3ffe0501072b35bda0ec2bcb587",
+    "alf-2.log": "aa39138107b3ab75115e2b77b476527b4ccff007a4179e6c72b16748b0388fb2",
+    "alf-3.log": "540152a21f70a2da78bf0c8c1fb0df5899ea850581e78b8498984767d23d94fa",
+    "crafter-1.log": "77a4ab9bb01e188f64a8880205fc7a1e302e361e825589a90984f02e99155c10",
+    "crafter-2.log": "4193f1db12881edd7880d58513ea44cf4b7df7aa238928a34f6c71cd2be3fcc4"
+  },
+  "historical_bridge": {
+    "steps_C_D": [
+      -57,
+      -20,
+      -61,
+      -69,
+      -60,
+      -20,
+      -60,
+      -60,
+      -56,
+      -60,
+      -53,
+      -20
+    ],
+    "sd_success_D_C": 0.07502805311487666
+  },
+  "conditional_power": [
+    {
+      "n": 40,
+      "mean_distance": 0.125,
+      "sd": 0.25,
+      "power": 0.8693979112082976
+    },
+    {
+      "n": 48,
+      "mean_distance": 0.041666666666666664,
+      "sd": 0.1,
+      "power": 0.8071228504567012
+    },
+    {
+      "n": 48,
+      "mean_distance": 0.041666666666666664,
+      "sd": 0.125,
+      "power": 0.6186994094398317
+    },
+    {
+      "n": 48,
+      "mean_distance": 24,
+      "sd": 48,
+      "power": 0.9240033235106173
+    }
+  ],
+  "alf_dev": {
+    "panel_paths_only": "a45374568687089582cf69d0cd3b13fedbdb658d14c1cae5cfd626c9e6013b81",
+    "steps_per_completed_process": 93,
+    "completed_processes": 2,
+    "main_log": "alf-3.log",
+    "seconds": 9.099823502998333,
+    "fixed_hits": 6,
+    "evolved_hits": 24
+  },
+  "crafter_dev": {
+    "manifest": "d19ada27ec08c3e37c41bf903069d459d7cdbaae228e0a85331984a0672a70b3",
+    "main_log": "crafter-2.log",
+    "steps": 38,
+    "seconds": 1.5720648849965073,
+    "identities": 440
+  }
+}

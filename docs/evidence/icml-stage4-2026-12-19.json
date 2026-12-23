@@ -1,0 +1,380 @@
+{
+  "alf": {
+    "passed": [
+      0,
+      4
+    ],
+    "physical": 2332,
+    "qualifications": 120,
+    "stage": "development_only",
+    "streams": [
+      {
+        "init": "13e2d677a8da51c5fb566483379127f52c1c4b11fddbd7d2e8e0e22aaacbc92b",
+        "root": 2026121921,
+        "seconds": 42.584745596017456,
+        "source_indices": [
+          4,
+          1
+        ],
+        "steps": {
+          "probe": 25,
+          "qualification": 135,
+          "reuse": 346,
+          "training": 77
+        },
+        "votes": [
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 0,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          },
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 3,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          }
+        ],
+        "wins": {
+          "Full": [
+            1,
+            1
+          ],
+          "K-only": [
+            0,
+            0
+          ],
+          "S-only": [
+            0,
+            1
+          ],
+          "Static": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "init": "b7ab5924d1c12f89cca65f296425956824826e08185a9f41b55926e066f0b0d1",
+        "root": 2026121922,
+        "seconds": 43.91737642302178,
+        "source_indices": [
+          3,
+          0
+        ],
+        "steps": {
+          "probe": 25,
+          "qualification": 135,
+          "reuse": 346,
+          "training": 77
+        },
+        "votes": [
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 0,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          },
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 3,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          }
+        ],
+        "wins": {
+          "Full": [
+            1,
+            1
+          ],
+          "K-only": [
+            0,
+            0
+          ],
+          "S-only": [
+            0,
+            1
+          ],
+          "Static": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "init": "e169720dae4bec4319140dc1eab55ffeff5b5b13733c1fc7b1cf0c92f126b1df",
+        "root": 2026121923,
+        "seconds": 43.16140536501189,
+        "source_indices": [
+          4,
+          0
+        ],
+        "steps": {
+          "probe": 25,
+          "qualification": 135,
+          "reuse": 346,
+          "training": 77
+        },
+        "votes": [
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 0,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          },
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 3,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          }
+        ],
+        "wins": {
+          "Full": [
+            1,
+            1
+          ],
+          "K-only": [
+            0,
+            0
+          ],
+          "S-only": [
+            0,
+            1
+          ],
+          "Static": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "init": "ccaa3f701c4dfed2e2c110d109bd76adbb5062350f43b2b571c3020b8d51e03a",
+        "root": 2026121924,
+        "seconds": 43.950741241977084,
+        "source_indices": [
+          0,
+          3
+        ],
+        "steps": {
+          "probe": 25,
+          "qualification": 135,
+          "reuse": 346,
+          "training": 77
+        },
+        "votes": [
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 0,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          },
+          {
+            "go/navigable": 3,
+            "move/fixed_surface": 3,
+            "open/openable_container": 3,
+            "take/fixed_surface": 3,
+            "take/openable_container": 3
+          }
+        ],
+        "wins": {
+          "Full": [
+            1,
+            1
+          ],
+          "K-only": [
+            0,
+            0
+          ],
+          "S-only": [
+            0,
+            1
+          ],
+          "Static": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "wins": {
+      "Full": 8,
+      "K-only": 0,
+      "S-only": 4,
+      "Static": 0
+    }
+  },
+  "alf_tamper": {
+    "rejected": [
+      "vote",
+      "command",
+      "weight",
+      "registration",
+      "floor"
+    ]
+  },
+  "base": "e53247bfa4a72fb3c63e1c116e61a530fd3a07c8",
+  "bridge_dev": {
+    "fault": {
+      "D": {
+        "calls": 0,
+        "charges": {
+          "fallback": 352,
+          "qualification": 1168,
+          "retention": 48,
+          "reuse": 576,
+          "support": 378
+        },
+        "composition": 261,
+        "steps": 2783,
+        "updates": 288,
+        "wins": 21
+      }
+    },
+    "native": {
+      "C": {
+        "calls": 0,
+        "charges": {
+          "qualification": 1520,
+          "retention": 48,
+          "support": 378
+        },
+        "composition": 261,
+        "steps": 2207,
+        "updates": 288,
+        "wins": 21
+      },
+      "D": {
+        "calls": 24,
+        "charges": {
+          "qualification": 1152,
+          "retention": 48,
+          "reuse": 432,
+          "support": 378
+        },
+        "composition": 262,
+        "steps": 2272,
+        "updates": 240,
+        "wins": 22
+      }
+    },
+    "virtual": {
+      "C": {
+        "calls": 0,
+        "charges": {
+          "qualification": 1520,
+          "retention": 48,
+          "support": 378
+        },
+        "composition": 261,
+        "steps": 2207,
+        "updates": 288,
+        "wins": 21
+      },
+      "D": {
+        "calls": 24,
+        "charges": {
+          "qualification": 1152,
+          "retention": 48,
+          "reuse": 352,
+          "support": 378
+        },
+        "composition": 262,
+        "steps": 2192,
+        "updates": 240,
+        "wins": 22
+      }
+    }
+  },
+  "checkout": "/home/zl202621/kecrl_ssd/KECRL",
+  "denial": {
+    "denied": [
+      "train",
+      "score"
+    ],
+    "formal_directory": false
+  },
+  "failed_virtual_attempt": "virtual",
+  "formal_claims": [],
+  "formal_execution": false,
+  "freeze": {
+    "frozen": true,
+    "released": false,
+    "roots": 48
+  },
+  "log_dir": "/data/zl202621/KECRL/logs/icml-v4-20261219",
+  "logs_sha256": {
+    "a-2026121921.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "a-2026121921.json": "35e890cbbe1e286734217ffcae8e1348257121277bbab93d94de9618c9abce98",
+    "a-2026121922.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "a-2026121922.json": "ad90a4b9818b9bae02b73d1ef39f04b4a7879b77499b6eef4ef98434f1947bed",
+    "a-2026121923.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "a-2026121923.json": "988644824fad0a11568f9e977ba4dabb0f2e63e78043361b88c41485d496d005",
+    "a-2026121924.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "a-2026121924.json": "a59f1a959177cddc89c03dfde31a345b5cb2ac11116b0b2c8a5b0db92417a6ba",
+    "a-negative.json": "e56774b70d871f324e1a2ba89cbd5858e8c630104ccc8d1e62db3c3c449a72c7",
+    "a-review.json": "31e1ba3d4494059a173690ba122a3f0e0668ebebdfd37502ce98460b0976b44e",
+    "dev-audit.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dev-audit.json": "59ac518665deaba7e0f1173052c17281ca89d1c9a5a5cd36ca64325a9a87b65d",
+    "fault-2.err": "e01272319e22c7fe089ef5cbd107891ebf1e2ca3b5b5c0d90da2ae97d31509e1",
+    "fault-2.json": "c417f5f66b0273e277e1f35ff5b076a3d6dffe7a2ccf5fe278cdde77429ef214",
+    "fault-2/D-score.json": "8f5842cf6718ee51c3e98b98a4dcb55409c732f11efae278505ddf51d38fe901",
+    "fault-2/D-score.jsonl": "9afe63fc1faa1623e755fc0eae32c03c1224638e78980263856478125af1d8a0",
+    "fault-2/D-train.json": "112b77f061e761b5f60b138cc48a9bbf015ea196329f9c4835ca72a94c3c3533",
+    "fault-2/D-train.jsonl": "a401a506d5e2794f2da10717b5c1a02b71ec86923d89a68f4fc419840b7427d3",
+    "freeze-verify.json": "3d2563f7fc47fd7ab609cccd8cb9c2965019e1b1338a336a8f60f21f52206f13",
+    "native.err": "e01272319e22c7fe089ef5cbd107891ebf1e2ca3b5b5c0d90da2ae97d31509e1",
+    "native.json": "67ff6350c994175e6a7a6f278d564cc6ce617cfba65826ebc44a873cefdc816b",
+    "native/C-score.json": "962f593dad50506a74cfbb673fe7fac62891dc2d42cef6f1f39d3b317ed2668a",
+    "native/C-score.jsonl": "fe7dad6378eb99e8cedc2aab05b80000cb54408cace2c1c4aaf90ecefbf969d2",
+    "native/C-train.json": "a30f4b02a7480695db470678742edf5cef0b4b4bcbb685a7130dbe14c62789c9",
+    "native/C-train.jsonl": "d0aca96ced59834387baf5fb5d033e0ef029f0058b490e28de1305c36b03b220",
+    "native/D-score.json": "58d3573441092616e10d6dcc5e0074d9d91903862f65771f2f70ba83982c1803",
+    "native/D-score.jsonl": "8f688def1cfecce24862b02d7590397b92e285c3168288c7ad1b0efa684e1ec6",
+    "native/D-train.json": "983415f6a1c480f7da9f7d12ada3269a04ce7cf7628f10b54e9f33772277a36e",
+    "native/D-train.jsonl": "95931533984dbc517e11c46897141b41958a1a7441068e6338ed3d239d032836",
+    "release-check.json": "dc17d96394d413cc8456d00ed3acfc883e3e1cef11d260b2eba7af30a0eccbac",
+    "virtual-2.err": "e01272319e22c7fe089ef5cbd107891ebf1e2ca3b5b5c0d90da2ae97d31509e1",
+    "virtual-2.json": "559c71ffc4467b0e0412cd3e02b9d2a41df43a261defc50016aa638c018f772d",
+    "virtual-2/C-score.json": "2c9ca2d3bf518e0f242490f0539e0d60c9cbd6e649f820c630b02c5aea701f53",
+    "virtual-2/C-score.jsonl": "eeafd925fada74759db161b086cc4c5ed69e880bd50adcace104a5f4cbbcb668",
+    "virtual-2/C-train.json": "dfdbec9247b6e53c034c292a26322771e3c0ad6d190c90e07c4b1b57ee84b230",
+    "virtual-2/C-train.jsonl": "d6128c9455fd9721c5ab9496c87bf6f2666e334417657a923e46bfef77ab8db4",
+    "virtual-2/D-score.json": "88f772bd9c34b8c913f7f9159d00a0a18d06f871ba9a0811235bb0f9ca10f5b8",
+    "virtual-2/D-score.jsonl": "55907f3f406d6b784f80591a2bf8c41af0a94f84826fc8d40f214173ad49971b",
+    "virtual-2/D-train.json": "5c40fbbce1f0fb7489b6816c67fc52009f7f5fce38643e1de409e5104bdd8922",
+    "virtual-2/D-train.jsonl": "fd212d900fd1dc6045f488dcb82f28443063d59e85fc8b6bad8ffda3aca9fbe3",
+    "virtual.err": "0c0f82fb576d5bfac95c0215b9ebbbdf2b692ebff8a5273de7969d14e0530309",
+    "virtual.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "virtual/C-train.json": "512ae05c06d2f14212b154bacf83bac2ce29c224bf03b5dbfe69299d38468919",
+    "virtual/C-train.jsonl": "8cb44df90b6038775453876c3e14d8d87b8d4532d438de3bf59dc9b528eb8034"
+  },
+  "paths_sha256": {
+    "configs/icml_bridge_freeze_v4.json": "ec62b9888fb5e24d30978731f83ceb9e44d0c5240e42af679f4272c97f49183f",
+    "docs/icml-bridge-protocol-v4-2026-12-19.md": "9f2b4f1f776e6cda4e07f4df4d2f236dd5d7f5f7805d33867f6d92aff20f34a1",
+    "docs/icml-stage4-2026-12-19.md": "5dac793b53ba636eb2497a8880a73295657d6c1736751f977850fe2baa01f5e5",
+    "experiments/icml_alf_review_v4.py": "57bd6fc8c7f4bb208bab559fd28461f4b9d021b0e3cc7e1ce125595582d7e930",
+    "experiments/icml_alf_stream_v4.py": "807915d054d7b4b809a06ce4d67fca69b6d4ef2683db9957fb31419ce07b88d0",
+    "experiments/icml_analysis_v4.py": "910b18ef3bb14f1d0843a60762e2f190f4eb16ba8c2a20c3aa3add4c720020d8",
+    "experiments/icml_bridge_core_v4.py": "c9b38d884fa0cd6a6868fecd346dc206ef46710d48256badbf8da8d7db2d249c",
+    "experiments/icml_bridge_fixture_v4.py": "6dccb2a8648d8edbc33c9a090ba7121a7e8f464e3f6ef7994685ed363d438c70",
+    "experiments/icml_bridge_readback_v4.py": "0fb3787e1d83adbfdef488616545996b838a17ee9284e11ed9c43ca5ceef124c",
+    "experiments/icml_bridge_v4.py": "d2bda3816426687f485ad5162f55358c7d063d7917f7236d00c5e16441d202f2",
+    "tests/test_icml_alf_stream_v4.py": "529994e8e0ffa0672582030c6e4d94ec97d60c8d1c032f9ff91472e00e0e773f",
+    "tests/test_icml_bridge_v4.py": "7077d6c42e78a3c221225789d23d878aeb43438f1dac13586b8badc7b264e6db"
+  },
+  "stage": "B4 freeze and A development only",
+  "tests": {
+    "alf": 28,
+    "crafter_and_cross_line": 95,
+    "statistics": 17
+  }
+}
