@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 495" width="1200" height="495" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif"><title>Paired reduction in Brier area by contrast</title><rect width="1200" height="495" fill="#ffffff"/>
+<text x="23" y="37" text-anchor="start" fill="#132f42" font-size="21" font-weight="700">Contrast</text>
+<text x="665" y="37" text-anchor="middle" fill="#132f42" font-size="20" font-weight="700">Reduction in error area and 95% interval</text>
+<text x="1170" y="37" text-anchor="end" fill="#132f42" font-size="20" font-weight="700">Mean</text>
+<path d="M314.0,60 V444" stroke="#dee5eb" stroke-width="1.5"/>
+<text x="314.0" y="474" text-anchor="middle" fill="#132f42" font-size="17" font-weight="400">-0.02</text>
+<path d="M424.0,60 V444" stroke="#dee5eb" stroke-width="1.5"/>
+<text x="424.0" y="474" text-anchor="middle" fill="#132f42" font-size="17" font-weight="400">-0.01</text>
+<path d="M534.0,60 V444" stroke="#132f42" stroke-width="1.5"/>
+<text x="534.0" y="474" text-anchor="middle" fill="#132f42" font-size="17" font-weight="400">0.00</text>
+<path d="M644.0,60 V444" stroke="#dee5eb" stroke-width="1.5"/>
+<text x="644.0" y="474" text-anchor="middle" fill="#132f42" font-size="17" font-weight="400">0.01</text>
+<path d="M754.0,60 V444" stroke="#dee5eb" stroke-width="1.5"/>
+<text x="754.0" y="474" text-anchor="middle" fill="#132f42" font-size="17" font-weight="400">0.02</text>
+<path d="M864.0,60 V444" stroke="#dee5eb" stroke-width="1.5"/>
+<text x="864.0" y="474" text-anchor="middle" fill="#132f42" font-size="17" font-weight="400">0.03</text>
+<path d="M974.0,60 V444" stroke="#dee5eb" stroke-width="1.5"/>
+<text x="974.0" y="474" text-anchor="middle" fill="#132f42" font-size="17" font-weight="400">0.04</text>
+<text x="22" y="88" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Transfer K · as held</text>
+<path d="M953.0974148209003,82 H1009.9633733678158 M953.0974148209003,76 v12 M1009.9633733678158,76 v12" stroke="#00685e" stroke-width="3"/>
+<circle cx="980.6006238657494" cy="82" r="6" fill="#00685e"/>
+<text x="1170" y="88" text-anchor="end" fill="#00685e" font-size="18" font-weight="600">+0.04060</text>
+<text x="22" y="136" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Transfer K · equal prior</text>
+<path d="M459.3429470916346,130 H477.708299558977 M459.3429470916346,124 v12 M477.708299558977,124 v12" stroke="#a84422" stroke-width="3"/>
+<circle cx="468.71227394718056" cy="130" r="6" fill="#a84422"/>
+<text x="1170" y="136" text-anchor="end" fill="#a84422" font-size="18" font-weight="600">-0.00594</text>
+<text x="22" y="184" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Equal prior · weak items</text>
+<path d="M349.90418236656757,178 H459.3592757198167 M349.90418236656757,172 v12 M459.3592757198167,172 v12" stroke="#a84422" stroke-width="3"/>
+<circle cx="404.90683800807915" cy="178" r="6" fill="#a84422"/>
+<text x="1170" y="184" text-anchor="end" fill="#a84422" font-size="18" font-weight="600">-0.01174</text>
+<text x="22" y="232" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Transfer S · as held</text>
+<path d="M527.1048199210549,226 H555.8127457184736 M527.1048199210549,220 v12 M555.8127457184736,220 v12" stroke="#00685e" stroke-width="3"/>
+<circle cx="541.6776089587561" cy="226" r="6" fill="#00685e"/>
+<text x="1170" y="232" text-anchor="end" fill="#00685e" font-size="18" font-weight="600">+0.00070</text>
+<text x="22" y="280" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Full vs. joint heuristic</text>
+<path d="M609.2296021090485,274 H689.1075781029447 M609.2296021090485,268 v12 M689.1075781029447,268 v12" stroke="#00685e" stroke-width="3"/>
+<circle cx="649.7825216070893" cy="274" r="6" fill="#00685e"/>
+<text x="1170" y="280" text-anchor="end" fill="#00685e" font-size="18" font-weight="600">+0.01053</text>
+<text x="22" y="328" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Full vs. no deployment</text>
+<path d="M509.2759199348667,322 H555.1343943669664 M509.2759199348667,316 v12 M555.1343943669664,316 v12" stroke="#a84422" stroke-width="3"/>
+<circle cx="532.5654045390132" cy="322" r="6" fill="#a84422"/>
+<text x="1170" y="328" text-anchor="end" fill="#a84422" font-size="18" font-weight="600">-0.00013</text>
+<text x="22" y="376" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Full vs. count only</text>
+<path d="M442.06745832664853,370 H490.9296640963629 M442.06745832664853,364 v12 M490.9296640963629,364 v12" stroke="#a84422" stroke-width="3"/>
+<circle cx="467.3685210912716" cy="370" r="6" fill="#a84422"/>
+<text x="1170" y="376" text-anchor="end" fill="#a84422" font-size="18" font-weight="600">-0.00606</text>
+<text x="22" y="424" text-anchor="start" fill="#132f42" font-size="18" font-weight="400">Skills under count probes</text>
+<path d="M507.51294921921794,418 H559.9964274718192 M507.51294921921794,412 v12 M559.9964274718192,412 v12" stroke="#a84422" stroke-width="3"/>
+<circle cx="533.3514494727465" cy="418" r="6" fill="#a84422"/>
+<text x="1170" y="424" text-anchor="end" fill="#a84422" font-size="18" font-weight="600">-0.00006</text></svg>
