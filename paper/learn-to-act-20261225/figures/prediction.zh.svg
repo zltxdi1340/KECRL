@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 530" role="img"><rect width="920" height="530" fill="#fafbfd"/><g font-family="Arial, Noto Sans CJK SC, sans-serif">
+<text x="24" y="38" text-anchor="start" font-weight="700" font-size="26" fill="#173047">预测误差面积的改善</text>
+<text x="24" y="72" text-anchor="start" font-weight="400" font-size="19" fill="#526777">48 个配对根  ·  对照减 v30  ·  95% 区间</text>
+<path d="M310.0 105L310.0 455" stroke="#dbe4e9" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="310.0" y="482" text-anchor="middle" font-weight="400" font-size="17" fill="#526777">-0.005</text>
+<path d="M430 105L430 455" stroke="#526777" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="430" y="482" text-anchor="middle" font-weight="400" font-size="17" fill="#526777">0.000</text>
+<path d="M550.0 105L550.0 455" stroke="#b1552d" stroke-width="1.6" stroke-dasharray="5 6"/>
+<text x="550.0" y="482" text-anchor="middle" font-weight="400" font-size="17" fill="#526777">0.005</text>
+<path d="M670.0 105L670.0 455" stroke="#dbe4e9" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="670.0" y="482" text-anchor="middle" font-weight="400" font-size="17" fill="#526777">0.010</text>
+<text x="24" y="136" text-anchor="start" font-weight="400" font-size="20" fill="#173047">原版 v29</text>
+<path d="M504.352 130L658.216 130" stroke="#00796f" stroke-width="4" stroke-dasharray="none"/>
+<path d="M504.352 123L504.352 137" stroke="#00796f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M658.216 123L658.216 137" stroke="#00796f" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="580.2328" cy="130" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="894" y="136" text-anchor="end" font-weight="400" font-size="19" fill="#173047">+0.0062597</text>
+<text x="24" y="186" text-anchor="start" font-weight="400" font-size="20" fill="#173047">局部预期误差下降</text>
+<path d="M570.688 180L731.392 180" stroke="#00796f" stroke-width="4" stroke-dasharray="none"/>
+<path d="M570.688 173L570.688 187" stroke="#00796f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M731.392 173L731.392 187" stroke="#00796f" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="650.4567999999999" cy="180" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="894" y="186" text-anchor="end" font-weight="400" font-size="19" fill="#173047">+0.0091857</text>
+<text x="24" y="236" text-anchor="start" font-weight="400" font-size="20" fill="#173047">计数与基础动作</text>
+<path d="M379.144 230L560.3199999999999 230" stroke="#173047" stroke-width="4" stroke-dasharray="none"/>
+<path d="M379.144 223L379.144 237" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M560.3199999999999 223L560.3199999999999 237" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="467.7592" cy="230" r="7" fill="#173047" stroke="white" stroke-width="1.5"/>
+<text x="894" y="236" text-anchor="end" font-weight="400" font-size="19" fill="#173047">+0.0015733</text>
+<text x="24" y="286" text-anchor="start" font-weight="400" font-size="20" fill="#173047">计数与原联合决策</text>
+<path d="M335.44 280L452.632 280" stroke="#173047" stroke-width="4" stroke-dasharray="none"/>
+<path d="M335.44 273L335.44 287" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M452.632 273L452.632 287" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="393.5776" cy="280" r="7" fill="#173047" stroke="white" stroke-width="1.5"/>
+<text x="894" y="286" text-anchor="end" font-weight="400" font-size="19" fill="#173047">-0.0015176</text>
+<text x="24" y="336" text-anchor="start" font-weight="400" font-size="20" fill="#173047">仅改探针</text>
+<path d="M305.03200000000004 330L488.44 330" stroke="#173047" stroke-width="4" stroke-dasharray="none"/>
+<path d="M305.03200000000004 323L305.03200000000004 337" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M488.44 323L488.44 337" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="395.1184" cy="330" r="7" fill="#173047" stroke="white" stroke-width="1.5"/>
+<text x="894" y="336" text-anchor="end" font-weight="400" font-size="19" fill="#173047">-0.0014534</text>
+<text x="24" y="386" text-anchor="start" font-weight="400" font-size="20" fill="#173047">仅改练习</text>
+<path d="M473.848 380L629.896 380" stroke="#173047" stroke-width="4" stroke-dasharray="none"/>
+<path d="M473.848 373L473.848 387" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M629.896 373L629.896 387" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="549.9712" cy="380" r="7" fill="#173047" stroke="white" stroke-width="1.5"/>
+<text x="894" y="386" text-anchor="end" font-weight="400" font-size="19" fill="#173047">+0.0049988</text>
+<text x="24" y="436" text-anchor="start" font-weight="400" font-size="20" fill="#173047">新探针与基础动作</text>
+<path d="M333.112 430L476.2 430" stroke="#173047" stroke-width="4" stroke-dasharray="none"/>
+<path d="M333.112 423L333.112 437" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M476.2 423L476.2 437" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="404.5264" cy="430" r="7" fill="#173047" stroke="white" stroke-width="1.5"/>
+<text x="894" y="436" text-anchor="end" font-weight="400" font-size="19" fill="#173047">-0.0010614</text>
+<text x="24" y="515" text-anchor="start" font-weight="400" font-size="17" fill="#526777">虚线为 0.005 的幅度要求，绿色表示通过全部判据。</text>
+</g></svg>

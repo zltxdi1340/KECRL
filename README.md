@@ -1,3 +1,9 @@
+## ICML 论文与证据更新（2026-12-25）
+
+[Learn to Act, Act to Learn · 中英对照](paper/learn-to-act-20261225/README.md) · [中文正文](paper/learn-to-act-20261225/manuscript.zh.md) · [English manuscript](paper/learn-to-act-20261225/manuscript.en.md) · [实验矩阵](docs/icml-experiment-matrix-2026-12-25.md)
+
+Mars 冻结预测实验和自然技术探索诊断分别考察预测误差与取证范围。技术复用增加了可重复的取矿证据。条件经验减少了前置条件不足的尝试，尚未证实技能学习加速。下方按原日期保留历史进展。
+
 ## ICML 2027 实验收口（2026-12-15）
 
 **LIBERO v3、Crafter、ALFWorld** 构成主证据线，已进入论文作图与全文定稿阶段。LIBERO v3 已封箱（`24e9ea3`），提供视觉操作的跨实例技能实验与等算力 (K=0) 联合先验选型。Crafter 以知识演化 v2、桥接 v1 和桥接 v2 开发证据定稿。桥接 v2 原生 A/B/C/D 为 0/52/91/69（各 96），71/72 个根臂技能槽过资格门，整体开发门未过。按 12/13 门控关闭正式 12 根入口，知识重建关单。RoboCasa365 的 No-Go 结果纳入 3D 部署与公开可观测性边界。 [项目归档](docs/archive/README.md) · [Crafter 收口](docs/crafter-knowledge-skill-bridge-v2-dev3-ssd-refill-and-closeout-2026-12-11.md) · [论文实验索引](paper/experiments.md)

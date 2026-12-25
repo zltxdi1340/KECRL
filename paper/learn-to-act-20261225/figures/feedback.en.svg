@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" role="img"><rect width="920" height="410" fill="#fafbfd"/><g font-family="Arial, Noto Sans CJK SC, sans-serif">
+<text x="24" y="38" text-anchor="start" font-weight="700" font-size="26" fill="#173047">Two contrasts on the same 24 roots</text>
+<text x="24" y="85" text-anchor="start" font-weight="600" font-size="21" fill="#173047">Additional mining contrasts with skill calls</text>
+<text x="895" y="85" text-anchor="end" font-weight="400" font-size="20" fill="#00796f">+0.583  [0.292, 0.917]</text>
+<path d="M70 132L850 132" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="none"/>
+<path d="M70.0 110L70.0 153" stroke="#dbe4e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="70.0" y="178" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">-0.5</text>
+<path d="M330.0 110L330.0 153" stroke="#526777" stroke-width="2" stroke-dasharray="none"/>
+<text x="330.0" y="178" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">0</text>
+<path d="M590.0 110L590.0 153" stroke="#dbe4e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="590.0" y="178" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">0.5</text>
+<path d="M850.0 110L850.0 153" stroke="#dbe4e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="850.0" y="178" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">1</text>
+<path d="M481.84 132L806.84 132" stroke="#00796f" stroke-width="4" stroke-dasharray="none"/>
+<path d="M481.84 125L481.84 139" stroke="#00796f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M806.84 125L806.84 139" stroke="#00796f" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="633.16" cy="132" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="460" y="206" text-anchor="middle" font-weight="400" font-size="17" fill="#526777">per root</text>
+<text x="24" y="252" text-anchor="start" font-weight="600" font-size="21" fill="#173047">Steps saved by retaining context history</text>
+<text x="895" y="252" text-anchor="end" font-weight="400" font-size="20" fill="#173047">-5.34  [-56.90, 40.21]</text>
+<path d="M70 299L850 299" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="none"/>
+<path d="M70.0 277L70.0 320" stroke="#dbe4e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="70.0" y="345" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">-60</text>
+<path d="M265.0 277L265.0 320" stroke="#dbe4e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="265.0" y="345" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">-30</text>
+<path d="M460.0 277L460.0 320" stroke="#526777" stroke-width="2" stroke-dasharray="none"/>
+<text x="460.0" y="345" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">0</text>
+<path d="M655.0 277L655.0 320" stroke="#dbe4e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="655.0" y="345" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">30</text>
+<path d="M850.0 277L850.0 320" stroke="#dbe4e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="850.0" y="345" text-anchor="middle" font-weight="400" font-size="18" fill="#526777">60</text>
+<path d="M90.15 299L721.365 299" stroke="#173047" stroke-width="4" stroke-dasharray="none"/>
+<path d="M90.15 292L90.15 306" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<path d="M721.365 292L721.365 306" stroke="#173047" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="425.28999999999996" cy="299" r="7" fill="#173047" stroke="white" stroke-width="1.5"/>
+<text x="460" y="373" text-anchor="middle" font-weight="400" font-size="17" fill="#526777">steps per target</text>
+<path d="M24 216L896 216" stroke="#dbe4e9" stroke-width="1" stroke-dasharray="none"/>
+</g></svg>
