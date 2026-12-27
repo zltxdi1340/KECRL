@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KECRL · 明天如何讲清一个智能体的选择</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f42;background:#f5f7f5;font:16px/1.73 "Noto Sans CJK SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}main,header>div{max-width:1100px;margin:auto;padding:0 4%}
+header{color:white;background:#102e42;border-top:5px solid #d28a4a}header>div{padding-block:22px 25px}header p{font-size:14px;letter-spacing:.08em;color:#a4ddd4;margin:0}h1{font-size:clamp(24px,3.2vw,34px);line-height:1.35;margin:.35em 0}header small{color:#d2e3ed}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.35;margin:.65em 0 .2em}h3{font-size:18px;line-height:1.4;margin:.15em 0 .6em}p{margin:.6em 0}strong,.green{color:#006e65}
+button,select,input{font:inherit;accent-color:#00786d;cursor:pointer}button,select{padding:.41em .85em;background:white;color:#183b50;border:1px solid #c1ced1;border-radius:7px}button:hover,button:focus-visible{border-color:#00786d;background:#e3f1ec}button[aria-pressed=true],button.primary{background:#006d63;color:white;border-color:#006d63}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:20px 0}nav button{font-size:15px;font-weight:bold;padding:.65em .2em}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:16px;margin-top:16px}
+article,.answer{padding:20px 22px;background:white;border:1px solid #d6e0df;border-radius:12px}.answer{background:#e8f4ef;border:1px solid #c5e1d6;border-left:5px solid #00786d;margin-top:14px}
+small,.sub{font-size:14px;color:#496778}label{display:block;font-weight:600;margin-top:12px}output{float:right;color:#00786d}input[type=range]{display:block;width:100%;margin:10px 0}
+table{width:100%;font-size:15px;text-align:right;border-collapse:collapse;margin-top:8px}td,th{border-bottom:1px solid #dae1e3;padding:6px 4px}td:first-child,th:first-child{text-align:left}th{color:#577283;font-weight:500}tr.best{background:#e3f4ed;font-weight:700;color:#006454}.n{font:bold 29px/1.4 system-ui;color:#00786d;display:block;letter-spacing:-.03em}.muted{color:#637685}.smallgroup{display:flex;flex-wrap:wrap;gap:6px;margin-top:1em}.smallgroup button{font-size:14px}.bars{display:grid;grid-template-columns:80px 1fr 80px;align-items:center;font-size:15px;gap:15px 8px}.bar{height:18px;background:#e3eaed}.bar i{display:block;background:#00786d;height:100%;transition:width .2s}.bars span{text-align:right}section[hidden]{display:none}.formula{line-height:1.5;font:600 17px/1.6 system-ui;color:#24455d;overflow-wrap:anywhere}
+details{margin:1em 0}summary{font-weight:bold;cursor:pointer}.option{margin:8px 0;display:block;width:100%;text-align:left}.option.ok{border:2px solid #00786d;background:#e1f1e9}.option.wrong{border:2px solid #ac4624;background:#fff1ec}button:disabled{cursor:default;color:#23455a}#test{margin-top:15px}#qstatus{margin-left:auto}progress{width:100%;accent-color:#00786d}footer{margin:26px 0 42px;padding-top:14px;border-top:1px solid #cfdbde;font-size:14px;color:#4d6879}
+@media(max-width:740px){.grid{grid-template-columns:1fr}nav{grid-template-columns:1fr 1fr}article,.answer{padding:14px}td,th{font-size:13px;padding:5px 2px}.bars{grid-template-columns:69px 1fr 65px}header>div{padding-block:16px}}
+</style></head><body>
+<header><div><p>KECRL　/　汇报前演练</p><h1>学会行动，在行动中求知</h1><small>先猜结果，再换条件，最后试着用一句话解释。全程离线，无需登录。</small></div></header>
+<main><nav aria-label="演练章节"><button data-p="0">01　练不练</button><button data-p="1">02　交互怎么算</button><button data-p="2">03　到底省几步</button><button data-p="3">04　老师追问</button></nav>
+<section><h2>河岸上只有一次决策机会，先练还是先看？</h2>
+<p>演算使用 Mars v30 的移动评分。假设照料已完成，推进族有四个未试程序，只与得分 0.32 的直接探查竞争。这里使用假设输入，不运行环境。</p>
+<div class="grid"><article><h3>试着改变这三个量</h3>
+<label for="H">尚未看见的邻格数 H <output id="oH"></output></label><input id="H" type="range" min="0" max="24" step="1" value="12">
+<label for="B">本次可用预算 B <output id="oB"></output></label><input id="B" type="range" min="6" max="24" step="1" value="18">
+<label for="F">预计新位置的剩余需求 f <output id="oF"></output></label><input id="F" type="range" min="0" max="1" step=".05" value=".5">
+<div class="smallgroup"><button id="start">新区域</button><button id="short">只剩 9 步</button><button id="known">附近已熟悉</button></div>
+<p class="sub">固定可见位置剩余需求 b = 0.5，同族无参照记录，找到可行程序的先验概率为 0.5。尝试附带的立即观察分为 0。</p>
+</article>
+<article><h3>每次最多愿意试几个程序？</h3><div id="gain" class="formula"></div>
+<table><thead><tr><th>最多试</th><th>机会 q</th><th>估计步数</th><th>练习分</th></tr></thead><tbody id="attempts"></tbody></table>
+<div class="answer" aria-live="polite" id="winner"></div><p class="sub">每次预留 3 步、资格预留 6 步。只考虑 3d + 6 ≤ B 的深度。评分用预估支出，准入用最大预留。实际先试一个程序就重新估计。</p></article></div>
+<details><summary>怎样口算第一行和最后一行？</summary><p>点“新区域”。取证机会 G = min(8, b + Hf/3) = 2.5，通行机会 A = min(8, H/3) = 4。加权机会 0.6G + 0.4A 为 3.1。最多试 d 次，q = 0.5d / 4。练习分是 q 乘加权机会，再扣 0.045 乘预估步数。</p><p>试一次，预估 3 + 6 × 0.125 = 3.75 步，评分 0.21875。试到四次，预估 3 × (1 + 0.875 + 0.75 + 0.625) + 6 × 0.5 = 12.75 步，评分 0.97625。前面一旦试成，后面就不用再试。</p></details>
+<article><h3>如果程序已经通过独立验证呢？</h3>
+<p>调用只看眼前地点。学会后这一步与练习时的多个地点分开评价。假设执行需两步，切换当前位置看看。</p>
+<div class="smallgroup" id="locations"><button data-v="0">熟悉岸边</button><button data-v="1">新水域</button><button data-v="2">看见未试材料</button></div><p id="use" class="formula"></p>
+<small>分数归零只让这次调用退出竞争。Module 仍在库内，正分也要与其他行动比较。</small></article></section>
+<section hidden><h2>40 个百分点从哪里来？</h2><p>先选任务集，再纵向看同一个技能先验更新，在两种知识条件下各能带来多少收益。</p>
+<div id="panels" class="smallgroup"><button data-v="0">原 v5 任务</button><button data-v="1">A6 固定放置场景</button></div>
+<div class="grid"><article><h3>四臂绝对成功率</h3><div class="bars" id="bars"></div><p id="den" class="sub"></p></article>
+<article><h3>先看两条斜率，再相减</h3><p id="withK"></p><p id="withoutK"></p><div class="answer" id="did"></div><p id="why"></p></article></div>
+<details open><summary>把成功率换回实际的成功局数</summary><p>A6 的 40 条流各有 8 局，每臂 320 局。四臂分别成功 28、56、156、312 局。更新先验后新程序登记从 7 条流增到 39 条。</p><p>没有纠错，多通过的 32 条流只能在马桶分支多做成 32 × 4 = 128 局。纠错以后，台面也能用，多做成 32 × 8 = 256 局。交互为 (256 − 128) / 320。正式区间按流计算，八个场景固定。</p></details></section>
+<section hidden><h2>记录既然有用，为什么平均只省不到一步？</h2><p>v40 事后诊断。全开、全关指供体探索时是否允许调用已合格技术。接收者拿到装备建议后自己执行。每套规则内 12 份历史与 12 名接收者交叉，共 576 个配对。</p>
+<div id="modes" class="smallgroup"><button data-v="0">只看有建议</button><button data-v="1">看全部配对</button><button data-v="2">扣掉全关收益</button><button data-v="3">对照专门探查</button></div>
+<div class="grid"><article><h3>全开历史中的建议</h3>
+<table><thead><tr><th>受控测试</th><th>配对</th><th>有建议</th><th>提前合格</th></tr></thead><tbody><tr><td>四种均可</td><td>96</td><td>92</td><td>0</td></tr><tr><td>仅一种可行</td><td>480</td><td>40</td><td>20</td></tr><tr class="best"><td>全部</td><td>576</td><td>132</td><td>20</td></tr></tbody></table>
+<p class="sub">20 个更早合格的配对全部来自煤。另有 10 个配对在最后一次检查才合格，时间指标仍为 72 步。</p></article>
+<article aria-live="polite"><h3 id="valueTitle"></h3><div id="value" class="n"></div><p id="eq" class="formula"></p><div class="answer" id="message"></div></article></div>
+<details open><summary>这些历史相当于 576 个独立种子吗？</summary><p>只有 48 条供体历史和 48 名接收者。估计区间时按世界重抽供体、按世界和目标矿物重抽接收者。同一份历史被用于多个目标。分组只用于读结果，策略事前不知道谁会受益。</p></details></section>
+<section hidden><h2>十个追问，先说出口再选答案</h2><p>答完后，把最难的三问讲给一位不熟悉项目的同学听。问题的重点是解释对照和边界。</p>
+<article id="test"><div class="smallgroup"><strong id="index"></strong><span id="qstatus"></span></div><progress id="prog" value="0" max="10"></progress><h3 id="question"></h3><div id="options"></div>
+<div class="answer" id="feedback" hidden aria-live="polite"></div><div class="smallgroup"><button class="primary" id="next" hidden>继续</button><button id="restart">重新练习</button></div></article></section>
+<footer>KECRL　·　2026 年 12 月 27 日　·　演算与已归档成绩分开展示。第 1 页为假设输入，第 2 页为 ALFWorld 两次独立研究，第 3 页为受控实验与事后迁移。</footer></main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), many=sel=>[...document.querySelectorAll(sel)];
+function tab(i){
+ many('nav button').forEach((b,k)=>b.setAttribute('aria-pressed',i===k));
+ many('main>section').forEach((s,k)=>s.hidden=k!==i);
+ history.replaceState(null,"","#"+(i+1));
+}
+many('nav button').forEach(b=>b.onclick=()=>tab(+b.dataset.p));
+tab(Math.min(3,Math.max(0,(Number.parseInt(location.hash.slice(1))||1)-1)));
+function group(id,select,i){
+ const bs=many('#'+id+' button');
+ const run=j=>{bs.forEach((b,k)=>b.setAttribute('aria-pressed',j===k));select(j)};
+ bs.forEach((b,k)=>b.onclick=()=>run(k));run(i);
+}
+function calc(){
+ const h=+el('H').value,b=+el('B').value,f=+el('F').value;
+ el('oH').textContent=h;el('oB').textContent=b+' 步';el('oF').textContent=f.toFixed(2);
+ const G=Math.min(8,.5+h*f/3),A=Math.min(8,h/3),s=.6*G+.4*A;
+ el('gain').textContent='G = '+G.toFixed(2)+'，A = '+A.toFixed(2)+'，加权机会 '+s.toFixed(2);
+ let sum=0,rows=[],best=-Infinity,win=0;
+ for(let d=1;d<=4;d++){
+ const q=d/8;sum+=3*(1-(d-1)/8);const cost=sum+6*q,v=s*q-.045*cost,eligible=3*d+6<=b;
+ if(eligible && v>best){best=v;win=d}
+ rows.push({d,q,cost,v,eligible})
+ }
+ el('attempts').innerHTML=rows.map(r=>'<tr class="'+(!r.eligible?'muted':(r.d===win?'best':''))+'"><td>'+r.d+' 次</td><td>'+r.q.toFixed(3)+'</td><td>'+r.cost.toFixed(3)+'</td><td>'+(r.eligible?r.v.toFixed(5):'预算不足')+'</td></tr>').join('');
+ el('winner').innerHTML='<strong>'+(win===0?'暂不练习':Math.abs(best-.32)<1e-9?'同分随机选择':best>.32?'先练一个候选':'先直接探查')+'</strong><br>'+(win===0?'至少要能预留 9 步。':'最佳练习分 '+best.toFixed(5)+'，直接探查分 0.32。');
+}
+['H','B','F'].forEach(id=>el(id).oninput=calc);
+function set(h,b){el('H').value=h;el('F').value=.5;el('B').value=b;calc()}
+el('start').onclick=()=>set(12,18);el('short').onclick=()=>set(12,9);el('known').onclick=()=>set(3,18);calc();
+group('locations',i=>{el('use').textContent=['没有剩余需求，也无未知格。0.32 × 0 / 2 = 0','有未知格，预计需求为 0.5。0.32 × 0.5 / 2 = 0.08','眼前已见但未试的最大需求为 1。0.32 × 1 / 2 = 0.16'][i]},0);
+const alf=[[82.67, 97, 82.67, 97], [8.75, 17.5, 48.75, 97.5]];
+group('panels',i=>{
+ const a=alf[i],lab=['两项均关','只纠错','只更新先验','两项均开'];
+ const points=v=>v.toFixed(2);
+ el('bars').innerHTML=a.map((v,j)=>'<div>'+lab[j]+'</div><div class="bar"><i style="width:'+v+'%;background:'+(j%2?'#00786d':'#426790')+'"></i></div><span>'+points(v)+'%</span>').join('');
+ el('den').textContent=i?'40 条配对流共用八个终局场景。':'十个种子，默认和反向次序的四臂均值一致。';
+ const fixed=a[2]-a[0],changed=a[3]-a[1];
+ el('withK').textContent='已纠错，'+points(a[3])+' − '+points(a[1])+' = '+points(changed)+' 个百分点。';
+ el('withoutK').textContent='保留错误，'+points(a[2])+' − '+points(a[0])+' = '+points(fixed)+' 个百分点。';
+ el('did').innerHTML='知识与先验的交互<strong class="n">'+points(changed-fixed)+' 个百分点</strong>';
+ el('why').textContent=i?'错误的开启条件挡住台面放置。撤销后，新程序能在两类场景发挥作用。95% 区间为 [33.52, 46.48]。':'纠错有帮助。两种知识条件下更新先验的终局收益同为零。';
+},1);
+const data=[
+['建议确实送到了，平均省多少？','4.00 步','528 ÷ 132','只描述收到建议的配对。全体中还有 444 个配对没有建议。'],
+['面对任意一个配对，平均省多少？','0.92 步','528 ÷ 576 ≈ 0.92','无建议时沿用原方案，节省为零。95% 区间 [0.17, 1.94]，未扣历史采集。'],
+['开放技术调用额外带来多少？','0.53 步','(528 − 224) ÷ 576 ≈ 0.53','即使关闭技术调用，原始动作也会产生建议，共节省 224 步。开放相对关闭的区间为 [0.03, 1.25]。'],
+['专门探查后直接读记录呢？','14.67 步','8,448 ÷ 576 ≈ 14.67','这里将 48 名接收者的专门探查收益各展开 12 次。自然建议只覆盖其中 528 步，占 6.25%。v39 双方已经支付探查的 32 步。']
+];
+group('modes',i=>['valueTitle','value','eq','message'].forEach((k,j)=>el(k).textContent=data[i][j]),1);
+const quiz=[
+['拿着木镐采到一块石料，什么可以立即记入？',['必须有木镐才能采石','特定装备、位置和动作下石料增加了一次','已经会稳定制造木镐'],1,'这是条件观察。工具必要性需要对比，制造是另一项技能，稳定采石也需要独立资格。'],
+['把推进族绑定到水格通行请求，指定预算和成功判据。这形成了什么？',['一个 SPI 学习规格','一个合格 Module','一条环境机制的证明'],0,'SPT 是族生成器，SPI 规定学什么。Policy 执行候选动作，冻结后独立通过才登记 Module。'],
+['两组对一次操作的成功概率都预测为 0.5。没试过与已经两成两败，哪组继续观察更能改变预测？',['一样，熵相同','两成两败的一组','还没试过的一组'],2,'预期均值变化受样本数影响。归一化后分别为 1 与 9/49。这个分数与直接探查的可观察性评分也要区分。'],
+['控制器算出最多尝试四个程序的前景最好，接下来会做什么？',['四个程序一次全部练完','先试一个，根据反馈重新比较','直接登记四个 Module'],1,'多步估价决定当前要不要投入。一次试成还要独立验证。'],
+['ALFWorld 四臂成功率为 8.75%、17.50%、48.75%、97.50%。交互是多少？',['88.75 个百分点','80 个百分点','40 个百分点'],2,'纠错后先验收益 80，固定知识下收益 40，差值 40。88.75 只是两项均开减两项均关。'],
+['要判断 v30 练习评分的独立作用，应该比较哪两组？',['v30 与新探查加原练习评分','v30 与原 v29','v30 与计数加基础动作'],0,'保持探查器相同。对照减新版为 −0.001453，区间包含零。新探查与新练习合在一起比原版好，不能全归给练习。'],
+['身处水域后持续禁用划水会损害预测，能推出什么？',['从起点就应优先练习划水','到达这类状态后保留调用有用','第一次出现调用机会就必须立刻用'],1,'初始投入、首次调用时机与持续保留权限对应不同的对照。只跳过一次没有显示明确损害。'],
+['一条分支同一生内取得两块石料，另一条分支在两生各拿一块。哪条满足重复取矿对照？',['两条都符合','只要更早采到就符合','还要有无镐失败，之后跨生命仅持同种镐成功'],2,'即使满足，也可能是随机产出，不能据此确认工具是必需条件。'],
+['v39 读取装备记录平均提前 14.67 步。能说明什么？',['已有记录让选装备更有效，部分接收者免去目标练习','从零开始净省 14.67 步','一阶元学习的梯度适应一定更快'],0,'双方已经做过 32 步目标探查。单次成功记忆也得到同样结果。更好的初始表现和后续更新速度是两个终点。'],
+['576 个配对产生 528 步节省，全关历史也能省 224 步。开放相对关闭的平均增量和独立单位是什么？',['0.92 步，576 个独立种子','0.53 步，48 条供体历史与 48 名接收者在规则内交叉','4.00 步，132 个独立种子'],1,'用 (528 − 224) / 576。先问比较对象，再问分母和抽样单位。0.92 步相对无建议，4.00 步只描述有建议时的均值。']
+];
+let idx=0,correct=0,wrong=[];
+function show(){
+ el('index').textContent='第 '+(idx+1)+' / '+quiz.length+' 问';
+ el('qstatus').textContent='答对 '+correct+' 题';el('prog').value=idx;
+ el('question').textContent=quiz[idx][0];el('options').replaceChildren();
+ el('next').hidden=true;el('feedback').hidden=true;el('next').textContent=idx===quiz.length-1?'看复习建议':'下一题';
+ quiz[idx][1].forEach((text,j)=>{
+ let button=document.createElement('button');button.className='option';button.textContent='ABC'[j]+'　'+text;
+ button.onclick=()=>{
+ const ok=j===quiz[idx][2];if(ok) correct++;else wrong.push(idx+1);
+ many('#options button').forEach((n,k)=>{n.disabled=true;if(k===quiz[idx][2])n.classList.add('ok');else if(k===j)n.classList.add('wrong')});
+ el('qstatus').textContent='答对 '+correct+' 题';el('prog').value=idx+1;
+ el('feedback').textContent=(ok?'答对了。':'看绿色选项。')+quiz[idx][3];el('feedback').hidden=false;el('next').hidden=false;
+ };el('options').append(button)
+ });
+}
+el('next').onclick=()=>{idx++;if(idx<quiz.length){show();return}
+ el('index').textContent='完成演练';el('next').hidden=true;el('options').replaceChildren();
+ el('question').textContent=wrong.length?'建议回看第 '+wrong.join('、')+' 问。':'现在试一次脱稿复述。';
+ el('feedback').textContent='前四问讲方法，第五问讲知识与先验，第六、七问讲练习和调用，第八至十问讲记录与转移。用两分钟说清一次决策、一次对照和一个仍未证实的主张。';
+};
+el('restart').onclick=()=>{idx=0;correct=0;wrong=[];show()};show();
+</script></body></html>

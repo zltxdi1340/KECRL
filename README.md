@@ -1,3 +1,13 @@
+## Learn to Act, Act to Learn（2026-12-27）
+
+**连接智能体所知与所能。** 没有给出下游目标时，哪些行动能力值得发展？掌握技能以后，多取得的环境记录又能帮到哪些选择？
+
+[从方法到实验的中文精读](paper/learn-to-act-study-20261227/README.md) · [一页汇报提纲](paper/learn-to-act-study-20261227/card.zh.md) · [离线演练与十题自测](paper/learn-to-act-study-20261227/rehearse.html) · [导师讲稿及参考图](paper/learn-to-act-20261227-r2/advisor.zh.md) · [汇报包](paper/learn-to-act-20261227-r2/learn-to-act-meeting.zip)
+
+[中英文稿、附录与图件](paper/learn-to-act-20261227-r2/README.md) · [中文正文](paper/learn-to-act-20261227-r2/manuscript.zh.md) · [English manuscript](paper/learn-to-act-20261227-r2/manuscript.en.md) · [双栏校样](paper/learn-to-act-20261227-r2/main.pdf) · [TeX 源包](paper/learn-to-act-20261227-r2/learn-to-act-tex.zip) · [匿名复算说明](paper/icml-2027-acquisition-20261226/SUPPLEMENT.md)
+
+浏览器演练、对读与投屏文件需下载后打开。当前稿按实验区分证据。Mars v30 是冻结的移动策略比较，v34–v40 为开发诊断，v40 是事后迁移分析。早期稿按日期保留，旧版含第三方模板的排版压缩包未收录。历史执行器绑定原服务器路径，仓库内匿名汇总可供独立复算。
+
 ## ICML 论文与证据更新（2026-12-25）
 
 [Learn to Act, Act to Learn · 中英对照](paper/learn-to-act-20261225/README.md) · [中文正文](paper/learn-to-act-20261225/manuscript.zh.md) · [English manuscript](paper/learn-to-act-20261225/manuscript.en.md) · [实验矩阵](docs/icml-experiment-matrix-2026-12-25.md)
