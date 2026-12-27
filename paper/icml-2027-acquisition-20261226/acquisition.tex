@@ -1,0 +1,32 @@
+\section{When do records help with a new task?}
+\label{sec:acq}
+
+A record can predict a successful action perfectly and still save no time. In Mars B, for example, a record that coal can be obtained with a wooden pickaxe is accurate. An agent that starts empty-handed will succeed too.
+
+\paragraph{A controlled decision.}
+We assigned a new goal to a separate learner after training it on three other minerals. It had to choose equipment, move toward a visible target and interact. We supplied the chosen equipment at reset. Each of the four Mars worlds contributed 12 paired sequences balanced across coal, iron and diamond as the new goal. We checked all four directions before practice and after each of four batches of practice. Passing required four successes out of four. We measured steps spent on practice and checks through the first pass, capped at 72 even for failures (Appendix~\ref{app:acq}).
+
+\paragraph{What could a record save?}
+We first spent 32 steps testing the new mineral across all four equipment choices. We then held the trained policy fixed at the start of practice and varied access to these results. Preferring equipment that had worked at least twice without failure reduced mean steps from 39.33 to 24.67, a saving of 14.67 $[10.67,18.67]$. Passes before the first update rose from 12 to 32 of 48. Remembering a single success gave identical results. The saving fell short of the cost of collecting these records for one goal.
+
+\begin{table}[t]
+\centering\small
+\caption{\textbf{Which tasks received advice?} Each recipient was paired with 12 histories with all calls enabled. We group tasks after evaluation by how many equipment choices yielded the target mineral. Earlier counts pairs with lower capped time.}
+\label{tab:actionable}
+\begin{tabular}{lrrr}
+\toprule
+Successful choices & Pairs & Advised & Earlier\\
+\midrule
+All four & 96 & 92 & 0\\
+One of four & 480 & 40 & 20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What did exploration actually supply?}
+In a post hoc analysis we replaced these dedicated tests with advice from the native Mars histories in Table~\ref{tab:worlds}. We paired each trained learner with all 12 exploration histories from its world. Only a suggested equipment choice crossed between agents. We kept pairs without advice in the denominator and resampled histories and learners separately.
+
+Histories with all calls enabled saved 0.92 steps $[0.17,1.94]$ against no advice. The agent received advice in 96\% of pairs where equipment did not matter, but only 8\% where it did (Table~\ref{tab:actionable}). Across the 132 pairs with advice, the conditional saving was 4.00 steps (Equation~\ref{eq:advice}). All savings came from coal. The exploration policy often recorded a way to succeed precisely where the choice mattered least.
+
+\paragraph{Does useful advice improve future policies?}
+The fraction of learners that gathered usable equipment evidence increased from 6/48 before training to 48/48 after three minerals. Did reading earlier records in turn produce a better initializer? We varied record access during source training. With the same equipment evidence supplied at the new goal, both initializers took 24.67 steps on average, a paired saving of 0.00 $[-3.33,3.00]$. Most of the improvement across tasks was already present before the first practice update. Under common target evidence, ordinary pooled training also reached the criterion in 10.00 steps, ahead of first-order meta-learning at 24.67 (Table~\ref{tab:initialization}). The shared bearing response makes a good starting policy particularly valuable here.

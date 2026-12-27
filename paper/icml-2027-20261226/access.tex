@@ -1,0 +1,67 @@
+\section{What enables a mining observation?}
+\label{sec:access}
+
+\paragraph{A repeatable contrast.}
+For each of stone, coal, iron and diamond, the agent must first interact without a pickaxe and obtain none of the mineral. It must then obtain the mineral in two distinct lives, carrying a single type of pickaxe, the same type each time. A mineral counts once per stream, so each branch can add at most four contrasts per stream. We exclude actions during sleep, deaths, moves, turns, full inventory for the target and sites where the agent previously observed itself placing stone in that life. The measure comes from inventory changes regardless of the source of the action. It records a repeated contrast in experience. Tool necessity would require controlling the inventory.
+
+\paragraph{Paired continuations.}
+Each stream starts with an empty library. After 1,260 steps we start a fresh life, copy all experience into five branches and give each 3,360 further steps. Common history may provide part of a contrast. We exclude contrasts already complete at the split. Within a stream, branches share map and policy seeds by life index. Death can change how many maps a branch sees. We resample entire paired streams 20,000 times and give individual 95\% percentile intervals unless specified. All crafting studies are diagnostics. The successive designs and streams remain separate.
+
+\paragraph{What turning off a call means.}
+We hide the relevant qualified rules during action ranking. The agent continues to collect observations, develop candidates and check them. A hidden manufacturing or placement action can reenter ordinary competition as a primitive attempt. Direct probes remain available. Movement skills stay active. This changes how the agent chooses among actions it could already execute.
+
+\subsection{Which family matters?}
+
+An initial exploratory study found 19 new contrasts with all technology calls available and five with them disabled across 24 paired streams. We took 40 fresh streams and independently enabled gathering calls and preparation calls (manufacturing and placement). A fifth branch, \emph{retry}, disabled technology calls but assigned score $.32$ to eligible manufacturing and placement attempts that had succeeded before, ignoring the learned applicability rule.
+
+\begin{table}[t]
+\caption{New contrasts by mineral. Rows within each block share the same starting histories. Strict counts require both successful lives after branching. Iron and diamond contributed zero throughout.}
+\label{tab:coverage}
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Calls or rule & Stone & Coal & Total & Strict\\
+\midrule
+\multicolumn{5}{l}{\emph{Family intervention, 40 streams}}\\
+Off & 5 & 2 & 7 & 1\\
+Preparation & 11 & 3 & 14 & 5\\
+Gathering & 21 & 6 & 27 & 21\\
+All & 21 & 11 & 32 & 24\\
+Retry & 9 & 2 & 11 & 4\\
+\midrule
+\multicolumn{5}{l}{\emph{Wood intervention, 32 fresh streams}}\\
+Off & 6 & 1 & 7 & 3\\
+All except wood & 5 & 3 & 8 & 2\\
+Wood alone & 18 & 7 & 25 & 16\\
+All & 20 & 10 & 30 & 22\\
+Material memory & 25 & 22 & 47 & 46\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{effects.pdf}
+\caption{\textbf{Changing the action menu after a common history.} Points are mean paired differences in the number of new mining contrasts per stream, first policy minus second. Lines are individual 95\% intervals. (a) Gathering increases coverage both alone and with preparation available. (b) A follow-up separates gathering wood from all other technology calls. The final row compares the library with a direct memory rule. The two panels use independent streams.}
+\label{fig:effects}
+\end{figure*}
+
+The primary comparison was all calls versus off. With all calls, 24 of 40 streams yielded a total of 32 new contrasts. With calls off, six of 40 streams yielded seven (Table~\ref{tab:coverage}). Twenty streams gained, nineteen tied and one lost. The increase was $0.625$ per stream $[0.400,0.875]$. Requiring both successes after branching gave 24 versus one. The agent visited slightly fewer distinct sites with all calls (80,693 versus 81,789, summed over lives).
+
+Allowing gathering alone added $0.500$ contrasts per stream $[0.275,0.725]$ relative to off. Adding gathering when preparation was already available yielded $0.450$ $[0.175,0.725]$. The corresponding increments for preparation were $0.175$ $[-0.050,0.400]$ and $0.125$ $[-0.075,0.325]$. The interaction was $-0.050$ $[-0.350,0.250]$. Retry yielded 11 contrasts, four more than off and 21 fewer than all calls.
+
+\paragraph{Where to intervene next.}
+Of the 32 contrasts completed with all calls, the final extraction was an ordinary probe in 17 and a gathering check in 15. A manufacturing call had produced the pickaxe in 24 of those lives. Yet in the gathering-only branch, 1,078 of 1,189 calls gathered wood. The remaining 111 gathered stone. These traces suggested an upstream explanation that the family comparison could not resolve.
+
+\subsection{Separating wood from everything else}
+
+In a follow-up on 32 new streams, we crossed availability of the wood-gathering rule with availability of every other technology rule. These are new streams because the hypothesis arose from examining the first batch. The agent still had the ordinary interaction primitive for trees in all branches.
+
+With other technology calls enabled, adding wood gathering increased the total from eight to 30 contrasts, a gain of $0.688$ per stream $[0.469,0.906]$. With the others disabled, it increased the total from seven to 25, a gain of $0.563$ $[0.344,0.781]$. Adding all other calls to wood alone contributed $0.156$ $[-0.094,0.406]$. The interaction was $0.125$ $[-0.188,0.438]$ (Figure~\ref{fig:effects}). A change in how the agent collects a different resource can thus affect what it observes at a mineral deposit.
+
+\paragraph{Can a simpler rule do as well?}
+The fifth branch used \emph{material memory}. For every successful direct interaction that produced a technical resource, the agent remembered the facing material and the resource. It assigned score $.32$ to an already eligible direct probe if that material had yielded a resource with room left in inventory. The bonus uses neither the tool nor the station at the earlier success. This branch disables all technology calls and keeps ordinary practice and checks.
+
+Material memory obtained 47 contrasts across 30 streams. It beat the full library by $0.531$ per stream $[0.250,0.813]$ and visited 45,958 distinct sites compared with 64,811 for the full library. Both policies had 107,520 continuation steps. Memory spent 12,207 of these on probes and 20,208 on named attempts, compared with 7,015 and 5,158 for all calls. This rule changes where the budget goes. It gives an agent a reason to repeat productive actions without first estimating their downstream value.
+
+A post hoc check counted every mineral and tool condition observed at least once, including failures, across the entire stream. Memory covered 239 of the 512 stream--condition pairs and the full library covered 219. The paired gain was $0.625$ conditions per stream $[0.250,1.031]$. This follow-up measures coverage only. The next section uses the earlier family experiment to test prediction.

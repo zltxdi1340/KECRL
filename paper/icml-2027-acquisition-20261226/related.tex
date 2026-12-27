@@ -1,0 +1,13 @@
+\section{Related work}
+
+\paragraph{What makes a skill useful?}
+Options formalize temporally extended actions \citep{sutton1999}. Intrinsically motivated skill collections already address the choice between exploration and skill learning \citep{metzen2013}. Goal exploration and learning progress can direct practice without a fixed curriculum \citep{colas2019,forestier2022}. Deep Skill Graphs interleave discovery with planning for greater coverage, and their successors prioritize edges for practice \citep{bagaria2021,bagaria2025}. \citet{li2024} distinguish the benefits of temporal abstraction for exploration and for learning from existing data. In our crafting experiment the action duration stays fixed. We measure which earlier decisions enable later observations.
+
+\paragraph{Learning where actions work.}
+Affordance models restrict action choices and simplify transition learning \citep{khetarpal2020}. DECKARD tests a proposed graph of subgoals against Minecraft experience \citep{nottingham2023}, while Voyager retrieves executable programs to support further exploration \citep{wang2024}. Our interventions separate calls that set up a test from those that carry it out. Planning what to practice can target future task success \citep{kumar2024} or the reward of plans achievable within a budget \citep{vats2026}. Our movement controller values access to unresolved local observations in the absence of a task distribution.
+
+\paragraph{What makes experience useful?}
+Counts, anticipated novelty and predictive progress induce different exploration policies \citep{bellemare2016,sekar2020,kim2020}. Reward-free exploration can support planning for subsequent rewards \citep{jin2020}. Active model estimation directly targets transition accuracy \citep{tarbouriech2020}, and causal curiosity seeks experiments that distinguish latent factors \citep{sontakke2021}. Recent work evaluates exploration by how well experience supports predictive generalization or transfers through world models \citep{malagon2026,keller2026}. We vary the action menu during collection and the recorded fields used for prediction independently. This separates a change in data from a change in how those data are read.
+
+\paragraph{Reusing a policy across goals.}
+Gradient-based meta-learning optimizes an initialization for adaptation \citep{finn2017,nichol2018}. Work on few-shot classification asks how much performance comes from representations learned before adaptation \citep{raghu2020}. We measure performance before the first update and after a fixed practice budget. Our experiments also vary the information available for choosing equipment independently of the policy parameters.

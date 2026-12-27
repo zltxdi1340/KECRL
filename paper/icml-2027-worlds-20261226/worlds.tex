@@ -1,0 +1,30 @@
+\section{What changes when the rules change?}
+\label{sec:worlds}
+
+Suppose the rock sometimes yields stone without a tool. A failure followed by two successes could then occur even if the pickaxe has no effect. We therefore measure which conditions the agent actually tests, counting failures alongside successes, and ask how well their outcomes can be predicted.
+
+\begin{table*}[t]
+\caption{\textbf{Native actions under five sets of conditions.} Each row uses 12 paired streams. Coverage counts the mineral--tool combinations observed at least once, out of 192 stream--condition pairs. Loss is the mean Brier score on 768 independent one-step tests per row, shared by all five branches. Off masks technology calls, all enables them, and memory promotes direct probes of previously productive materials. The last column reports all minus off with individual 95\% paired intervals. Negative values favor all.}
+\label{tab:worlds}
+\centering\small
+\begin{tabular}{lrrr@{\hspace{16pt}}rrr@{\hspace{16pt}}r}
+\toprule
+& \multicolumn{3}{c}{Coverage} & \multicolumn{3}{c}{Prediction loss} & Paired loss difference\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+World & Off & All & Memory & Off & All & Memory & All minus off\\
+\midrule
+\inputrows{native_table}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Design.}
+We examined four previously studied Mars configurations (Table~\ref{tab:worlds}). Relative to the default, configurations B through D change resource yields, recipes, terrain or creature behavior. We also ran a separate replication in the closely related Crafter simulator \citep{hafner2022}. Each stream starts with an empty library. We use the five branches and budgets of the wood experiment. Some worlds allow walking into water, so we use native actions throughout, removing both paddle strokes and the propulsion family even in the default world. Each branch faces the test in Section~\ref{sec:readout} under its own world's rules. Appendix~\ref{app:worlds} gives the configuration identifiers and all five branches.
+
+\paragraph{One statistic can mean different things.}
+In Mars B, stone and coal were obtained in all 48 empty-handed tests each. All five branches recorded zero repeatable mining contrasts, even though the full library covered 54 conditions. In Mars C, the full library produced six contrasts, including two for stone. Yet in independent tests on stone, 24 of 48 trials without a pickaxe yielded stone, as did 18 of 48 with a wooden pickaxe. Here the two successes can follow a failed attempt simply because the rock has a random yield. The observations establish that the agent experienced the sequence. Table~\ref{tab:yields} reports the controlled yields for each tool condition.
+
+\paragraph{How much did the library help?}
+Under native default rules, material memory covered 94 conditions versus 79 for the full library and reduced loss by $.0180$ $[.0079,.0285]$. In Mars D, both all and off covered only two conditions with a pickaxe across the 12 streams. Their total coverage matched, and the loss difference was below $.0001$ in magnitude. These agents rarely reached a condition in which the tool could change the outcome.
+
+In Crafter, all calls yielded 12 contrasts versus one with all calls except wood and one with calls off. Enabling wood alone yielded nine. The paired loss difference for all against all except wood was $-.0114$ $[-.0165,-.0066]$. Material memory yielded 20 contrasts. Its mean loss was lower than that of all calls in each of the five settings. Only in default Mars did the individual interval for this loss difference exclude zero. These comparisons use 12 streams each and share a design, so we report the estimates separately.

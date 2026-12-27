@@ -1,0 +1,84 @@
+\documentclass{article}
+\usepackage{microtype,graphicx,booktabs,hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage{icml2027}
+\usepackage{amsmath,amssymb}
+\icmltitlerunning{How Skill Reuse Changes the Evidence Agents Gather}
+\makeatletter
+\newcommand{\inputrows}[1]{\@@input #1.tex }
+\makeatother
+\begin{document}
+\twocolumn[
+\icmltitle{How Skill Reuse Changes the Evidence Agents Gather}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous Author}{anon.email@domain.com}
+\icmlkeywords{autonomous exploration, skill reuse, active model learning, embodied agents}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+\begin{abstract}
+An agent can learn something about stone by cutting a tree whose yield it has already observed.
+We study exploration before a downstream task is assigned by copying an agent's history and varying which skills it can call while keeping primitive actions available.
+In 40 paired streams under the default rules of Mars, enabling technology calls increased mining contrasts from 7 to 32 and reduced a tool-aware predictor's Brier loss from 0.168 to 0.155.
+Each contrast required failure without a pickaxe followed by success with one in two different lives.
+In 32 new streams, wood gathering alone yielded 25 contrasts, all calls yielded 30, and prioritizing previously productive materials yielded 47.
+We recovered the benefit of wood gathering in Crafter, but two of four Mars rule sets yielded no contrasts in any branch, including one where stone and coal were always obtainable without tools.
+\end{abstract}
+
+\section{Introduction}
+
+Two agents face the same tree. Each has one piece of wood. They have taken identical actions and seen identical outcomes for 1,305 steps. At the next step, one cuts the tree and the other tries to place a furnace. Neither has been asked to mine. What will each find out about stone?
+
+This decision comes from a pair of recorded trajectories. We copied a single history and changed whether the agent could call a wood-gathering skill it had learned earlier. Both could still cut trees. The agent that called the skill built a workbench three steps later, made a wooden pickaxe and obtained stone. The other agent also obtained stone, even sooner. Only the first reproduced the result in another life.
+
+A new life clears inventory and preserves experience. An agent can retain a record of what happens when it cuts a tree and still need fresh wood to try something else. That distinction motivates our question. \emph{Before any downstream task is specified, how does reusing a skill change the observations an agent collects and the predictions those observations support?}
+
+Prior work has shown how to interleave skill discovery and exploration \citep{bagaria2021}, how to plan practice for future tasks \citep{kumar2024}, and how to reuse programs in open worlds \citep{wang2024}. A count of sites visited or resources acquired misses a distinction central to this question. Two agents can visit the same rock and test it under different conditions.
+
+We study these decisions in the survival games Mars and Crafter. First, we copy a shared interaction history and vary the set of skills that the agent may call. The primitive actions remain available. Second, we fit two simple predictors to the records in our initial prediction study. One keeps track of the tool the agent held during each interaction. The other ignores it. This design lets us locate a difference in prediction error at the level of a particular mineral, tool and stream of experience.
+
+Our experiments yield three findings.
+\begin{itemize}
+\item \textbf{Earlier actions can control access to later evidence.} A family-level experiment pointed to gathering. A follow-up traced much of that effect to wood gathering. We recover this pattern in Crafter.
+\item \textbf{Remembering past yields can suffice.} Giving priority to materials that had yielded resources produced more contrasts than the full technology library in the default world, even as spatial coverage fell.
+\item \textbf{Coverage and prediction answer different questions.} Most of the gain on the default-rule test came from mineral--tool conditions reached by only one branch. Changing the rules exposed a failure of the contrast count when a mineral could be obtained without tools.
+\end{itemize}
+
+A separate movement study examines what changes when the agent also pays to learn the skill from scratch.
+
+\input{design}
+\input{access}
+\input{readout}
+\input{worlds}
+\input{movement}
+\input{related}
+
+\section{Discussion}
+
+\paragraph{Two reasons to repeat an action.}
+Another strike at a rock can sharpen a prediction about rock. Another cut at a tree can change the tool in hand when the agent reaches that rock. The latter benefit depends on the distribution of future tests. A general design question is how to recognize productive repetitions before the agent knows the chain of resources they support.
+
+\paragraph{Which part of past experience helps?}
+The initial 24-stream diagnostic also tested whether retaining past lives' context counts in Equation~\ref{eq:attempt} sped up acquisition. We fixed the 115 stream--goal pairs with no successful candidate at the split. Masking those counts kept action totals and successes intact. Retention reduced attempts with unmet prerequisites from 8,020 to 3,345. Yet only six goals qualified in each branch. Time to first qualification, capped at 3,360 steps and averaged first within streams, showed estimated savings of $-5.34$ steps (97.5\% interval $[-56.90,40.21]$). With 109 unfinished targets per branch, the timing comparison has little resolution. The experiment varied counts, leaving open how an explicit model of prerequisites would affect learning.
+
+\paragraph{Scope.}
+The controller ranks local actions using hand-designed scores, semantic labels and a fixed survival routine. The experiment measures the consequences of these choices. Establishing that an agent gathers resources in order to resolve a particular uncertainty would require manipulating that uncertainty and observing its decisions. Our tests give equal weight to conditions that vary widely in frequency during play. The intervention also changes which candidates reach qualification, leaving the contribution of qualification itself unresolved.
+
+\section{Conclusion}
+
+In the wood experiment the first action to change in every pair concerned a tree. We measured the consequences at a rock. Calling a wood-gathering skill changed which tools the agent later held, and even a simple memory of past yields helped it revisit productive materials. When the rules changed, the same mining sequence sometimes arose without any requirement for a tool. Recording the tested conditions and evaluating predictions separately lets us distinguish access to evidence from a claim about what that evidence establishes.
+
+\section*{AI Disclosure Statement}
+OpenAI Codex assisted with hypothesis development, literature synthesis, design and implementation of the branching studies, the native Mars and Crafter comparisons and the tool panels, analysis, figure generation and substantial manuscript drafting. Checks included regression tests, seeded simulator replays, independent reconstruction of mining events from inventory changes and recomputation of paired estimates from exported counts. The simulator, control policies, predictors and scoring functions do not query a language model.
+
+\section*{Impact Statement}
+This study examines autonomous data collection in simulated environments. It illustrates how a seemingly uninformative action can lead an agent into states with new capabilities and risks. The shared care routine and the safety of simulated retries do not establish safe exploration in physical settings. Deployments would need separate constraints on permissible actions, resource consumption and human oversight.
+
+\bibliography{references}
+\bibliographystyle{icml2027}
+\clearpage
+\input{appendix}
+\end{document}

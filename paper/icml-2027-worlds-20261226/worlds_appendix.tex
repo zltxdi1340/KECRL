@@ -1,0 +1,66 @@
+\section{Native action comparisons}
+\label{app:worlds}
+
+\paragraph{Rule sets.}
+We held the controller fixed across the four configurations used in an earlier Mars investigation. In row order, these are \texttt{default}, B (\texttt{world\_npc\_ach}), C (\texttt{world\_terr\_ach}) and D (\texttt{world\_terr\_npc\_ach}). We chose this set before running the comparison. It was familiar from prior development. A workbench costs two wood in the default world, four coal in B, four stone in C and two wood in D. In C a tree yields coal and stone can yield wood. In D a wooden pickaxe also requires a furnace nearby. The intervention on gathering wood follows the item gained, wherever it comes from. Because several rules change together, only the within-world branch comparisons isolate an intervention.
+
+\paragraph{Evaluation.}
+The natural history determines a separate probability for each mineral and pickaxe condition. Success means an increase in the corresponding mineral. Obtaining wood from a rock counts as zero for stone. The four independent test outcomes can differ within a cell. We compute the average of four squared errors against the actual outcomes, retaining the prior prediction $1/2$ when there were no eligible observations. Each branch uses the same test labels in the same stream. We pool no data across worlds. One stream in B made no named technology attempts after branching in any of its five continuations. The original analysis assumed an attempt counter was present. A separate audit reconstructed all commands and verified the absent counts before reporting zeros. All streams were retained.
+
+\paragraph{Separate replication.}
+We added native Crafter 1.8.3 after seeing coverage counts for Mars. It shares many of the default crafting dependencies. Each stream again starts from scratch. This comparison tests the same decision rule in a related simulator. It does not measure transfer of a library to a new world.
+
+\paragraph{Seeds.}
+For zero-based stream $i$ within a world, let $q=4i+r$ for the four Mars worlds indexed by $r=0,1,2,3$, and $q=i$ for Crafter. With phase $s$ and life $j$ defined in Table~\ref{tab:seeds}, put $d=10000q+5000s+j$. The world, controller and policy seeds are respectively $2146100000+d$, $460100000+10000q$ and $470100000+d$ for Mars, and $2145630000+d$, $480100000+10000q$ and $490100000+d$ for Crafter. Each test map uses seed $2144000000+10000(u+q)+k$, where $u=280$ for Mars and $u=329$ for Crafter, with $k$ indexing the 64 tests as in the family study. Each world contributes 216,720 natural steps and 768 test steps, excluding a 2,520-step preflight and 64 test checks. We use CPU workers with one numerical thread each, at most 16 for Mars and 12 for Crafter.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Controlled yields. Each entry lists the number of tests out of 48 in which the indicated mineral increased, in the order no pickaxe / wooden / stone / iron. In B the first two minerals are obtainable without tools. In C and D stone has a random yield.}
+\label{tab:yields}
+\begin{tabular}{lllll}
+\toprule
+World & Stone & Coal & Iron & Diamond\\
+\midrule
+\inputrows{native_yields}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Interpreting the count.}
+The default-rule identity $e(n)=(n+2)^{-2}$ requires every eligible outcome in the cell to match the deterministic test label. In C and D, encounters with stone violate this condition. As a result, reaching a new cell need not lower the error of a finite-sample predictor. For a material that always yields its mineral, no valid empty-handed trial can supply the failure required by the contrast count. The coverage and prediction measures remain defined in both cases.
+
+\clearpage
+\subsection{Results by branch}
+Table~\ref{tab:worldrows} distinguishes the number of opportunities reached with a pickaxe from the number of calls made. For example, in Mars D, the full branch made 42 wood-gathering calls across 12 streams but recorded just two distinct stream--condition pairs with a pickaxe. Crafter yielded 24 such pairs with the full library and 12 when only wood calls were removed.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Totals across 12 streams per world. Held counts covered conditions with a single pickaxe type. Calls are post-split technology calls. Wood calls count only the subset for gathering wood. Contrasts exclude those complete at the split. We show individual 95\% paired bootstrap intervals for the coverage change per stream against off, using 20,000 draws.}
+\label{tab:worldrows}
+\begin{tabular}{llrrrrrrr}
+\toprule
+World & Branch & Covered & Held & Calls & Wood calls & Contrasts & Loss & Coverage change vs.\ off\\
+\midrule
+\inputrows{native_detail}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Paired differences in mean Brier loss with individual 95\% intervals. Other permits all calls except wood. Wood only and off both disable every other technology call. The final comparison pits material memory against all calls. Negative entries favor the first branch.}
+\label{tab:gaps}
+\begin{tabular}{lrrr}
+\toprule
+World & All minus other & Wood only minus off & Memory minus all\\
+\midrule
+\inputrows{native_gaps}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Which comparisons repeat?}
+In Crafter the interval for the effect of enabling wood alongside other calls lies below zero. The same interval in native default Mars includes zero. In both experiments, removing the other calls as well changes the menu against which the wood call competes. Table~\ref{tab:gaps} reports the wood comparison under each menu. A smaller number of calls can arise from fewer qualified rules, fewer applicable states or a different ranking when a rule applies.
+
+\paragraph{Runtime and reproducibility.}
+For the native Mars comparison, collection through the initial audit interruption took 382 seconds, including preflight. The corrected audit and controlled tests took a further 247 seconds. A full replay took 842 seconds. The Crafter run took 256 seconds. We reproduced the Crafter trajectories and, after an interruption, replayed the test panel separately. All reconstructed trajectories and evaluation records matched. The supplement contains per-stream counts and the positive test counts in each cell, sufficient to recover the estimates and individual intervals.

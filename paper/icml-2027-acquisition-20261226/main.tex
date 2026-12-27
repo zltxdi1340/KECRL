@@ -1,0 +1,83 @@
+\documentclass{article}
+\usepackage{microtype,graphicx,booktabs,hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage{icml2027}
+\usepackage{amsmath,amssymb}
+\icmltitlerunning{When Does Skill Reuse Yield Evidence for Future Tasks?}
+\makeatletter
+\newcommand{\inputrows}[1]{\@@input #1.tex }
+\makeatother
+\begin{document}
+\twocolumn[
+\icmltitle{When Does Skill Reuse Yield Evidence for Future Tasks?}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous Author}{anon.email@domain.com}
+\icmlkeywords{autonomous exploration, skill reuse, active model learning, transfer learning}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+\begin{abstract}
+Reusing a skill during exploration can change what evidence an agent gathers for future tasks.
+We copied exploration histories and varied which skills the agent could call while preserving all primitive actions.
+Across 40 paired streams in Mars, enabling technology skills reduced prediction loss from 0.168 to 0.155 and increased the number of observed mining contrasts from 7 to 32.
+Each contrast required failure without a tool followed by success with one in two different lives.
+In a post hoc test across four Mars worlds, we used records from new exploration runs to suggest equipment to a separate learner facing a new task.
+Histories with all calls enabled supplied advice in 92 of 96 pairs where every choice worked, but only 40 of 480 pairs where just one choice worked.
+This mismatch limited the average saving to 0.92 steps per task.
+\end{abstract}
+
+\section{Introduction}
+
+Two agents face the same tree. Each has one piece of wood. They have taken identical actions and seen identical outcomes for 1,305 steps. At the next step, one cuts the tree and the other tries to place a furnace. Neither has been asked to mine. What will each find out about stone?
+
+This decision comes from a pair of recorded trajectories. We copied a single history and changed whether the agent could call a wood-gathering skill it had learned earlier. Both could still cut trees. The agent that called the skill built a workbench three steps later, made a wooden pickaxe and obtained stone. The other agent also obtained stone, even sooner. Only the first reproduced the result in another life.
+
+A new life clears inventory and preserves experience. An agent can retain a record of what happens when it cuts a tree and still need fresh wood to try something else. That distinction motivates our question. \emph{How does the ability to reuse a skill shape the evidence an agent collects, and when does that evidence help with a task assigned later?}
+
+Prior work has shown how to interleave skill discovery and exploration \citep{bagaria2021}, how to plan practice for future tasks \citep{kumar2024}, and how to reuse programs in open worlds \citep{wang2024}. A count of sites visited or resources acquired misses a distinction central to this question. Two agents can visit the same rock and test it under different conditions.
+
+We study these decisions in the survival games Mars and Crafter. We first intervene on the skills an agent can call during exploration. Next we ask how much the resulting observations improve predictions on common test cases. Finally, we pass records of successful interactions to a separate learner facing a new goal. We vary which evidence it can read while holding its initial policy fixed.
+
+Three findings connect these experiments.
+\begin{itemize}
+\item \textbf{A skill can change what the agent tests elsewhere.} Across 32 pairs the first action to change when we disabled calls to the wood-gathering skill always concerned a tree. The downstream observations that changed concerned minerals.
+\item \textbf{A simple memory can recover these observations.} Prioritizing materials that had yielded resources produced more repeated mining contrasts than the full technology library under default rules. Changing the rules revealed that the same sequence of observations could also arise from random yields.
+\item \textbf{The usefulness of a record depends on the decision.} Across four Mars worlds, most equipment suggestions derived from exploration concerned cases where every choice worked. A controlled study separates the benefit of reading a record from the cost of obtaining it.
+\end{itemize}
+
+\input{design}
+\input{access}
+\input{readout}
+\input{worlds}
+\input{acquisition}
+\input{related}
+
+\section{Discussion}
+
+\paragraph{What should an agent repeat?}
+Cutting a tree again can put a tool in the agent's hand at a rock. The benefit depends on which alternatives it could have tried and whether those alternatives would have worked. The cost also depends on when we start counting. In a separate movement study, removing a skill after practice stranded agents in water. Paying for practice from the start showed no clear prediction benefit over basic actions (Appendix~\ref{sec:movement}).
+
+\paragraph{Which part of past experience helps?}
+The initial 24-stream diagnostic also tested whether retaining past lives' context counts in Equation~\ref{eq:attempt} sped up acquisition. We fixed the 115 stream--goal pairs with no successful candidate at the split. Masking those counts kept action totals and successes intact. Retention reduced attempts with unmet prerequisites from 8,020 to 3,345. Yet only six goals qualified in each branch. Time to first qualification, capped at 3,360 steps and averaged first within streams, showed estimated savings of $-5.34$ steps (97.5\% interval $[-56.90,40.21]$). With 109 unfinished targets per branch, the timing comparison has little resolution. Section~\ref{sec:acq} instead intervenes directly on the choice of equipment.
+
+\paragraph{Scope.}
+The controller ranks local actions using hand-designed scores, semantic labels and a fixed survival routine. The experiment measures the consequences of these choices. Establishing that an agent gathers resources in order to resolve a particular uncertainty would require manipulating that uncertainty and observing its decisions. Our tests give equal weight to conditions that vary widely in frequency during play. The intervention also changes which candidates reach qualification, leaving the contribution of qualification itself unresolved.
+
+\section{Conclusion}
+
+Reusing a skill changed which conditions agents encountered and what they could predict. The records that improved a later decision were much rarer. In two worlds exploration supplied abundant advice on a choice that had no effect on the outcome. Evaluating an exploration policy on future choices exposes this mismatch between what an agent can readily observe and what it will need to decide.
+
+\section*{AI Disclosure Statement}
+OpenAI Codex assisted with hypothesis development, literature synthesis, design and implementation of the branching studies, the native Mars and Crafter comparisons and the tool panels, controlled learning experiments, transfer analysis, figure generation and substantial manuscript drafting. Checks included regression tests, seeded simulator replays, independent reconstruction of mining events from inventory changes and recomputation of paired estimates from exported counts. The simulator, control policies, predictors and scoring functions do not query a language model.
+
+\section*{Impact Statement}
+This study examines autonomous data collection in simulated environments. It illustrates how a seemingly uninformative action can lead an agent into states with new capabilities and risks. The shared care routine and the safety of simulated retries do not establish safe exploration in physical settings. Deployments would need separate constraints on permissible actions, resource consumption and human oversight.
+
+\bibliography{references}
+\bibliographystyle{icml2027}
+\clearpage
+\input{appendix}
+\end{document}

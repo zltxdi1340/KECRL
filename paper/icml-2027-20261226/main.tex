@@ -1,0 +1,78 @@
+\documentclass{article}
+\usepackage{microtype,graphicx,booktabs,hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage{icml2027}
+\usepackage{amsmath,amssymb}
+\icmltitlerunning{How Skill Reuse Changes the Evidence Agents Gather}
+\begin{document}
+\twocolumn[
+\icmltitle{How Skill Reuse Changes the Evidence Agents Gather}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous Author}{anon.email@domain.com}
+\icmlkeywords{autonomous exploration, skill reuse, active model learning, embodied agents}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+\begin{abstract}
+An exploring agent can repeat a familiar action to make a new observation possible.
+We test this idea in the survival game Mars by copying an agent's history and varying which learned skills it can reuse.
+Across 40 paired streams, reuse increased repeatable mining contrasts from 7 to 32, each requiring failure without a pickaxe and success with one in two different lives.
+On a balanced test of mineral and tool combinations, reuse reduced a tool-aware predictor's Brier loss from 0.168 to 0.155, with 84\% of the gain coming from conditions observed by only one branch.
+In 32 fresh streams, reusing wood gathering alone produced 25 contrasts, compared with 8 for all other technology calls together and 30 for the full library.
+A simple rule that prioritized previously productive materials obtained 47 contrasts while visiting fewer sites, showing how the decision to revisit a familiar resource shapes the evidence an agent gathers.
+\end{abstract}
+
+\section{Introduction}
+
+An agent strikes a rock and gets nothing. Later it strikes another rock with a wooden pickaxe and obtains stone. It repeats the observation in a new world. Which skill should receive credit for this evidence?
+
+A natural answer is mining. A second is making the pickaxe. Both overlook a decision made earlier, perhaps well before the agent saw either rock. An agent that passes a familiar tree may decide that chopping it again would teach it little. Without the wood, however, it may never get to test the pickaxe. Even a well understood action can make a new experiment possible.
+
+This problem arises whenever an agent collects experience before it knows its downstream task. It must decide when to probe an unfamiliar outcome, when to practice a skill and when to repeat an action whose immediate outcome it already knows. A skill library can change these decisions. Prior work has shown how to interleave skill discovery and exploration \citep{bagaria2021}, how to plan practice for future tasks \citep{kumar2024}, and how to reuse programs in open worlds \citep{wang2024}. Measuring distance traveled, items obtained or skills learned leaves a further question open. Which observations become available, and can a learner use them?
+
+We study this question with two interventions. First, we copy a shared interaction history and vary the set of skills that the agent may call. The primitive actions remain available. Second, we fit two simple predictors to each resulting record. One keeps track of the tool the agent held during each interaction. The other ignores it. This design lets us locate a difference in prediction error at the level of a particular mineral, tool and stream of experience.
+
+Our experiments yield three findings.
+\begin{itemize}
+\item \textbf{Earlier actions can control access to later evidence.} A family-level experiment pointed to gathering. A new intervention traced much of that effect to wood gathering, even when all other technology calls were disabled.
+\item \textbf{A simple memory rule outperforms the library on coverage of mining contrasts.} Giving priority to direct probes of materials that had yielded resources increased the number of contrasts even as spatial coverage fell.
+\item \textbf{The predictive value of extra observations depends on their representation.} Most of the gain on a controlled test came from mineral--tool conditions reached by only one branch. Pooling tools made predictions worse for interactions without a pickaxe.
+\end{itemize}
+
+A separate movement experiment asks whether the original investment in learning a skill pays off. Once practice has carried an agent into water, keeping the ability to paddle can be valuable. From the riverbank, the agent may have other ways to answer its questions. We find a large difference between these comparisons.
+
+\input{design}
+\input{access}
+\input{readout}
+\input{movement}
+\input{related}
+
+\section{Discussion}
+
+\paragraph{Two reasons to repeat an action.}
+Another strike at a rock can sharpen a prediction about rock. Another cut at a tree can change the tool in hand when the agent reaches that rock. The latter benefit depends on the distribution of future tests. A general design question is how to recognize productive repetitions before the agent knows the chain of resources they support.
+
+\paragraph{Which part of past experience helps?}
+The initial 24-stream diagnostic also tested whether retaining past lives' context counts in Equation~\ref{eq:attempt} sped up acquisition. We fixed the 115 stream--goal pairs with no successful candidate at the split. Masking those counts kept action totals and successes intact. Retention reduced attempts with unmet prerequisites from 8,020 to 3,345. Yet only six goals qualified in each branch. Time to first qualification, capped at 3,360 steps and averaged first within streams, showed estimated savings of $-5.34$ steps (97.5\% interval $[-56.90,40.21]$). With 109 unfinished targets per branch, the timing comparison has little resolution. The experiment varied counts, leaving open how an explicit model of prerequisites would affect learning.
+
+\paragraph{Scope.}
+The simulator provides semantic labels, named actions and a common survival policy. Its default mining responses were deterministic in our tests. Test maps vary layout under the same rules. Unseen combinations retain a prior, and the test places substantial mass on conditions rarely encountered in play. The simple memory rule may fare differently where past yields cease to predict future opportunities. Its high concentration on familiar sites is a real cost for objectives that require spatial coverage. The interventions change entire continuations, including which candidates reach qualification. They identify the effect of offering particular calls under this controller, leaving the role of qualification itself unresolved.
+
+\section{Conclusion}
+
+In Mars, reusing the ability to gather wood changed which mineral responses an agent could observe. A direct rule for revisiting productive materials did even better on this measure. In the separate prediction test, the benefit of enabling the library depended on retaining the tool that made the outcome possible. These findings suggest evaluating exploration by recording the conditions an agent can test, alongside the ground it covers and the cost of acquiring the necessary skills.
+
+\section*{AI Disclosure Statement}
+OpenAI Codex assisted with hypothesis development, literature synthesis, design and implementation of the two new branching studies and the tool panel, analysis, figure generation and substantial manuscript drafting. Checks included regression tests, seeded simulator replays, independent reconstruction of mining events from inventory changes and recomputation of paired estimates from exported counts. The simulator, control policies, predictors and scoring functions do not query a language model.
+
+\section*{Impact Statement}
+This study examines autonomous data collection in simulated environments. It illustrates how a seemingly uninformative action can lead an agent into states with new capabilities and risks. The shared care routine and the safety of simulated retries do not establish safe exploration in physical settings. Deployments would need separate constraints on permissible actions, resource consumption and human oversight.
+
+\bibliography{references}
+\bibliographystyle{icml2027}
+\clearpage
+\input{appendix}
+\end{document}

@@ -1,0 +1,37 @@
+\section{Separating evidence from execution}
+\label{sec:design}
+
+Consider a stream of maps that share dynamics. A life ends at death or after 420 primitive steps. Each new life starts with fresh inventory and a fresh map. The agent retains records of actions and outcomes and a growing library of executable skills. It receives no task reward. Failed actions, care, orientation, waiting, practice, checks and calls all consume the same budget.
+
+Two records describe a single interaction. An \emph{outcome record} stores the observable context, action and resulting change. A \emph{skill record} stores a controller and the conditions under which it has reproduced a requested change. An attempt to make a pickaxe, for instance, may consume wood and add a tool. This is evidence about a transition. To call the controller again as a skill the agent must also reproduce that change under separate checks. Conversely, a call can enable a later observation even if a different controller executes the final action.
+
+\subsection{Three comparisons}
+
+Let $H$ be a shared history, $U$ a sequence of map and policy seeds, and $\tau_b(H,U)$ the continuation under a choice $b$ of which skill families are available for reuse. Let $R(H)$ be the set of response patterns already observed. Write
+\begin{equation}
+  C_b=|R(H\circ\tau_b)\setminus R(H)|,\qquad
+  \Delta_C=\mathbb E[C_{\rm all}-C_{\rm off}].
+  \label{eq:coverage}
+\end{equation}
+Holding $H$ fixed pairs agents that have already paid the same costs. The two continuations can differ in inventory, survival, new skills and future calls. Equation~\ref{eq:coverage} measures the combined effect of that change in policy.
+
+For a prediction rule $f$ fitted to the record of each branch, let $L_b(f)$ be its average squared probability error on a common test distribution. We use the binary Brier loss $(p-y)^2$ \citep{brier1950}. Define $\Delta_L(f)=\mathbb E[L_{\rm off}(f)-L_{\rm all}(f)]$, so positive values favor reuse. Measuring both $\Delta_C$ and $\Delta_L$ on the same histories lets us ask whether the extra observations actually change a prediction.
+
+A third comparison starts \emph{before} practice. An agent restricted to basic actions from the outset can spend its entire budget exploring other routes. We compare this policy with a policy that pays to learn and use skills, scoring predictions throughout the budget. We study this comparison in a separate movement experiment where the skill search takes multiple steps.
+
+\subsection{A test case in Mars}
+
+We begin with the default rules of Mars \citep{tang2024}, a survival environment derived from Crafter \citep{hafner2022}. Maps are $48\times48$. The agent sees its own cell, its four neighbors, nearby object labels, orientation and internal state. Item, action and station names are public. The agent receives no crafting recipes, tools or mining objectives. All conditions share a routine for basic needs and threats. The default-rule studies add two stroke primitives to the movement interface. Section~\ref{sec:worlds} compares four rule sets using native actions throughout. Mineral extraction and crafting use native actions.
+
+We implement the skill and evidence components of Knowledge-Evolving Continual Reinforcement Learning (KECRL) using finite program search and local counts. A skill program template generates task-specific learning specifications. Each specification binds a target change to a family of controllers and a criterion for success. The policy executes actions. A frozen candidate becomes a callable Module after passing separate checks. The initial controller uses five predefined families. Contact and propulsion search over short programs. Gathering, manufacturing and placement learn \emph{when} to execute a single primitive. A manufacturing skill still costs one step each time it runs. Any advantage of these three families must arise from action selection and subsequent experience, since a call saves no primitive steps on that action.
+
+\paragraph{Learning a rule.}
+On the first valid success, the agent freezes the action, consumed items, tools held, visible stations and, for placement or gathering, the material ahead. The rule requires the recorded inputs to be available. It can include incidental conditions. The agent checks the frozen rule in two distinct later lives. Each check must produce the target and the recorded changes in technical inventory. One failure retires the candidate. The checks test reproducibility of an action. They leave open which inputs were necessary.
+
+\paragraph{Choosing what to try.}
+Ordinary interactions can yield gathering candidates. Six manufacturing and three placement actions compete for practice. Let $n_c$ count valid trials in the same context, and $a,h$ count valid trials and successes for the named action across contexts. The score of a new attempt is
+\begin{equation}
+  .32\left(.6\frac{2}{2+n_c}+.4\frac{1+h}{2+a}\right)-.045 .
+  \label{eq:attempt}
+\end{equation}
+A context includes the action, inventory of resources and tools, visible stations and, for placement, the material ahead. The first term favors underexplored conditions. The second favors historically productive actions. An applicable registered rule scores $.32\cdot2/(2+n)$, where $n$ counts prior valid measurements of the relevant output in the current response context, which always includes the material ahead. A pending check scores 2. Care has priority. Otherwise the controller selects the highest positive score across these choices, direct probes, movement and movement practice, breaking ties at random. Appendix~\ref{app:policy} gives the remaining rules.

@@ -1,0 +1,39 @@
+\section{Does the original investment pay off?}
+\label{sec:movement}
+
+An agent can become dependent on a skill while learning it. Suppose it practices paddling from shore. A successful practice step can leave it surrounded by water. Removing the ability to paddle now tests how well it can get out. An agent that never practiced could still be exploring the bank. We test this distinction in a movement-only version with the two movement families, ordinary probes and the same care routine.
+
+\paragraph{Prospective evidence as a reason to practice.}
+For each blocked material the agent estimates the demand for observations that an arrival might reveal. It combines residual uncertainty at known sites with the mix of materials revealed by previous arrivals. It discounts locations adjacent to a known walkable alternative. The controller scores practice by estimated success probability times prospective access, less expected steps spent searching and checking, plus credit for observations during the first attempt. A call is valued only at its current site. Appendix~\ref{app:policy} specifies both rules.
+
+\paragraph{After a proposal.}
+In a paired diagnostic, 39 of 48 independent streams proposed a first call. Of these, 38 proposed paddling and 31 were surrounded by water. All 38 water entries leading to these proposals occurred during practice. We replayed identical prefixes until the first proposal and compared three continuations. All 39 had sufficient remaining budget for the entire window.
+
+\begin{table}[t]
+\caption{The 210 steps following the first proposed call. Entries are means over 39 matched streams. The error is measured on separate one-step maps at the end of the window.}
+\label{tab:move}
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Calls & Wait steps & New sites & Brier loss\\
+\midrule
+Available & 4.23 & 93.77 & .09954\\
+Skip first & 0.64 & 101.77 & .09696\\
+Disable thereafter & 142.82 & 23.90 & .12671\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Skipping the first proposed call was the primary diagnostic. In 37 streams the agent called a skill within two steps anyway. Its error minus that of immediate availability was $-.00258$ $[-.01057,.00493]$. In contrast, disabling all subsequent calls raised error by $.02717$ $[.01576,.03876]$ (Table~\ref{tab:move}). Long waits reflect the remaining menu and the controller's rule for declining low-scoring actions. They show how this controller depends on continued access.
+
+\paragraph{From the start.}
+We now include all 48 streams and charge 4,200 steps per policy. We score twenty local responses on separate maps at five equally spaced checkpoints and integrate the error by the normalized trapezoid rule. The basic policy uses the same probes from the start. The mean error areas were $.06605$ for basic actions, $.06902$ for practice with deployment disabled, and $.06754$ for unrestricted use. The three policies differ in where they go as well as how they spend their time. Keeping the sign convention of positive improvement, the paired means give
+\begin{align}
+\underbrace{L_{\rm basic}-L_{\rm full}}_{-.001486}
+={}&\underbrace{L_{\rm basic}-L_{\rm off}}_{-.002961}
++\underbrace{L_{\rm off}-L_{\rm full}}_{+.001475}.
+\end{align}
+The net interval was $[-.00411,.00119]$. Each policy obtained observations for an average of at least 19.69 of the 20 questions. The basic policy could sample almost the entire panel by other routes.
+
+\paragraph{Frozen comparison on independent streams.}
+A separate, internally frozen experiment compared 15 policies on 48 paired streams. The joint revision to probe and practice scoring reduced mean area from $.07481$ to $.06855$ against the earlier controller (difference $.00626$, 95\% interval $[.00310,.00951]$, Holm $p=.00176$). Seven of eleven competitive contrasts passed the prespecified criteria, short of the required eleven. A count probe with the earlier skill rule reached $.06703$. Changing only the probe reached $.06709$, and pairing that probe with basic actions reached $.067485$. The comparison with basic actions gave $-.00106$ $[-.00404,.00193]$. The joint improvement therefore provides little evidence for an independent benefit of learning skills on this panel. Table~\ref{tab:all} reports every contrast.

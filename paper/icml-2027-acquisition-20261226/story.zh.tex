@@ -1,0 +1,64 @@
+\documentclass[UTF8,fontset=none,11pt,a4paper]{ctexart}
+\usepackage[left=18mm,right=18mm,top=16mm,bottom=15mm]{geometry}
+\usepackage{fontspec,booktabs,array,xcolor,tabularx}
+\setmainfont{TeX Gyre Heros}
+\setCJKmainfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold]
+\setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold]
+\definecolor{ink}{HTML}{1A2F3C}
+\definecolor{teal}{HTML}{00695F}
+\definecolor{warm}{HTML}{A6471A}
+\definecolor{muted}{HTML}{405E6C}
+\definecolor{mist}{HTML}{EAF5F3}
+\definecolor{rail}{HTML}{E2E9EC}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}
+\newcommand{\topic}[2]{\par\vspace{11pt}{\color{teal}\bfseries\large #1\quad #2}\par\vspace{3pt}}
+\newcommand{\note}[1]{\par{\small\color{muted}#1}\par}
+\newcommand{\barline}[2]{\makebox[57mm][l]{\rlap{\textcolor{rail}{\rule{57mm}{6pt}}}\textcolor{#1}{\rule{#2mm}{6pt}}}}
+\newcommand{\callout}[1]{\par\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{4pt}\hspace{5pt}\parbox{\dimexpr\linewidth-17pt\relax}{#1}\vspace{4pt}}}\par}
+\begin{document}\color{ink}
+{\color{teal}\bfseries KECRL\quad 研究札记\quad /\quad 四套 Mars 规则}
+\hfill{\small\color{muted}2026 年 12 月 26 日\quad 受控实验与自然探索}
+\par\vspace{6pt}
+{\bfseries\fontsize{21}{28}\selectfont 今天的经验，什么时候能帮智能体学会下一项技能？}\par
+\vspace{6pt}
+\callout{\textbf{先看一个会让人误判的成功。} 在一个世界里，空手和用木镐都能采煤。在另一个世界里，四种选择里只有木镐能采到煤。同样是“木镐成功”的记录，只有后者能帮它少走弯路。}
+\topic{01}{知识能让新技能更早达标吗？}
+让同一个学过三种材料的智能体尝试第四种。它知道矿物在哪个方向，实验台按选择配好工具。四个方向各成功一次才算达标。将同一批工具试验的结果隐藏或开放，比较 48 条配对序列。\par
+\vspace{4pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+可用信息 & 练习前已达标 & 预算内曾达标 & 平均截断步数\\
+\midrule
+隐藏工具记录 & 12/48 & 40/48 & 39.33\\
+读取重复成功的工具记录 & 32/48 & 43/48 & \textbf{24.67}\\
+只记一次成功 & 32/48 & 43/48 & 24.67\\
+\bottomrule
+\end{tabularx}\par\vspace{4pt}
+\textbf{已有记录平均省 14.67 步。} 但专门试完四种装备花了 32 步。若只为这一个目标探查，相对跳过探查的估算成本反而高 17.33 步。一次成功记忆也得到相同结果。\par
+\topic{02}{技能模板学到的是更好的起点，还是更快的适应？}
+所有版本都拿到相同的工具记录。技能模板经过三阶段练习，新目标的平均达标步数逐段下降。\par
+\vspace{5pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+来源任务数 & 0 & 1 & 2 & 3 & 普通联合训练 3 项\\
+\midrule
+平均截断步数 & 72.00 & 61.33 & 43.33 & 24.67 & \textbf{10.00}\\
+练习前已达标 & 0/48 & 5/48 & 16/48 & 32/48 & 46/48\\
+\bottomrule
+\end{tabularx}\par\vspace{4pt}
+练习前，单次测试成功率已从 26.6\% 升至 90.1\%。再练 16 次带来的提升，第三阶段比初始版本少 2.60 个百分点，区间包含零。\textbf{起点提高很明显。持续加快学习的说法缺少证据。}\par
+\topic{03}{知识与技能能够持续相互增强吗？}
+熟练后，能取得可用装备记录的序列从 6/48 增至 48/48。把这些记录交给相同的接收者，平均省 12 步。反过来，只改变早期练习能否读取知识，最后给两边相同的目标记录，平均都是 24.67 步，差值的 95\% 区间为 $[-3.33,3.00]$。\textbf{还缺早期知识使下一代模板更好的证据。}\par
+\topic{04}{让智能体自己探索，记录还够用吗？}
+将四世界中先前自由探索留下的记录交给新任务的学习者。下图表示收到装备建议的配对比例。\par\vspace{4pt}
+\begin{tabularx}{\linewidth}{@{}Xlrr@{}}
+四种装备都能成功 & \barline{teal}{54.63} & 92/96 & 95.8\%\\
+只有一种装备能成功 & \barline{warm}{4.75} & 40/480 & 8.3\%\\
+\end{tabularx}\par\vspace{4pt}
+\textbf{最需要选对工具时，恰好最缺记录。} 全开技术调用的历史平均只省 0.92 步，节省全部来自煤。\par
+\vspace{7pt}\hrule\vspace{4pt}
+\note{开发诊断。步数含练习与资格检查，上限为 72，未达标也记 72。自然记录来自另 48 条探索流，每个世界内交叉配对，576 个组合共享供体与接收者。新目标由实验指定，未检验自主提出目标、跨世界泛化或长期保持。}
+\end{document}

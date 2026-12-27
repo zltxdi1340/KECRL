@@ -1,0 +1,75 @@
+\section{Separating a useful record from a better initialization}
+\label{app:acq}
+
+\paragraph{Task.}
+We used the four Mars rule sets in Table~\ref{tab:yields} on $24\times24$ native maps. We cleared a local patch, placed the target two cells from the agent on one of four axes, and provided the bearing as a one-hot vector. For each trial the experimenter supplied the selected equipment at reset (empty hands, wooden, stone or iron pickaxe). One move and the native interaction command cost two steps. Success meant adding a unit of the requested mineral to an empty stock. Hitting grass counted as a failed episode. Only contact with the mineral contributed to the equipment record. Distinct reset seeds repeated the same four geometries. This design isolates a shared direction choice and a mineral-specific equipment decision. It removes navigation and the cost of crafting a tool.
+
+\paragraph{Sequence.}
+Each world supplied four independent sequences for each held-out goal (coal, iron or diamond). The other three minerals, including stone, served as source tasks. We finished all source training before probing the target. Each task began with a fresh controller generated from the current initializer. A frozen greedy policy attempted all 16 combinations of equipment and bearing. We recorded a usable condition after at least two contacts with the target and no non-yielding contact for that equipment. This rule describes observed success in this setting. In particular, the yield of stone can vary. The target minerals had deterministic responses here. A predetermined random ordering broke ties. In the absence of evidence the agent cycled through equipment, one choice per batch, retaining the first choice with a successful practice attempt.
+
+\paragraph{Source training.}
+A policy template maps the four bearings to four action logits via a 12-unit tanh layer. A bias generated linearly from a one-hot mineral code adjusts the logits. For each source task we took ten updates. Each used four support trials and four separate query trials, one per bearing in each batch. We used a policy gradient with normalized batch returns, a binary local reward, discount zero and no entropy bonus. First-order MAML (FO) took one support gradient step at rate .15, then applied the adapted policy's query gradient to the template and the context map using Adam at .03. Pooled training instead averaged the two losses at the unadapted policy. It used the same number of environment interactions and outer updates, with less computation. The fixed baseline discarded all outer updates. Each trained route spent $3(32+10\cdot16)=576$ source steps. We kept the initializer after each task, without selecting among them on the target.
+
+\begin{table}[!ht]
+\centering\small
+\caption{\textbf{A better start can account for earlier qualification.} Each row uses the same 48 targets. The first group receives the same record from a direct bearing controller. The second group uses the same FO initializer trained with access to source records. Immediate and ever count runs passing all four qualification trials before practice and at any checkpoint, respectively. Test success uses separate resets. The handcrafted controller requires no source training.}
+\label{tab:initialization}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition & Capped steps & Immediate & Ever & Initial test & Final test\\
+\midrule
+Initial parameters & 72.00 & 0 & 0 & .266 & .359\\
+FO after one source & 61.33 & 5 & 14 & .568 & .651\\
+FO after two sources & 43.33 & 16 & 30 & .760 & .865\\
+FO after three sources & 24.67 & 32 & 43 & .901 & .969\\
+FO without source records & 24.67 & 31 & 41 & .896 & .953\\
+Pooled after three sources & 10.00 & 46 & 47 & .984 & .995\\
+Handcrafted bearing rule & 8.00 & 48 & 48 & 1.000 & 1.000\\
+\midrule
+FO, target record hidden & 39.33 & 12 & 40 & .292 & .943\\
+FO, initial policy collects record & 36.67 & 14 & 42 & .380 & .953\\
+FO, own record with repeated successes & 24.67 & 32 & 43 & .901 & .969\\
+FO, own record with one success & 24.67 & 32 & 43 & .901 & .969\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Target evaluation.}
+We froze the controller at 0, 4, 8, 12 and 16 practice trials. Each batch of four practice trials made one support update except in the handcrafted condition. At each checkpoint we used four resets for qualification and four others for scoring. Both used greedy actions with the equipment choice held fixed. Only a controller passing all four qualification cases could register as an executable skill. Neither check fed back into training or tool selection. A first pass at checkpoint $j=0,\ldots,4$ cost $8+16j$ steps. A failure throughout cost 72 too, so we report both time and the fraction passing. Test-only steps (40) and the target survey (32) are separate. We ran every checkpoint for every arm.
+
+\paragraph{What improved?}
+Under common equipment evidence the three successive reductions in mean steps were 10.67 $[5.33,16.33]$, 18.00 $[11.67,24.67]$ and 18.67 $[12.67,25.00]$. The drop from the initial to the third version coincided with a 63.54 percentage point improvement in pre-update test success. The change in the gain from 16 practice trials was $-2.60$ points $[-7.29,2.08]$. The trained policy had little room left to improve. Pooled training reached the criterion 14.67 steps earlier than FO $[8.67,21.00]$. These tasks reward carrying over the same bearing response. They provide little leverage for identifying a faster learning rule.
+
+\paragraph{Two directions of influence.}
+The initial policy collected at least one usable equipment condition on 6 of 48 target surveys. The third FO version did so on all 48. Mean condition counts rose from .1875 to 1.50, a gain of 1.3125 $[1.125,1.458]$. Holding the recipient fixed and replacing the initial policy's records with those from the third version saved 12.00 steps $[8.33,16.00]$. Conversely, access to records during source training changed equipment sequences on 36 runs and initializer weights on 34. With common target records, three runs passed earlier, two later and 43 tied in capped time. The mean difference was zero. Equipment evidence helped the current decision without a detectable reduction in the next initializer's time to criterion.
+
+\paragraph{Joint intervention.}
+When the initializer stayed fixed, mean steps were 72 with and without access to records. With FO, withholding records throughout yielded 39.67 steps and reading them throughout yielded 24.67. This comparison changes the source history as well as the target information. The interaction on the time scale was 15.00 steps $[10.67,19.33]$. Both fixed arms hit the cap, so this interaction alone cannot establish sustained feedback.
+
+\begin{table}[!ht]
+\centering\small
+\caption{\textbf{Advice drawn from free exploration.} Counts out of 576 within-world pairs. Savings compare the same recipient with and without advice, counting missing advice as zero. Repeated requires at least two successes and zero failures. Single requires at least one success. Intervals resample both sets of independent units.}
+\label{tab:transfer}
+\begin{tabular}{lrrrr}
+\toprule
+History & Repeated & Steps saved & Single & Steps saved\\
+\midrule
+All calls & 132 & 0.92 $[0.17,1.94]$ & 148 & 1.25 $[0.28,2.56]$\\
+Wood alone & 120 & 0.75 $[0.17,1.61]$ & 132 & 0.94 $[0.22,1.97]$\\
+Other calls & 124 & 0.75 $[0.14,1.67]$ & 136 & 0.97 $[0.19,2.08]$\\
+Calls off & 108 & 0.39 $[0.00,1.03]$ & 116 & 0.47 $[0.06,1.17]$\\
+Material memory & 156 & 1.61 $[0.33,3.31]$ & 180 & 2.17 $[0.56,4.11]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Advice from exploration.}
+After inspecting the controlled results, we tested whether records from the four native Mars worlds could supply the same information. We used only the mineral and equipment counts from 4,620 natural steps per branch including the shared history. We reconstructed each trained FO recipient and simulated its response to five inputs, no advice and each of the four equipment choices. We verified that the no-advice trajectory matched the hidden condition. The recipient selected the first eligible suggestion in its predetermined ordering, independently of these simulated outcomes. Only the choice passed between the two studies. We reused the 48 recipients. This comparison cannot measure learning and exploration in a single continuing agent.
+
+Across the histories with all calls, 84 suggestions concerned coal, 48 concerned iron and none concerned diamond. Coal in B and iron in D accounted for 92 suggestions in 96 pairs and no savings. The other 40 suggestions concerned coal in the default world and in C. In 20 of these pairs the learner passed earlier. Ten more pairs switched from no pass to passing at the cap. Overall the fraction ever passing rose by 1.74 percentage points $[0.00,4.69]$. In exploratory contrasts, histories with all calls saved 0.53 more steps than those with calls off $[0.03,1.25]$ and 0.69 fewer than material memory $[-0.22,1.97]$.
+
+\paragraph{Uncertainty and budgets.}
+All new-goal studies are development diagnostics. Intervals are individual 95\% percentile intervals from 20,000 draws without multiplicity correction. For the controlled study we sampled paired sequences within each world and target (four per stratum, seed 390312). For the crossed comparison we independently resampled donors within world and recipients within world and target, sharing indices across branches (seed 400317). The 576 pairs reuse 48 histories and 48 learners. The intervals hold the worlds fixed. Excluding four pilot sequences, the controlled study used 245,760 steps across five source histories, seven target surveys and 18 assessments per sequence. The crossed study used 54,528 steps including source reconstruction and the repeated control. We ran eight single-threaded CPU workers. Replays matched the logged simulator events.
+
+\paragraph{Seeds.}
+For sequence $i=0,\ldots,47$ the world index is $i\bmod4$ and the goal index is $\lfloor i/4\rfloor\bmod3$ in coal, iron, diamond order. The base seed is $b=1520000000+100000i$. We use $b+41000$ for initialization. Source tasks use offsets 0, 1000 and 2000, and the target uses 6000. Within each offset, survey seeds start at 0, practice at 100, qualification at 200, scoring at 300, and equipment permutations use 920. Action sampling adds 200000000 to the trial seed. The supplement gives each task order and the per-checkpoint outcomes.

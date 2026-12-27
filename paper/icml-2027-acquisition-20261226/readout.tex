@@ -1,0 +1,57 @@
+\section{Which records improve prediction?}
+\label{sec:readout}
+
+An agent goes from rarely extracting stone to extracting it often. Does this make it better at predicting what happens when it strikes a rock? The answer can depend on whether it remembers the tool in its hand.
+
+\paragraph{Same trajectories, two predictors.}
+We designed a separate prediction diagnostic during the 40-stream run, before inspecting its results. It uses all valid mining interactions from the prefix and continuation, including failures and repeats. We retain actions with no pickaxe or one type of pickaxe. A fixed offline predictor for mineral $z$ and tool condition $t$ counts $h_{zt}$ successes in $n_{zt}$ trials. A second predictor pools those same records over tools.
+\begin{equation}
+ p_{zt}=\frac{1+h_{zt}}{2+n_{zt}},\qquad
+ p_z=\frac{1+\sum_t h_{zt}}{2+\sum_t n_{zt}}.
+\end{equation}
+These are posterior means under a Beta$(1,1)$ working prior. Predictions were saved before generating the test labels. Neither predictor selected actions.
+
+\paragraph{Test distribution.}
+We cross four minerals with no pickaxe, a wooden pickaxe, a stone pickaxe or an iron pickaxe. On each fresh map we clear any occupant of the cell ahead, set its material and the agent's pickaxe inventory, then execute one interaction. Four independently seeded maps per cell yield 64 tests per stream and 2,560 tests in total. All five branches face identical tests within each stream. Equal weighting makes the score sensitive to rare tool conditions. We also report results with and without a tool separately.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{readout.pdf}
+\caption{\textbf{What the agent saw and what a predictor could use.} (a) Each cell gives the number of streams with at least one eligible interaction for that mineral and tool. Shading indicates the increase with reuse. (b) Points give the paired reduction in Brier loss with all calls available, with individual 95\% intervals. Circles keep tool identity and diamonds pool it. Positive values favor reuse.}
+\label{fig:readout}
+\end{figure*}
+
+\paragraph{Tool identity determines how much the predictor gains.}
+With tool identity recorded, mean Brier loss fell from $.16794$ to $.15492$ (paired reduction $.01302$ $[.00893,.01731]$). With tools pooled it fell from $.21250$ to $.21016$ (reduction $.00234$ $[-.00120,.00550]$). The paired difference between these improvements was $.01069$ $[.00664,.01499]$. This comparison holds the data in each branch fixed while changing the predictor.
+
+The pooled predictor made \emph{worse} predictions on tests without a pickaxe after reuse (loss increase $.01904$ $[.01073,.02804]$). Successful extractions with a wooden pickaxe raised its estimate of extraction even without a pickaxe. The conditional predictor avoided this spillover. Its gain on tests without a pickaxe was $.00136$ $[-.00183,.00524]$, compared with $.01691$ $[.01136,.02269]$ on tests with tools (Figure~\ref{fig:readout}).
+
+\subsection{First observations or more repetitions?}
+
+The test maps varied in layout, yet all realized labels agreed within each mineral--tool cell. In this Mars world each mineral yielded output under exactly one of the four conditions. Stone and coal responded to the wooden pickaxe, iron to the stone pickaxe and diamond to the iron pickaxe. No branch recorded eligible mining interactions with either of the two higher-tier pickaxes. Half of the test cells therefore remained at the prior in every stream.
+
+This regularity allows an exact descriptive accounting. Every eligible training label in an observed cell agreed with its test label. Whether that label is zero or one, the squared error of the conditional predictor after $n$ observations is
+\begin{equation}
+ e(n)=(n+2)^{-2}.
+\end{equation}
+The first observation reduces error from $1/4$ to $1/9$. The next reduces it from $1/9$ to $1/16$. A new cell can thus be worth many observations in a familiar cell. For a predictor that ignores the tool, averaging $(p_z-y_{zt})^2$ across the four tests for mineral $z$ gives $(p_z-1/4)^2+3/16$. Even the best tool-blind constant for each mineral pays a loss of $3/16$ on this balanced panel.
+
+\begin{table}[t]
+\caption{Decomposition of the mean conditional loss reduction. Each contribution is divided by all 640 stream--cell pairs. Positive entries favor reuse.}
+\label{tab:account}
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Observed by & Pairs & Contribution\\
+\midrule
+All calls only & 41 & $+.011844$\\
+Calls off only & 4 & $-.000868$\\
+Both & 226 & $+.002047$\\
+Neither & 369 & $.000000$\\
+\midrule
+Total & 640 & $+.013023$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We partition the $40\times16$ stream--cell pairs by whether the branches observed them (Table~\ref{tab:account}). Summing $e(n_{\rm off})-e(n_{\rm all})$ over cells unique to one branch and dividing by 640 gives $.01098$ $[.00679,.01537]$, or 84\% of the observed mean reduction. Cells encountered by both contribute the remaining $.00205$. This post hoc identity describes where the difference in score arose. Membership in each group depends on the trajectories, so the shares cannot identify a causal effect of the first observation. They also depend on the prior and test weights.

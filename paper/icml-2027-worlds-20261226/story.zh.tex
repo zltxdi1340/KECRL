@@ -1,0 +1,60 @@
+\documentclass[UTF8,fontset=none,10pt,a4paper]{ctexart}
+\usepackage[left=19mm,right=19mm,top=17mm,bottom=16mm]{geometry}
+\usepackage{fontspec,booktabs,array,xcolor,tabularx}
+\setmainfont{TeX Gyre Heros}
+\setCJKmainfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold]
+\setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold]
+\definecolor{ink}{HTML}{192D36}
+\definecolor{lagoon}{HTML}{006961}
+\definecolor{rust}{HTML}{AD481B}
+\definecolor{gray}{HTML}{50656C}
+\definecolor{paper}{HTML}{EBF5F2}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{5pt}
+\newcommand{\parttitle}[2]{\vspace{10pt}\par{\color{lagoon}\bfseries\large #1\quad #2}\par\vspace{3pt}}
+\newcommand{\detail}[1]{{\small\color{gray}#1\par}}
+\newcommand{\citem}[1]{\textcolor{lagoon}{\textbf{#1}}}
+\newcommand{\titem}[1]{\textcolor{rust}{\textbf{#1}}}
+\begin{document}\color{ink}
+{\color{lagoon}\bfseries KECRL\quad 研究笔记}\hfill{\small\color{gray}2026 年 12 月 26 日\quad / \quad 论文导读}\par
+\vspace{4pt}
+{\bfseries\fontsize{22}{30}\selectfont 没人要求挖矿，为什么还要再砍一棵树？}\par
+\vspace{5pt}
+\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{5pt}\hspace{6pt}\parbox{\dimexpr\linewidth-18pt\relax}{\linespread{1.16}\selectfont
+\textbf{新生命保留经验，背包却清空了。} 智能体已经见过树掉落木头。再次取木，可能让它有材料做工作台和木镐。下次遇到石头，它就有机会在手里有镐的条件下再试一次。}\vspace{5pt}}}\par
+\parttitle{01}{谁决定下一步做什么？}
+没有挖矿指令或奖励时，智能体仍有生存规则。经验影响探索评分，技能库提供通过检验的动作，控制器在候选动作中作选择。下例中，两个分支前 1,305 步的局部观察和原始动作都相同。\par
+\vspace{5pt}
+\renewcommand{\arraystretch}{1.19}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\toprule
+\textbf{全程步数} & \citem{可以调用取木技能} & \titem{只屏蔽取木调用}\\
+\midrule
+1,299 & 空手试石头，没有得到石头 & 同样空手失败\\
+1,304 & 直接操作树，得到一份木头 & 同样得到一份木头\\
+\textbf{1,306} & \citem{调用取木，拿到第二份木头} & \titem{尝试放置熔炉，没有成功}\\
+1,309–1,325 & 放下工作台，补木，制成木镐 & 第 1,311 步取木，第 1,314 步放工作台\\
+首次持镐成功 & 第 1,465 步得到石头 & 第 1,390 步就得到了石头\\
+下一次生命 & 第 1,738 步又持木镐采到了石头 & 后续预算内没能在新生命中复现\\
+\bottomrule
+\end{tabularx}
+\vspace{4pt}
+\detail{事后选取的默认 Mars 取木实验第 3 号流，从零编号。取木调用得分为 0.064。屏蔽调用时，直接操作树仍可选，得分 0.027，低于尝试放熔炉的 0.054。开关持续整个后续阶段，不能把所有后果归于某一步。}
+\parttitle{02}{其余轨迹也在树前出现分歧吗？}
+对全部 32 对轨迹逐步比较，第一次原始动作不同都发生在树前。开放调用的分支都砍了树，另一支有 23 次发出移动指令，9 次尝试放置物品。前者新增 30 项可重复取矿对照，后者 8 项。只优先重试曾有产出的材料则得到 47 项。一次对照要求先空手失败，再在两个不同生命中持同一种镐成功。\par
+\parttitle{03}{规则换了，原来的解释还成立吗？}
+\detail{以下为新增原生动作实验。每行 12 条配对探索流，每条最多覆盖 16 种矿物与工具组合。全关保留原始动作，全开允许全部技术调用。预测误差按每行 768 次独立测试计算，越低越好。}\vspace{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{\citem{覆盖数}} & \multicolumn{3}{c}{\titem{预测误差}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+世界 & 全关 & 全开 & 材料记忆 & 全关 & 全开 & 材料记忆\\
+\midrule
+\input{story_table}
+\end{tabularx}
+\vspace{4pt}
+Mars B 中石头和煤空手各试了 48 次，全部成功，五个分支却都得不到原来的对照。Mars C 中出现了持镐反复成功的采石记录，空手仍有 24 次成功。要判断镐是否必要，得直接改变工具条件。\par
+\vspace{5pt}
+\detail{论文能回答的是，复用动作如何改变观察机会。要证明智能体有意为验证某个猜想而取木，还需固定眼前状态和可用技能，单独改变它对采石结果的不确定性，检验选择是否随之改变。}
+\end{document}

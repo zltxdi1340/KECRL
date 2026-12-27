@@ -1,0 +1,121 @@
+\appendix
+\onecolumn
+\section{Policy and experimental details}
+\label{app:policy}
+
+\paragraph{Simulator.}
+All studies use the default world of Mars at revision
+\texttt{d705e19f299a}, zero task reward and a $48\times48$ map.
+The game exposes local semantic observations to the controller. It uses a fixed routine to respond to nearby threats, seek food or water and sleep when energy is low. Each primitive consumes one step. Two successive distinct strokes attempt to move one cell forward if that cell contains unoccupied water. Each stroke advances the underlying simulator with a no-op. A non-stroke clears a pending stroke. The controller has no primitive for teleportation or reset.
+
+\paragraph{Direct probes.}
+A position is identified by life and relative coordinates. A movement records whether the agent moved and survived. A direct interaction records increases in wood, drink, saplings, stone, coal, iron and diamond, excluding fields already at capacity nine. The online controller deduplicates by position, material and operation. In crafting, interaction records for action selection are further separated by held tools and visible stations. The independent offline readout in Section~\ref{sec:readout} instead counts every eligible mining attempt. It has no effect on these decisions.
+
+Let $J$ be the seven fields, $F$ the measurable ones, and $(h_k,n_k)$ the successes and observations for the material and field. The direct probe score for planned length $\ell$ is $.32(D+T)/\ell$, where
+\begin{equation}
+D=\frac{1+\sum_{k\in F}h_k}{1+\sum_{k\in J}h_k}
+   \frac{1}{|F|}\sum_{k\in F}\frac{2}{2+n_k}.
+\end{equation}
+Set $D=0$ for $F=\varnothing$. A turn is a movement request. If it can provide a new movement observation at this site, $T=2/(2+n_{\rm move})$, and otherwise $T=0$. The controller checks alignment before issuing the interaction. Movement into an untested material scores $.30$. After experience, a normally traversable destination with $v$ visits scores $.07(h/n)/(1+v)-.32R$, with $R$ the mean fractional health loss on requests toward the material (one for death). A blocked material can receive a fresh movement test at $.32(E-R)-.045$.
+
+\paragraph{Movement search.}
+Contact candidates pair one of interaction, placing stone or placing a table with advancing. Propulsion candidates are the four length-two strings over two stroke primitives. For each family and target material, the controller tries candidates in randomized order. Reaching the requested cell alive on a completed trial freezes the program. Reproducing the transition at two distinct additional sites qualifies it. A failed check retires the candidate. Each trial reserves at most three steps including orientation, and two checks reserve six.
+
+With a Beta$(1,1)$ working prior, $p=(1+h)/(2+n)$. A further binary observation $Y$ changes the predictive mean by $(Y-p)/(n+3)$. Its expected squared change normalized to an unobserved field is $E=36p(1-p)/(n+3)^2$. Average over recorded fields of an operation, using one for an unobserved operation. The residual at a location is the maximum over operations still untested there, or zero if none remain. For the material-level version $e(z)$, both operations are included. Let $m_z(u)$ count newly revealed neighboring materials $u$ after arrivals through $z$, and let $Z$ denote the observed vocabulary. Estimated residual demand beyond the visible frontier is
+\begin{equation}
+ f_z=\frac{(1+\sum_{u\in Z}e(u))/(1+|Z|)+\sum_u m_z(u)e(u)}{1+\sum_u m_z(u)}.
+\end{equation}
+For practice, take the union of neighborhoods of remembered, unvisited blocked targets of the same material. Exclude cells next to a material already known to be walkable. Let $H$ count unseen cells and $b$ denote the largest remaining demand at a remembered unvisited neighbor. Define $G=\min(8,b+Hf_z/3)$ and $A=\min(8,H/3)$.
+
+For $r$ untried programs out of $M$, each other material tried at or beyond the current attempt index in this family casts a vote $v_i$ for any success in those trials. Define $\pi=(4r/(M+r)+\sum_i v_i)/(4+|I|)$ for the set $I$ of voters. For $1\le d\le r$ with $3d+6$ steps available within both the current life and the stream, compute
+\begin{equation}
+ q_d=\pi d/r,\quad C_d=3\sum_{j=0}^{d-1}(1-\pi j/r)+6q_d,\quad
+ V_{\rm practice}=\max_d\{q_d(.6G+.4A)-.045 C_d\}+.32(T+\iota D).
+\end{equation}
+Here the indicator $\iota$ in the last term is one for a previously untested initial direct interaction at the site. The controller executes one trial and replans. At deployment it recomputes $b,H$ for the single destination without the walkability exclusion. The call scores $.32\max(b,\mathbf 1[H>0] f_z)/\ell$. These scores rank actions on fixed scales. They do not estimate Brier loss in physical units.
+
+\paragraph{Technology rules.}
+The nine named actions make a wooden, stone or iron pickaxe or sword, or place a table, furnace or stone. A new attempt requires no pending or available rule for the goal. A given action and context can be tried once per life. Manufacture excludes already held products. Placement excludes an already visible product, an occupied destination and the map edge. Checks and calls require applicability, including room for the output. For a matching direct interaction a check or call replaces the redundant one-action probe. Turning, movement, care and ordinary probes can still yield valid observations. The controller waits if all scores are nonpositive.
+
+\paragraph{Movement prediction panel.}
+Each stream has four fresh one-step maps per combination of ten materials and two operations. The simulator places the material ahead, clears an occupying object and sets drink to six. The movement field is survival with displacement. For interaction the fields are wood for tree, drink for water, sapling for grass, the corresponding inventory field for each mineral, and stone for sand, path and lava. The resulting twenty questions have equal weight. This panel does not vary pickaxe type. The five scores at $0,1050,2100,3150,4200$ steps receive trapezoidal weights $(1,2,2,2,1)/8$.
+
+\begin{table*}[ht]
+\caption{All comparisons in the frozen movement study. Areas are paired by stream. Positive differences favor the revised controller. Intervals are individual 95\% bootstrap intervals. The decision uses unrounded values.}
+\label{tab:all}
+\centering\small
+\begin{tabular}{lrrrrl}
+\toprule
+Policy & Area & Difference & 95\% interval & Holm $p$ & Pass\\
+\midrule
+Revised controller & .068546 & --- & --- & --- & ---\\
+Earlier controller & .074806 & .006260 & $[.003098,.009509]$ & .001760 & Yes\\
+Earlier probe, basic actions & .074494 & .005948 & $[.002935,.009022]$ & .002070 & Yes\\
+Count, basic actions & .070119 & .001573 & $[-.002119,.005430]$ & .852431 & No\\
+Count, earlier skill rule & .067028 & $-.001518$ & $[-.003940,.000943]$ & 1 & No\\
+Local expected error reduction & .077732 & .009186 & $[.005862,.012558]$ & .000240 & Yes\\
+Information mixture & .072853 & .004307 & $[.000810,.008095]$ & .073019 & No\\
+Single attempt & .076725 & .008179 & $[.005103,.011307]$ & .000140 & Yes\\
+Local budget allocation & .077567 & .009021 & $[.005681,.012546]$ & .000140 & Yes\\
+Learning progress & .074935 & .006389 & $[.003282,.009474]$ & .001760 & Yes\\
+Count, random practice target & .070482 & .001936 & $[-.001031,.004900]$ & .539095 & No\\
+Eager practice & .075880 & .007334 & $[.003543,.011100]$ & .002070 & Yes\\
+\midrule
+Revised probe only & .067092 & $-.001453$ & $[-.005207,.002435]$ & 1 & No\\
+Revised practice only & .073545 & .0049988 & $[.001827,.008329]$ & .015470 & No\\
+Revised probe, basic actions & .067485 & $-.001061$ & $[-.004037,.001925]$ & 1 & No\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Comparisons.}
+The earlier controller uses mean $4p(1-p)/(n+1)$ to score interaction uncertainty, omits the turn bonus, includes all neighbors in practice, and omits the bonus for evidence obtained during practice. Count variants rank probes by mean $2/(3+n)$ for recorded fields, with score one for a new operation, scaled by $.32/\ell$. The comparison policies are local rules in the same controller. The competition criterion required all eleven comparisons above the second divider in Table~\ref{tab:all} to pass. One-sided paired sign flips used 100,000 random draws with plus-one correction and Holm adjustment over all fourteen comparisons. Each pass also required an individual 95\% lower bound above zero and a mean improvement of at least $.005$. The final three contrasts separately test practice, probe and the entire learned movement library.
+
+\section{Reproducing the crafting studies}
+
+\paragraph{Streams and budgets.}
+All runs used CPU processes with one numerical thread per process, Python 3.10.22 and no gradient optimizer. For stream $i$ (zero indexed), phase $s$ (zero for the prefix, one for continuation) and life $j$ within the phase, write $k=10000i+5000s+j$. The first experiment used 24 streams, the family intervention 40 and the wood intervention 32. Table~\ref{tab:seeds} specifies the inputs. The policy seed is reset at the beginning of each life. The controller seed is shared across a stream. New maps are generated at death and at the horizon. Initial map hashes must agree for shared identities and be distinct across different stream, phase and life identities. Life indices for checking qualification continue across the split.
+
+\begin{table}[ht]
+\caption{Seeds and costs. Each row includes each common prefix once and all continuations. Steps exclude preflight and verification replays.}
+\label{tab:seeds}
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Study & Branches & World seed & Controller seed & Policy seed & Steps\\
+\midrule
+Initial & 4 & $2142400000+k$ & $400400000+10000i$ & $410400000+k$ & 352,800\\
+Family & 5 & $2143100000+k$ & $420100000+10000i$ & $430100000+k$ & 722,400\\
+Wood & 5 & $2145100000+k$ & $440100000+10000i$ & $450100000+k$ & 577,920\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Branching and accounting.}
+The initial study compared all calls, calls off, masked context counts and a one-time reset of selected action and interaction records. The reset kept existing candidates and qualified skills. It yielded 11 new qualifications and 27 new mining contrasts. Several records changed simultaneously. The 97.5\% paired interval for all calls minus calls off was $[.292,.917]$ contrasts per stream. In the two subsequent studies, the prefix had already completed 10 and seven contrasts, respectively. These were excluded identically within each stream. Ties and streams with no new contrasts remain in every paired analysis. The bootstrap draws 20,000 samples of the original number of streams with replacement using NumPy's default generator and seed 250311. The new studies used no significance or method selection threshold.
+
+\paragraph{Audits.}
+We replayed the simulator for both new studies and checked uncompressed trajectories, reconstructed decisions, verified each branch's call permissions and compared the outcome counts with a second implementation based on inventory changes. An initial technical interruption during the family prefix and a subsequent tuple serialization mismatch were resolved before the final replay. The completed trajectories matched across the serialization repair. No extra samples entered the analysis. The family, wood and tool diagnostic runs with preflight took 203, 228 and 291 seconds respectively with 20, 16 and 12 workers. The corresponding replays took 252, 184 and 300 seconds. Times depend on concurrent CPU load.
+
+\paragraph{Controlled tests.}
+For indices $z,t,r$ starting at zero in the order shown in Figure~\ref{fig:readout}, the test seed is $2144000000+10000i+16z+4t+r$, with $0\le r<4$. A separate 64-step preflight was excluded. For each agent we use all valid observations with the specified mineral ahead and no pickaxe or just one type of pickaxe. We count an inventory increase of one as success. The panel changes only the mineral ahead, any occupying object and the pickaxe inventory at the start of a fresh life. The same realized labels are used for each branch, including those without coverage. Aggregating over the 16 equally weighted cells yields Table~\ref{tab:readers}.
+
+\begin{table}[ht]
+\caption{Mean terminal Brier loss in the family intervention. A condition is a distinct stream, mineral and tool combination observed during exploration, out of 640 possible combinations.}
+\label{tab:readers}
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Policy & Conditions & Tool-aware & Pooled & Tool-aware, no pickaxe & Tool-aware, pickaxe\\
+\midrule
+Off & 230 & .167942 & .212497 & .012238 & .219843\\
+Preparation & 241 & .163767 & .210868 & .008371 & .215566\\
+Gathering & 260 & .157885 & .209703 & .013808 & .205910\\
+All & 267 & .154918 & .210160 & .010883 & .202930\\
+Retry & 241 & .164549 & .210019 & .009997 & .216066\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Available statistics.}
+The accompanying analysis files provide stream-level contrasts, exposure counts and test outcome counts. They reproduce the paired estimates, the error decomposition and the two figures without needing a simulator. They omit raw trajectories. The conditional error identity in Section~\ref{sec:readout} relies on agreement between all observations and test outcomes within each cell. The analysis checks this agreement before computing the decomposition.
