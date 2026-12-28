@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>KECRL · 学会行动，在行动中求知</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142d3e;--muted:#526878;--line:#dbe4e8;--sea:#006c64;--foam:#dcf5ec;--hot:#ae4b28;--sand:#f4bb62;--deep:#0d2537;--soft:#f0f5f6;--paper:#fff}
+body{margin:0;background:#f1f5f6;color:var(--ink);font:15px/1.62 'Noto Sans CJK SC','PingFang SC','Microsoft Yahei',sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--deep);color:#fff;border-top:4px solid #57d9b1}
+.wrap,main{width:min(1180px,95%);margin:auto}
+.wrap{padding:15px 0 0}
+.brand,.row,.controls,.choices,.tabs,.top,.brow,.between{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand,.between,.top{justify-content:space-between}
+.brand{margin:0 0 14px;font-size:16px}.brand b{font-weight:850;letter-spacing:.06em;font-size:18px}.logo{display:inline-flex;vertical-align:middle;margin-right:11px}
+.en,.kicker,.tag,.num{font-family:ui-monospace,Consolas,monospace}.en{color:#adbfca;font-size:12px;letter-spacing:.04em}
+.tabs{gap:0}.tabs a{color:#bfd1db;display:block;font-size:14px;padding:9px 19px 11px;border-radius:9px 9px 0 0;text-decoration:none;font-weight:650}
+.tabs a.active{background:#f1f5f6;color:var(--ink)}.tabs a:hover:not(.active){background:#213d51;color:white}
+a{color:var(--sea);text-underline-offset:.21em}
+.top{margin:19px 0 14px}h1,h2,h3,p{margin:0}h1{font-size:clamp(21px,2vw,28px);line-height:1.42;letter-spacing:-.02em}h2{font-size:19px;line-height:1.45}h3{font-size:16px}
+p+p,.sp{margin-top:10px}.small,small{font-size:13px;color:var(--muted)}.kicker{font-size:12px;font-weight:700;color:var(--sea);letter-spacing:.07em}.tag,.stamp{border-radius:6px;font-size:12px;font-weight:650;padding:4px 8px;background:var(--foam);color:var(--sea)}
+.stamp{background:#e3ecf0;color:#395366}.warn{color:var(--hot);background:#fff0df}
+.board,.two,.trio,.flow{display:grid;gap:15px;align-items:start;grid-template-columns:1.25fr 1fr}.two{grid-template-columns:1fr 1fr}.trio,.flow{grid-template-columns:repeat(3,1fr);align-items:stretch}
+.board>*,.two>*,.trio>*,.flow>*{min-width:0}
+.card,.note,details,.panel{background:white;border-radius:14px;border:1px solid var(--line);padding:17px 19px}
+.panel{padding:0;overflow:hidden}.scene{background:#102a3e;color:#f2f7fb;padding:13px 18px}.scene .small,.scene small{color:#c0d4df}.scene .tag{background:#264356;color:#ccf6ef}.scene strong{color:#7defcf}
+.scene svg{display:block;width:100%;user-select:none;max-height:305px}
+.scene .caption{display:flex;justify-content:space-between;font-size:13px;align-items:center;gap:10px;flex-wrap:wrap;color:#d6e6ee}
+.controls{padding:12px 15px;gap:7px;border-bottom:1px solid var(--line)}
+.controls input{flex:1;min-width:75px;width:100px}
+.choices{margin:0 0 12px;gap:6px}.choices:last-child{margin-bottom:0}.inset{padding:14px 17px}
+button,select{border-radius:8px;border:1px solid #cfdce2;background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:7px 11px;line-height:1.3;min-height:35px;transition:background .15s;max-width:100%}
+select{padding-right:3px}button:hover:enabled,select:hover{background:#e5f6f0;color:var(--sea);border-color:#69bca6}
+button.on,button.primary,button.primary:hover{background:var(--sea);color:white;border-color:var(--sea)}
+button.on:hover:enabled{background:#07594e;color:white}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:3px solid #e59125;outline-offset:2px}
+input[type=range]{accent-color:var(--sea);cursor:pointer;max-width:100%;vertical-align:middle}
+.chips button{font-size:13px;padding:6px 9px;min-height:32px}
+.status{font-size:14px;line-height:1.65;margin:7px 0 0}
+.rule,.formula,.res{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:14px;margin-top:11px;overflow-wrap:anywhere}
+.rule{border-left:3px solid #29a789;background:#eaf8f4;color:#134a45}
+.res{background:#fff4df;border-left:3px solid #e6a236}
+.formula{font-family:ui-monospace,Consolas,'Noto Sans CJK SC',monospace;color:#274455;line-height:1.65}
+.split{border-top:1px solid var(--line);margin-top:13px;padding-top:12px}
+.menu{margin:8px 0}.entry{font-size:14px;display:grid;grid-template-columns:minmax(100px,auto) 1fr 70px;align-items:center;gap:9px;padding:4px 7px;position:relative;border-radius:6px}
+.entry.chosen{background:var(--foam);color:#065c50;font-weight:700}.entry .num{text-align:right;font-size:14px}
+.track{height:7px;background:#e7eef1;position:relative;border-radius:10px;overflow:hidden}.track i{display:block;height:100%;background:#82a5b8;border-radius:10px}.chosen .track i{background:#009978}.negative{color:#985331}
+.negative .track i{background:#e69b74}.entry b{font-size:12px}.headrow{color:var(--muted);font-size:13px}
+.big{font-size:27px;font-weight:750;line-height:1.25;letter-spacing:-.03em}.teal{color:var(--sea)}.hot{color:var(--hot)}.num{font-variant-numeric:tabular-nums}
+.note,details,.flow{margin-top:14px}.note{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:15px 18px;align-items:center}.note p{font-size:14px}
+details{font-size:14px;padding:12px 16px}summary{font-size:14px;color:#21586a;cursor:pointer;font-weight:650}details[open] summary{margin-bottom:12px}details code{font-size:12px;overflow-wrap:anywhere}
+.flow{align-items:stretch;gap:9px}.flow>div{border-radius:10px;background:#fff;border:1px solid var(--line);padding:11px 14px;font-size:14px}.flow b{color:var(--sea);display:block}.flow .focus{background:#10354a;color:white}.flow .focus b{color:#79e8c8}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:11px;font-size:12px}.legend span i{display:inline-block;width:11px;height:11px;border-radius:3px;vertical-align:middle;margin-right:3px}
+.matrix{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px}
+.world{background:var(--soft);padding:9px;border-radius:10px;min-width:0}
+.world h3{font-size:13px;margin-bottom:6px}.dots{display:grid;grid-template-columns:31px repeat(12,1fr);gap:3px;align-items:center}
+.dots button{padding:0;border:none;min-height:0;border-radius:3px;aspect-ratio:1}.dots span{font-size:10px;color:#455e70}
+.empty{background:#cedbe1}.hint{background:#638eab}.pass{background:#edac4f}.early{background:#00836c}
+.dots button.selected{outline:2px solid #132c3d;outline-offset:1px;z-index:1}.dots button:focus-visible{outline:2px solid black;outline-offset:1px}
+.dots button:hover{outline:2px solid var(--hot)}.scores{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:6px}
+.scores>div{font-size:12px;background:#eaf0f4;border-radius:6px;text-align:center;padding:5px 1px}.scores .ok{background:var(--foam);color:var(--sea);font-weight:700}
+.scores .off{opacity:.47}.scores b{font-size:14px;display:block}
+.metric{font-size:14px;color:var(--muted);margin-top:8px}.metric b{color:var(--ink)}
+#lab label{display:block;font-size:14px;margin-top:12px}#lab input{width:100%;margin:9px 0}#lab output{float:right;color:var(--sea);font-weight:700}
+#lab .card{display:flex;flex-direction:column}#lab .formula{margin-top:auto}#lab p{margin-bottom:13px;font-size:14px}
+.table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}td:last-child,th:last-child{text-align:right}
+footer{font-size:12px;color:var(--muted);padding:14px 0 25px}
+@media(max-width:950px){.tabs a{padding:9px 12px;font-size:13px}.board{grid-template-columns:1.1fr 1fr;gap:10px}.en{display:none}.card{padding:13px}.matrix{grid-template-columns:1fr}.dots button{max-height:20px;aspect-ratio:auto;height:20px}}
+@media(max-width:770px){.wrap,main{width:94%}.board,.trio,.two,.flow{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding-bottom:8px}.tabs a{text-align:center;border-radius:6px;white-space:nowrap;padding:8px 2px}.brand{font-size:14px;margin-bottom:9px}.brand b{font-size:15px}.top{margin:14px 0 10px}.note{grid-template-columns:1fr;gap:6px}.scene{padding:10px 12px}.matrix{grid-template-columns:repeat(2,minmax(0,1fr))}.dots button{height:auto;aspect-ratio:1}.controls{padding:10px 12px}.inset{padding:12px}.choices{margin-bottom:8px}.card{padding:15px}.flow{gap:5px}.entry{font-size:13px}.small{font-size:12px}}
+@media(max-width:560px){.matrix{grid-template-columns:1fr}.dots button{min-height:18px}.big{font-size:24px}.brand .tag{display:none}.tabs a{font-size:12px}.scene h3{font-size:14px}h1{font-size:21px}h2{font-size:17px}.controls button{padding:6px 9px}.scene .caption{font-size:12px}.table{font-size:13px}.board{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.diagram{overflow:auto;margin-top:14px}.diagram svg{width:100%;height:auto;min-width:820px;display:block}.controls+.inset .choices{margin-bottom:8px}.choices.sp{margin-top:10px}#lab .card p{margin-top:10px}#lab .formula{min-height:70px}
+.formula details{border:0;padding:0;background:transparent;margin:5px 0 0}.formula details>p{font:14px/1.6 sans-serif}.formula details summary{font:600 13px/1.6 sans-serif}</style>
+<header><div class="wrap"><div class="brand"><div><svg class="logo" width="34" height="31" viewBox="0 0 36 30" aria-hidden="true"><path d="M6 6L30 15 6 24Z" stroke="#7bcbba" fill="none" stroke-width="2.2"/><circle cx="6" cy="6" r="5" fill="#74e5bf"/><circle cx="6" cy="24" r="5" fill="#efb963"/><circle cx="29" cy="15" r="6" fill="#effaf9"/></svg><b>KECRL</b>　学会行动，在行动中求知</div><span class="en">LEARN TO ACT, ACT TO LEARN　 /　 EXPERIMENT EXPLORER</span><span class="tag">离线 · 实验回放</span></div><nav class="tabs" aria-label="选择演示"></nav></div></header>
+<main><div id="app"></div><details id="sources"><summary>数据来源与阅读方法</summary><p>页面把已发布的日志和表格画成状态示意图。点击按钮可切换实际记录，时间线播放时不会重新训练或运行环境。只有「三种量」的滑块重算了教学设定。地图、物品与室内布局均为示意，图形由本地代码绘制。</p><p>正文采用《学会行动，在行动中求知》双语修订稿 r2 第 3、5 节。演示分别展示模块检验、控制器比较和开发诊断。以下是抽取记录所用的相对路径和文件校验值。</p><div id="pins"></div></details><footer class="between"><span>KECRL　/　2026.12.28　 ·　只读数据</span><span>← → 逐项查看　 ·　空格播放或暂停　 ·　按 Esc 暂停</span></footer></main>
+<template id="architecture">@@GRAPH@@</template>
+<script>
+'use strict';
+const db=@@DATA@@;

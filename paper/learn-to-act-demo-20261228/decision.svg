@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-label="知识库和技能库向决策器提供输入。决策器在预算内选择一项，策略执行后分别更新证据和技能资格。">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#518596"/></marker>
+  <marker id="mint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#088675"/></marker>
+</defs>
+<rect width="1440" height="810" rx="18" fill="#f1f5f6"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" fill="#152e42" font-size="21">
+ <text x="52" y="53" fill="#006d61" font-weight="700" font-size="19" letter-spacing="2">KECRL　/　MARS v30　　移动决策</text>
+ <text x="52" y="110" font-weight="800" font-size="40">智能体想弄清的问题，如何影响下一步行动？</text>
+ <text x="1378" y="103" text-anchor="end" fill="#4a6474" font-size="21">学会行动，在行动中求知</text>
+ <rect x="55" y="172" width="352" height="166" rx="19" fill="#fff" stroke="#bdd7da" stroke-width="2"/>
+ <text x="80" y="213" font-size="26" font-weight="800" fill="#006c64">知识库　还缺什么证据</text>
+ <text x="80" y="256">记录材料、操作与可观察结果。</text>
+ <text x="80" y="292">再看一次，预测可能改变多少？</text>
+ <rect x="55" y="367" width="352" height="200" rx="19" fill="#fff" stroke="#e5d6be" stroke-width="2"/>
+ <text x="80" y="409" font-size="26" font-weight="800" fill="#96521a">技能库　有哪些做法</text>
+ <text x="80" y="450">SPT 生成有目标和判据的 SPI。</text>
+ <text x="80" y="488">Policy 执行候选程序。</text>
+ <text x="80" y="526">独立复验后才能登记 Module。</text>
+ <g fill="none" stroke="#518596" stroke-width="3" marker-end="url(#arr)">
+  <path d="M408 255 H463"/><path d="M408 468 H463"/><path d="M997 373 H1050"/>
+ </g>
+ <rect x="470" y="148" width="525" height="442" rx="21" fill="#102b40"/>
+ <text x="498" y="195" font-size="28" font-weight="800" fill="#ecf7fb">决策器　把下一步给谁</text>
+ <text x="498" y="234" fill="#c4dae5">先处理照料，再检查位置、资格和剩余预算。</text>
+ <rect x="494" y="261" width="477" height="86" rx="12" fill="#dcf6ee"/>
+ <text x="514" y="295" font-weight="750" fill="#00685a">还没学会　｜　发展价值</text>
+ <text x="514" y="327">试成概率 × 多处机会 − 成本 + 即时观察</text>
+ <rect x="494" y="362" width="477" height="86" rx="12" fill="#ffefd7"/>
+ <text x="514" y="396" font-weight="750" fill="#86450d">已经合格　｜　使用价值</text>
+ <text x="514" y="428">眼前一处的取证机会，按本次动作长度折算</text>
+ <text x="498" y="492" fill="#fff">移动、探查、复验也进入候选。</text>
+ <text x="498" y="533" fill="#7aebce" font-size="23" font-weight="750">选最高正分，只执行一项，再重新比较。</text>
+ <text x="498" y="566" fill="#ccdde6" font-size="18">同分随机，没有正分时等待。</text>
+ <rect x="1058" y="172" width="332" height="395" rx="19" fill="white" stroke="#bdd7da" stroke-width="2"/>
+ <text x="1082" y="213" font-size="26" font-weight="800">执行与反馈</text>
+ <text x="1082" y="257" font-weight="700" fill="#006c64">第 155 步　试着划水</text>
+ <text x="1082" y="289">练习 0.1015 ＞ 走路 0.0700</text>
+ <path d="M1080 312H1368" stroke="#d0dce2" stroke-width="2"/>
+ <text x="1082" y="349" font-weight="700" fill="#006c64">第 160–166 步　复验与登记</text>
+ <text x="1082" y="382">A → B 成功，另两处复验通过。</text>
+ <path d="M1080 407H1368" stroke="#d0dce2" stroke-width="2"/>
+ <text x="1082" y="444" font-weight="700" fill="#006c64">第 167 步　调用划水</text>
+ <text x="1082" y="478">第 172 步走路，第 173 步</text>
+ <text x="1082" y="513">再次划水。程序没有改变。</text>
+ <path d="M1224 567 V647 H230 V574" fill="none" stroke="#088675" stroke-width="3" marker-end="url(#mint)"/>
+ <path d="M230 647 H25 V254 H51" fill="none" stroke="#088675" stroke-width="3" marker-end="url(#mint)"/>
+ <rect x="335" y="624" width="798" height="44" rx="16" fill="#e0f2ed"/>
+ <text x="734" y="655" fill="#056354" text-anchor="middle" font-weight="700">观察到的状态变化写入环境记录　·　成功、失败和复验结果写入技能记录</text>
+ <path d="M55 702H1385" stroke="#cfdbdf" stroke-width="2"/>
+ <text x="55" y="752" font-weight="700" font-size="23">研究者另做独立测试</text>
+ <text x="310" y="752" fill="#445d6b" font-size="22">用未见地图上的预测误差衡量实际认知改善。选中一次划水，只能说明当时它的分数足够高。</text>
+</g>
+</svg>
