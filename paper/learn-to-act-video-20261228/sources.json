@@ -1,0 +1,130 @@
+{
+  "fps": 25,
+  "clips": {
+    "01-Mars-water.mp4": {
+      "frames": 746,
+      "bytes": 5720916
+    },
+    "02-Crafter-tools.mp4": {
+      "frames": 869,
+      "bytes": 1403572
+    },
+    "03-ALFWorld.mp4": {
+      "frames": 970,
+      "bytes": 10808162
+    },
+    "04-Mars-branches.mp4": {
+      "frames": 650,
+      "bytes": 3004059
+    },
+    "KECRL.mp4": {
+      "frames": 2585,
+      "bytes": 17932795
+    }
+  },
+  "replayed_lives": {
+    "mars": {
+      "source": "results/icml-v30-20261225/formal/online/0-v30.gz",
+      "life": 0,
+      "seed": 2132000000,
+      "map_sha": "aec6746fbb6003252fcf6bc958bd9d4ef1bad83b0cab46ae8416ddc9969461db",
+      "start": 0,
+      "validated": 231,
+      "segment": [
+        110,
+        198
+      ]
+    },
+    "crafter": {
+      "source": "results/crafter-native-v38-20261226/open/0-full.gz",
+      "life": 3,
+      "seed": 2145635003,
+      "map_sha": "be2af95a73fcc07343afe500c9210c4a8e90924b66d13f010a120a4396e8e5cd",
+      "start": 2028,
+      "validated": 251,
+      "segment": [
+        2080,
+        2152
+      ]
+    },
+    "wood": {
+      "source": "results/mars-wood-v36-20261226/open/3-full.gz",
+      "life": 0,
+      "seed": 2145135000,
+      "map_sha": "c40ca3da9cc7e58c428a81d659f84ed6c0ea61b3fdf3ddec4e1026c5f791318a",
+      "start": 1260,
+      "validated": 361,
+      "segment": [
+        1285,
+        1470
+      ]
+    },
+    "wood2": {
+      "source": "results/mars-wood-v36-20261226/open/3-full.gz",
+      "life": 1,
+      "seed": 2145135001,
+      "map_sha": "72038308730be129cc2b7b64eac94b5e4f1cc672ffe15c9987a46ba5b82e189a",
+      "start": 1621,
+      "validated": 210,
+      "segment": [
+        1714,
+        1742
+      ]
+    },
+    "branch": {
+      "source": "results/mars-wood-v36-20261226/open/3-other.gz",
+      "life": 0,
+      "seed": 2145135000,
+      "map_sha": "c40ca3da9cc7e58c428a81d659f84ed6c0ea61b3fdf3ddec4e1026c5f791318a",
+      "start": 1260,
+      "validated": 298,
+      "segment": [
+        1285,
+        1400
+      ]
+    }
+  },
+  "alfworld": {
+    "arm": "Full",
+    "seed": 2026122101,
+    "scenes": [
+      {
+        "trial_index": 0,
+        "game": "train/pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190908_135156_352630/game.tw-pddl",
+        "room": "FloorPlan417",
+        "commands": 9,
+        "frames_3d": 167,
+        "object": "SoapBottle|-00.68|+01.05|-03.86",
+        "destination": "CounterTop|-02.75|+00.99|-01.24"
+      },
+      {
+        "trial_index": 4,
+        "game": "train/pick_and_place_simple-ToiletPaper-None-Toilet-419/trial_T20190908_002414_710612/game.tw-pddl",
+        "room": "FloorPlan419",
+        "commands": 10,
+        "frames_3d": 140,
+        "object": "ToiletPaper|-00.07|+00.99|-01.34",
+        "destination": "Toilet|-00.47|+00.00|-01.88"
+      }
+    ],
+    "navigation": "reconstructed poses via TeleportFull; actual simulator PickupObject and PutObject",
+    "simulator": "AI2-THOR 2.1.0",
+    "scene_archive": "json_2.1.1_json.zip",
+    "scene_archive_sha256": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc",
+    "simulator_archive_sha256": "cc61de810ddb8d681e9f6a7e342dd2d2c8454db413dd681de6bc85d2b2f70459"
+  },
+  "source_sha256": {
+    "results/icml-v30-20261225/formal/online/0-v30.gz": "a24714fb61a0ca04243b626451d3e6ff8911828a5815cec08121b29bce0873c4",
+    "results/crafter-native-v38-20261226/open/0-full.gz": "cf56bae7bc300b8d0f57cc10f370334980a418daaaae0dabd4c9c05a0c1064a3",
+    "results/mars-wood-v36-20261226/open/3-full.gz": "2c24bbad3be2699d31b7488223cb06bcd8bb3dc8ead260326e6c62e48090521d",
+    "results/mars-wood-v36-20261226/open/3-other.gz": "4f2fd15717578b8fe9a3ba1e4d80d56b42fda867cca4a127d559d70c589e6bbd",
+    "results/crafter-knowledge-formal-v2-native-20261203/knowledge-stage-artifact-inventory-v2.json": "d4b70c5a2cea76255844d02ad79337bd320d963415eaea949cefccd170ce0c13",
+    "results/crafter-knowledge-formal-v2-native-20261203/run/knowledge/2026120301/index.json": "a3ac061cea987de0c445156dc2315c7f848440ad8c1e51903d2a7a03611400e4",
+    "results/crafter-knowledge-formal-v2-native-20261203/run/knowledge/2026120301/confirmation/verified_evolution/frames/attempt_001308-early-launch.npy": "862db1603ca436de0fd5de39d96ee69ed657dc10fb1b588bab3d6b74519641a4",
+    "results/crafter-knowledge-formal-v2-native-20261203/run/knowledge/2026120301/confirmation/verified_evolution/frames/attempt_001310.npy": "f3f285310fd82cfad0e74d00949aa86483e76108fcb52a4ed6134db58df9089a",
+    "results/crafter-knowledge-formal-v2-native-20261203/run/knowledge/2026120301/confirmation/verified_evolution/frames/attempt_000008-early-launch.npy": "1ad86dff85753fad9b5587e9d47990d6017f78d369f1de03bf520fd9f3dce342",
+    "results/crafter-knowledge-formal-v2-native-20261203/run/knowledge/2026120301/confirmation/verified_evolution/frames/attempt_000010.npy": "acadb2b2ca7ee3e695749e5d1280d44a3ad3e773d75fe33cd7d76158bbbaf745",
+    "results/icml-alf-v6-20261219/score/2026122101/score.json": "8a36d98e855708ec99f697484baf7d2e647677b2e8557dbf554bf043457a936f",
+    "results/icml-alf-v6-20261219/score/2026122101/score.jsonl": "cfca5d9574e59a1ac6fd91c4e7d87430e98c3eae174f86191ebbae81b5237867"
+  }
+}
