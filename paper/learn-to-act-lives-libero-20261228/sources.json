@@ -1,0 +1,397 @@
+{
+  "fps": 25,
+  "files": {
+    "01-Mars-twelve-lives.mp4": {
+      "duration": 98.24,
+      "frames": 2456,
+      "dimensions": [
+        864,
+        1032
+      ],
+      "chapters": [
+        [
+          "00:00.00",
+          "第 1 生 · 匿名动作与读数"
+        ],
+        [
+          "00:19.64",
+          "第 2 生 · 换地图，带着经验复验"
+        ],
+        [
+          "00:32.40",
+          "第 3 生 · 休息与补水通过复验"
+        ],
+        [
+          "00:41.04",
+          "第 4 生 · 取食通过第二次检查"
+        ],
+        [
+          "00:48.00",
+          "第 5 生 · 第一次调用取食失败"
+        ],
+        [
+          "00:52.00",
+          "第 6 生 · 同一个程序，有失败也有成功"
+        ],
+        [
+          "01:03.92",
+          "第 7 生 · 食物读数又回升"
+        ],
+        [
+          "01:06.76",
+          "第 8 生 · 在新的地形重复取食"
+        ],
+        [
+          "01:09.60",
+          "第 9 生 · 换地图，继续用水恢复"
+        ],
+        [
+          "01:13.12",
+          "第 10 生 · 相同程序仍会失手"
+        ],
+        [
+          "01:15.92",
+          "第 11 生 · 这次仅存活了很短的时间"
+        ],
+        [
+          "01:20.16",
+          "第 12 生 · 同一生先取食，再补水"
+        ]
+      ]
+    },
+    "02-Mars-wooden-sword.mp4": {
+      "duration": 81.36,
+      "frames": 2034,
+      "dimensions": [
+        864,
+        1032
+      ],
+      "chapters": [
+        [
+          "00:00.00",
+          "第 1 生 · 空技术库"
+        ],
+        [
+          "00:07.80",
+          "第 2 生 · 材料与工作台"
+        ],
+        [
+          "00:18.72",
+          "第 3 生 · 第一次成功"
+        ],
+        [
+          "00:34.00",
+          "第 4 生 · 第一版作废"
+        ],
+        [
+          "00:41.48",
+          "第 5 生 · 重新选择，修订条件"
+        ],
+        [
+          "00:51.28",
+          "第 6 生 · 新条件的第一次复验"
+        ],
+        [
+          "00:56.76",
+          "第 7 生 · 登记可调用的技能"
+        ],
+        [
+          "01:03.36",
+          "第 8 生 · 第一次直接调用"
+        ],
+        [
+          "01:09.96",
+          "第 9、10 生 · 并非每生都制剑"
+        ],
+        [
+          "01:14.64",
+          "第 11 生 · 保留多生后再次调用"
+        ]
+      ]
+    },
+    "03-LIBERO.mp4": {
+      "duration": 68.88,
+      "frames": 1722,
+      "dimensions": [
+        1280,
+        808
+      ],
+      "chapters": [
+        [
+          "00:00.00",
+          "任务 0 · 联合训练"
+        ],
+        [
+          "00:13.52",
+          "任务 0 · 一阶元学习"
+        ],
+        [
+          "00:32.84",
+          "任务 1 · 一阶元学习"
+        ],
+        [
+          "00:48.24",
+          "任务 1 · 联合训练"
+        ]
+      ]
+    },
+    "04-Mars-all-steps.mp4": {
+      "duration": 257.6,
+      "frames": 6440,
+      "dimensions": [
+        576,
+        688
+      ],
+      "chapters": [
+        [
+          "00:00.00",
+          "第 1 生 · 匿名动作与读数"
+        ],
+        [
+          "00:27.16",
+          "第 2 生 · 换地图，带着经验复验"
+        ],
+        [
+          "01:09.68",
+          "第 3 生 · 休息与补水通过复验"
+        ],
+        [
+          "01:31.48",
+          "第 4 生 · 取食通过第二次检查"
+        ],
+        [
+          "01:50.48",
+          "第 5 生 · 第一次调用取食失败"
+        ],
+        [
+          "02:07.32",
+          "第 6 生 · 同一个程序，有失败也有成功"
+        ],
+        [
+          "02:33.92",
+          "第 7 生 · 食物读数又回升"
+        ],
+        [
+          "02:50.00",
+          "第 8 生 · 在新的地形重复取食"
+        ],
+        [
+          "03:03.68",
+          "第 9 生 · 换地图，继续用水恢复"
+        ],
+        [
+          "03:23.40",
+          "第 10 生 · 相同程序仍会失手"
+        ],
+        [
+          "03:42.32",
+          "第 11 生 · 这次仅存活了很短的时间"
+        ],
+        [
+          "03:46.56",
+          "第 12 生 · 同一生先取食，再补水"
+        ]
+      ]
+    },
+    "05-LIBERO-synchronised.mp4": {
+      "duration": 29.52,
+      "frames": 738,
+      "dimensions": [
+        1280,
+        808
+      ],
+      "chapters": [
+        [
+          "00:00.00",
+          "任务 0 · 共同执行的前 81 步"
+        ],
+        [
+          "00:14.48",
+          "任务 1 · 共同执行的前 128 步"
+        ]
+      ]
+    }
+  },
+  "v21": {
+    "stage": "development",
+    "arm": "continual",
+    "root": 0,
+    "steps": 2271,
+    "life_start": 1,
+    "memory_links_verified": true,
+    "controller_decisions_rechecked": true,
+    "source": [
+      {
+        "life": 1,
+        "steps": 184,
+        "seed": 1900060000,
+        "sha256": "6227593b5e7da06e637ff4da418b90bab8fb4b64efbe36042281a79531cfe358",
+        "source": "results/mars-growth-v21-20261223/run/0/0-continual/trace.json"
+      },
+      {
+        "life": 2,
+        "steps": 420,
+        "seed": 1900060001,
+        "sha256": "9c4d90ac8b720335b2e6a2aca9acd740592f96755d0f2f752a941b1ea561b471",
+        "source": "results/mars-growth-v21-20261223/run/0/1-continual/trace.json"
+      },
+      {
+        "life": 3,
+        "steps": 185,
+        "seed": 1900060002,
+        "sha256": "23c8009615628cbf093351c93dfddf7908b36f2865d14f8cbae33f93bbf29105",
+        "source": "results/mars-growth-v21-20261223/run/0/2-continual/trace.json"
+      },
+      {
+        "life": 4,
+        "steps": 164,
+        "seed": 1900060003,
+        "sha256": "1ba65cc1dd7121e5a425e2054fd3203766f77ec5b9ca92b8363b9199b499ee91",
+        "source": "results/mars-growth-v21-20261223/run/0/3-continual/trace.json"
+      },
+      {
+        "life": 5,
+        "steps": 160,
+        "seed": 1900060004,
+        "sha256": "087abb1b1bcaefcdacbde479a6acab3860765d927e2317f23b320b377cb3bea6",
+        "source": "results/mars-growth-v21-20261223/run/0/4-continual/trace.json"
+      },
+      {
+        "life": 6,
+        "steps": 204,
+        "seed": 1900060005,
+        "sha256": "cba4b5305abb4b9bba90975108f0ff556ce17fee6aec3434cf04957b3883d3c6",
+        "source": "results/mars-growth-v21-20261223/run/0/5-continual/trace.json"
+      },
+      {
+        "life": 7,
+        "steps": 163,
+        "seed": 1900060006,
+        "sha256": "cdeb9492ba3e72e7a7565a7f383634fecdf4c801b51fdac15941e3c5c9f4fb9d",
+        "source": "results/mars-growth-v21-20261223/run/0/6-continual/trace.json"
+      },
+      {
+        "life": 8,
+        "steps": 137,
+        "seed": 1900060007,
+        "sha256": "0474b986cc66187aab6cdd7e6fd738d0d4a07de0a93183f8552025e457f0007e",
+        "source": "results/mars-growth-v21-20261223/run/0/7-continual/trace.json"
+      },
+      {
+        "life": 9,
+        "steps": 204,
+        "seed": 1900060008,
+        "sha256": "7c0d49ba0231879c0a49d8b6f6bc4512f2c5cf447e5c87059bbd49f37d8d6ded",
+        "source": "results/mars-growth-v21-20261223/run/0/8-continual/trace.json"
+      },
+      {
+        "life": 10,
+        "steps": 201,
+        "seed": 1900060009,
+        "sha256": "26c9e41601574e857f57ec423cdd7c55d720f6a1b1fe50176b460f5371af8945",
+        "source": "results/mars-growth-v21-20261223/run/0/9-continual/trace.json"
+      },
+      {
+        "life": 11,
+        "steps": 34,
+        "seed": 1900060010,
+        "sha256": "7a96642426f1d986488d1d160f4d664a001a34b1a5c0af216ae343e498748760",
+        "source": "results/mars-growth-v21-20261223/run/0/10-continual/trace.json"
+      },
+      {
+        "life": 12,
+        "steps": 215,
+        "seed": 1900060011,
+        "sha256": "c4b93a338aea062871d3995f6d7e684454d58e569fcc0bd87b097f89ec239389",
+        "source": "results/mars-growth-v21-20261223/run/0/11-continual/trace.json"
+      }
+    ],
+    "audit_sha256": "aba00b10ba6a5010072cb5e04d23dc0066c2dd1e17440937986be25c457b13f1"
+  },
+  "v32": {
+    "stage": "development",
+    "arm": "persistent",
+    "root": 17,
+    "steps": 4200,
+    "lives": 18,
+    "world_seeds": [
+      2139170000,
+      2139170001,
+      2139170002,
+      2139170003,
+      2139170004,
+      2139170005,
+      2139170006,
+      2139170007,
+      2139170008,
+      2139170009,
+      2139170010,
+      2139170011,
+      2139170012,
+      2139170013,
+      2139170014,
+      2139170015,
+      2139170016,
+      2139170017
+    ],
+    "source": "results/mars-cold-v32-20261225/open/17-persistent.gz",
+    "sha256": "95dc310bed9c7b5a1b22a07ab6ad31db0b84632ae152bfb3d8e129212cb734bd",
+    "gate_sha256": "ee2b9ab4f286ae57e846c483e4d91962dcee3840b33b739e08d3e58f45637a57",
+    "sword_episode_steps": [
+      752,
+      965,
+      1205,
+      1529,
+      1810,
+      2078,
+      2743
+    ]
+  },
+  "libero": {
+    "stage": "context_free_source_internal_probe",
+    "source_views": [
+      "agentview_rgb",
+      "eye_in_hand_rgb"
+    ],
+    "completion_sha256": "66f37409fe7c29efa078879491e45f245d1c3df212afd25e895727ea77f63ae2",
+    "archive_sha256": "7aa96e27c7c24b3c1b51ea953c61e7500fd75d1be5dd672a94367111a1b6ac60",
+    "clips": [
+      {
+        "name": "lib0B",
+        "episode": "0-2026112302-B_fomaml_context_free-02",
+        "successful": false,
+        "policy_actions": 300,
+        "source": "results/libero-v3-context-free-abc-eval-20261124-v1/eval/0-2026112302-B_fomaml_context_free-02.npz",
+        "sha256": "0c5a89dc7259493465c4d36990679afcf1b800c43f431d23c4d5631fcc9b3170",
+        "observation_sequence": "e5a9a380321761c3aa6a340c18e47b7431bec06a8fba77e681763c26037a7c17"
+      },
+      {
+        "name": "lib0C",
+        "episode": "0-2026112302-C_pooled_bc_context_free-02",
+        "successful": true,
+        "policy_actions": 81,
+        "source": "results/libero-v3-context-free-abc-eval-20261124-v1/eval/0-2026112302-C_pooled_bc_context_free-02.npz",
+        "sha256": "7304ddf80a5f4d63f361116e722ad398ca155aa76840c3a61fc7f648e57befbb",
+        "observation_sequence": "01115e6c2c1c0d136491ea912367535736ce4e201038b734e202c0865ed56fc4"
+      },
+      {
+        "name": "lib1B",
+        "episode": "1-2026112301-B_fomaml_context_free-03",
+        "successful": true,
+        "policy_actions": 128,
+        "source": "results/libero-v3-context-free-abc-eval-20261124-v1/eval/1-2026112301-B_fomaml_context_free-03.npz",
+        "sha256": "8f04f35858f316e45b3820c55d52c8acb8b311df89a983ba91c1b4f0c5228655",
+        "observation_sequence": "aca28b194f461fbf8867f922aada78047f0ad6899f823cd3257a66a3ad8e76d2"
+      },
+      {
+        "name": "lib1C",
+        "episode": "1-2026112301-C_pooled_bc_context_free-03",
+        "successful": false,
+        "policy_actions": 300,
+        "source": "results/libero-v3-context-free-abc-eval-20261124-v1/eval/1-2026112301-C_pooled_bc_context_free-03.npz",
+        "sha256": "8693bc0ac41996351fcd4fd7ef454515f40838aa4df896f8755f02e0fa1698b1",
+        "observation_sequence": "cdf62dd363997580deafb4dc9e1e0f32a86783093548dba0cbd65ff671bfef23"
+      }
+    ]
+  }
+}
