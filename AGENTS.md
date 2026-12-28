@@ -20,6 +20,7 @@
 
 - Whenever you finish updating `paper/`, verify the affected files, commit the intended paper changes and push them to `origin/main` on GitHub (`zltxdi1340/KECRL`) before handing the work back, unless the user explicitly defers publication. This is standing authorization for paper updates.
 - Check the working tree and remote tip first. Use the checkout that tracks the current GitHub history. Stage explicit paths, preserve unrelated edits and leave temporary files, private data and raw runs out of Git. Never force-push. Verify the published commit against the remote and report its link or any blocker.
+- The server's publishing checkout has a local post-commit hook for paper-only commits on main. Check the remote before pushing again. If publication is deferred, set `KECRL_SKIP_PAPER_PUSH=1` for the commit and keep it local.
 
 ## Experiments and Claims
 
