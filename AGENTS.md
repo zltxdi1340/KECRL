@@ -16,6 +16,11 @@
 - Do not edit generated outputs, checkpoints, datasets, logs, or archived results unless the task explicitly requires it. Never delete or clean experiment artifacts as part of routine code work.
 - Preserve unrelated worktree changes. Inspect `git status` before editing, and keep changes scoped to the request.
 
+## Paper updates
+
+- Whenever you finish updating `paper/`, verify the affected files, commit the intended paper changes and push them to `origin/main` on GitHub (`zltxdi1340/KECRL`) before handing the work back, unless the user explicitly defers publication. This is standing authorization for paper updates.
+- Check the working tree and remote tip first. Use the checkout that tracks the current GitHub history. Stage explicit paths, preserve unrelated edits and leave temporary files, private data and raw runs out of Git. Never force-push. Verify the published commit against the remote and report its link or any blocker.
+
 ## Experiments and Claims
 
 - Treat smoke tests as interface/connectivity checks, pilots as calibration/integration evidence, and diagnostics as mechanism investigations. Report each with its actual scope; only use “formal” when the protocol was frozen and the run satisfies its gates.
